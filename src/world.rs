@@ -225,6 +225,8 @@ pub enum DepartureOffer {
 
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
 pub struct ExodusState {
+    pub servant_release_after_years: Option<u8>,
+    pub goring_servant_compensation_shekels: Option<u8>,
     pub sinai_words_given: bool,
     pub sinai_mediator: Option<Id>,
     pub altar_materials_prescribed: BTreeSet<&'static str>,
