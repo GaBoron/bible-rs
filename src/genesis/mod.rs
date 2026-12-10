@@ -30,6 +30,7 @@ mod ch31;
 mod ch32;
 mod ch33;
 mod ch34;
+mod ch35;
 
 mod ch01;
 mod ch02;
@@ -273,5 +274,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Dinah and the city of Shechem",
         verses: 31,
         run: ch34::run,
+    },
+    Chapter {
+        book: "Genesis",
+        number: 35,
+        title: "Back to Bethel; Benjamin is born",
+        verses: 29,
+        run: ch35::run,
     },
 ];
