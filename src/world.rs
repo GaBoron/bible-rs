@@ -239,6 +239,8 @@ pub struct ExodusState {
     pub nile_water_drinkable: Option<bool>,
     pub struck_crops: BTreeSet<&'static str>,
     pub surviving_crops: BTreeSet<&'static str>,
+    pub final_plague_announced: bool,
+    pub departure_gifts_requested: BTreeSet<&'static str>,
 }
 
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
