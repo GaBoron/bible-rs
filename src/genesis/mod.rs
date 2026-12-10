@@ -5,6 +5,7 @@ mod ch06;
 mod ch07;
 mod ch08;
 mod ch09;
+mod ch10;
 
 mod ch01;
 mod ch02;
@@ -73,5 +74,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The covenant of the bow",
         verses: 29,
         run: ch09::run,
+    },
+    Chapter {
+        book: "Genesis",
+        number: 10,
+        title: "The table of nations",
+        verses: 32,
+        run: ch10::run,
     },
 ];
