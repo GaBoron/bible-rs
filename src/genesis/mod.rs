@@ -1,11 +1,21 @@
 use crate::Chapter;
 
 mod ch01;
+mod ch02;
 
-pub const CHAPTERS: &[Chapter] = &[Chapter {
-    book: "Genesis",
-    number: 1,
-    title: "Creation",
-    verses: 31,
-    run: ch01::run,
-}];
+pub const CHAPTERS: &[Chapter] = &[
+    Chapter {
+        book: "Genesis",
+        number: 1,
+        title: "Creation",
+        verses: 31,
+        run: ch01::run,
+    },
+    Chapter {
+        book: "Genesis",
+        number: 2,
+        title: "Eden",
+        verses: 25,
+        run: ch02::run,
+    },
+];
