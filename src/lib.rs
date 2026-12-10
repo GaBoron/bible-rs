@@ -5,6 +5,7 @@ use std::fmt::{self, Write};
 mod exodus;
 mod genesis;
 mod world;
+pub use world::TabletState;
 pub use world::{ArkStage, Heir, Life, Person, Structure, Tree, World};
 
 /// One source verse and the event or speech associated with it.

@@ -515,3 +515,26 @@ fn assent_and_prescriptions_precede_sinai_ratification_and_the_actual_altar() {
     assert!(covenant.buildings["Sinai"].contains(&("Covenant altar", Structure::Altar)));
     assert!(covenant.exodus.moses_deputies.contains("Aaron"));
 }
+
+#[test]
+fn the_replacement_tablets_do_not_erase_the_first_pairs_destruction() {
+    use bible_rs::TabletState;
+    assert_eq!(
+        after_exodus(31).exodus.testimony_tablets,
+        TabletState::FirstPairWithMoses
+    );
+    let broken = after_exodus(32);
+    assert_eq!(broken.exodus.testimony_tablets, TabletState::Broken);
+    assert!(broken.exodus.sinai_covenant_violated);
+    assert!(!broken.exodus.golden_calf_present);
+    assert_eq!(
+        after_exodus(33).exodus.testimony_tablets,
+        TabletState::Broken
+    );
+    let renewed = after_exodus(34);
+    assert_eq!(
+        renewed.exodus.testimony_tablets,
+        TabletState::RenewedPairWithMoses
+    );
+    assert!(renewed.exodus.sinai_covenant_renewed && renewed.exodus.sinai_covenant_violated);
+}
