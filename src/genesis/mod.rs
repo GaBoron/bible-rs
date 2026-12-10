@@ -42,6 +42,7 @@ mod ch43;
 mod ch44;
 mod ch45;
 mod ch46;
+mod ch47;
 
 mod ch01;
 mod ch02;
@@ -369,5 +370,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The household enters Egypt",
         verses: 34,
         run: ch46::run,
+    },
+    Chapter {
+        book: "Genesis",
+        number: 47,
+        title: "Goshen and the famine settlement",
+        verses: 31,
+        run: ch47::run,
     },
 ];
