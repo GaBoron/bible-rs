@@ -31,6 +31,7 @@ mod ch32;
 mod ch33;
 mod ch34;
 mod ch35;
+mod ch36;
 
 mod ch01;
 mod ch02;
@@ -281,5 +282,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Back to Bethel; Benjamin is born",
         verses: 29,
         run: ch35::run,
+    },
+    Chapter {
+        book: "Genesis",
+        number: 36,
+        title: "The line and chiefs of Edom",
+        verses: 43,
+        run: ch36::run,
     },
 ];
