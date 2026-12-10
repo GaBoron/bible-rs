@@ -201,6 +201,28 @@ pub struct BrickPolicy {
     pub existing_quota_retained: bool,
 }
 
+/// Events the narrative reports as occurring, distinct from threatened signs.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Plague {
+    Blood,
+    Frogs,
+    Lice,
+    Flies,
+    LivestockDisease,
+    Boils,
+    Hail,
+    Locusts,
+    Darkness,
+    Firstborn,
+}
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum DepartureOffer {
+    SacrificeInEgypt,
+    NearWilderness,
+    MenOnly,
+    WithoutLivestock,
+}
+
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
 pub struct ExodusState {
     pub ruler: Option<Id>,
@@ -212,6 +234,11 @@ pub struct ExodusState {
     pub israel_receptive: bool,
     pub release_granted: bool,
     pub brick_policy: Option<BrickPolicy>,
+    pub plagues_seen: Vec<Plague>,
+    pub departure_offer: Option<DepartureOffer>,
+    pub nile_water_drinkable: Option<bool>,
+    pub struck_crops: BTreeSet<&'static str>,
+    pub surviving_crops: BTreeSet<&'static str>,
 }
 
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
