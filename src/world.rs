@@ -235,6 +235,8 @@ pub struct SanctuaryPlan {
 
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
 pub struct ExodusState {
+    pub priests_designated: BTreeSet<Id>,
+    pub ephod_memorial_group_sizes: Option<(u8, u8)>,
     pub lamp_caretakers: BTreeSet<Id>,
     pub sanctuary_willing_offering_requested: bool,
     pub sanctuary_plan: Option<SanctuaryPlan>,
