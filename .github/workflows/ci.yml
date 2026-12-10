@@ -1,0 +1,33 @@
+name: Rust chapters
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  run-chapters:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and test
+        run: |
+          cargo fmt --all --check
+          cargo test --locked
+          cargo build --locked
+      - name: Execute each published chapter through the CLI
+        shell: bash
+        run: |
+          set -euo pipefail
+          target/debug/bible-rs --list > chapters.txt
+          while IFS= read -r line; do
+            reference="${line%% — *}"
+            book="${reference% *}"
+            chapter="${reference##* }"
+            target/debug/bible-rs "$book" "$chapter" > rendered.txt
+            head -n 1 rendered.txt | grep -Fx -- "$line"
+            grep -Eq "^$chapter:01 .+" rendered.txt
+          done < chapters.txt
+          if [[ -s chapters.txt ]]; then
+            target/debug/bible-rs Genesis 1 | grep -F 'Day 6 complete'
+          fi
