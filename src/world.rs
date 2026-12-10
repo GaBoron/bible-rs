@@ -194,6 +194,13 @@ pub enum BirthEdict {
     Public,
 }
 
+/// The text specifies whether the quota changes, not its numeric size.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub struct BrickPolicy {
+    pub state_supplies_straw: bool,
+    pub existing_quota_retained: bool,
+}
+
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
 pub struct ExodusState {
     pub ruler: Option<Id>,
@@ -201,6 +208,10 @@ pub struct ExodusState {
     pub birth_edict: Option<BirthEdict>,
     pub covenant_remembered: bool,
     pub moses_commissioned: bool,
+    pub spokesman: Option<Id>,
+    pub israel_receptive: bool,
+    pub release_granted: bool,
+    pub brick_policy: Option<BrickPolicy>,
 }
 
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
