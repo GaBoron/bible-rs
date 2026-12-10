@@ -310,3 +310,24 @@ fn egypts_reserve_and_authority_follow_the_cupbearers_delayed_report() {
     assert!(grain.stores_filled && grain.open_for_sale);
     assert_eq!(grain.levy_denominator, 5);
 }
+
+#[test]
+fn custody_and_belief_change_on_different_events_during_the_grain_journeys() {
+    let first = after(42);
+    assert!(first.egypt_requires_benjamin && first.captives.contains("Simeon"));
+    assert!(!first.grain_sack_refunds.is_empty());
+    let second = after(43);
+    assert!(!second.captives.contains("Simeon") && !second.egypt_requires_benjamin);
+    assert_eq!(second.benjamin_guarantor, Some("Judah"));
+    let cup = after(44);
+    assert!(cup.captives.contains("Benjamin") && !cup.captives.contains("Judah"));
+    assert!(cup.jacob_believes_joseph_dead);
+    let reunion = after(45);
+    assert!(!reunion.captives.contains("Benjamin"));
+    assert!(!reunion.jacob_believes_joseph_dead && reunion.joseph_identified_to_brothers);
+    assert_eq!(
+        reunion.egyptian_grain.unwrap().famine_years_elapsed,
+        Some(2)
+    );
+    assert!(reunion.goshen_offer);
+}

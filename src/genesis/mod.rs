@@ -40,6 +40,7 @@ mod ch41;
 mod ch42;
 mod ch43;
 mod ch44;
+mod ch45;
 
 mod ch01;
 mod ch02;
@@ -353,5 +354,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The cup and Judah’s offer",
         verses: 34,
         run: ch44::run,
+    },
+    Chapter {
+        book: "Genesis",
+        number: 45,
+        title: "Joseph reveals himself",
+        verses: 28,
+        run: ch45::run,
     },
 ];
