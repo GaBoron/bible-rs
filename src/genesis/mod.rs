@@ -10,6 +10,7 @@ mod ch11;
 mod ch12;
 mod ch13;
 mod ch14;
+mod ch15;
 
 mod ch01;
 mod ch02;
@@ -113,5 +114,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Lot rescued and Abram blessed",
         verses: 24,
         run: ch14::run,
+    },
+    Chapter {
+        book: "Genesis",
+        number: 15,
+        title: "The covenant with Abram",
+        verses: 21,
+        run: ch15::run,
     },
 ];
