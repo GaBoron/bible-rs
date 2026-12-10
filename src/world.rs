@@ -225,6 +225,9 @@ pub enum DepartureOffer {
 
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
 pub struct ExodusState {
+    pub fallow_every_years: Option<u8>,
+    pub annual_festivals: BTreeSet<&'static str>,
+    pub sinai_guide_promised: bool,
     pub livestock_restitution: BTreeMap<&'static str, u8>,
     pub live_stock_recovery_multiplier: Option<u8>,
     pub interest_on_loans_to_poor_allowed: Option<bool>,
