@@ -178,3 +178,21 @@ fn earlier_birth_and_death_change_the_marriage_chapter() {
             .contains("gold ring")
     );
 }
+
+#[test]
+fn abrahams_purchased_plot_is_reused_and_his_estate_passes_to_isaac() {
+    let prior = after(24);
+    let next = after(25);
+    assert!(prior.burial_deeds["Machpelah"].buried.contains("Sarai"));
+    assert!(!prior.burial_deeds["Machpelah"].buried.contains("Abram"));
+    assert!(next.burial_deeds["Machpelah"].buried.contains("Abram"));
+    assert_eq!(next.burial_deeds["Machpelah"].price_shekels, 400);
+    assert!(
+        next.person("Isaac")
+            .unwrap()
+            .assets
+            .is_superset(&prior.person("Abram").unwrap().assets)
+    );
+    assert_eq!(next.isaac_birthright_holder, Some("Jacob"));
+    assert!(next.person("Esau").unwrap().parents.contains("Isaac"));
+}
