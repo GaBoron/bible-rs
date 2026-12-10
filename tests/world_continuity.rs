@@ -427,3 +427,20 @@ fn later_genealogy_names_existing_people_and_labor_policy_has_consequences() {
             .contains("Kohath")
     );
 }
+
+#[test]
+fn locusts_consume_what_the_previous_plague_left_instead_of_resetting_crops() {
+    let hail = after_exodus(9);
+    assert!(hail.exodus.struck_crops.contains("barley"));
+    assert!(hail.exodus.surviving_crops.contains("wheat"));
+    let locusts = after_exodus(10);
+    assert!(locusts.exodus.surviving_crops.is_empty());
+    assert!(
+        locusts
+            .exodus
+            .struck_crops
+            .is_superset(&hail.exodus.surviving_crops)
+    );
+    assert_eq!(locusts.exodus.plagues_seen.len(), 9);
+    assert!(!locusts.exodus.release_granted);
+}

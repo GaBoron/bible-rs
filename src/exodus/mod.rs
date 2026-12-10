@@ -8,6 +8,7 @@ mod ch06;
 mod ch07;
 mod ch08;
 mod ch09;
+mod ch10;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -72,5 +73,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Disease, boils, and hail",
         verses: 35,
         run: ch09::run,
+    },
+    Chapter {
+        book: "Exodus",
+        number: 10,
+        title: "Locusts and darkness",
+        verses: 29,
+        run: ch10::run,
     },
 ];
