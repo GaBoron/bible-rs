@@ -81,6 +81,7 @@ impl Person {
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord)]
 pub enum Structure {
+    Tent,
     City,
     Altar,
     Well,
@@ -246,6 +247,13 @@ pub enum TabletState {
 
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
 pub struct ExodusState {
+    pub sanctuary_erected: bool,
+    pub sanctuary_erection_date: Option<(u8, u8, u8)>,
+    pub sanctuary_placements: BTreeMap<&'static str, &'static str>,
+    pub sanctuary_consecrated: bool,
+    pub sanctuary_lamps_lit: bool,
+    pub priests_anointed: BTreeSet<Id>,
+    pub cloud_over_sanctuary: Option<bool>,
     pub sanctuary_inspected: bool,
     pub made_court_dimensions_cubits: Option<(u8, u8, u8)>,
     pub sanctuary_accountant: Option<Id>,
@@ -330,6 +338,13 @@ pub struct ExodusState {
     pub hard_cases_referred_to: Option<Id>,
     pub departure_gifts_received: BTreeSet<&'static str>,
     pub camp: Option<Place>,
+}
+
+impl ExodusState {
+    /// After the sanctuary is raised, only the lifting cloud releases the camp.
+    pub fn camp_may_depart(&self) -> bool {
+        self.sanctuary_erected && self.cloud_over_sanctuary == Some(false)
+    }
 }
 
 #[derive(Clone, Debug, Default, PartialEq, Eq)]

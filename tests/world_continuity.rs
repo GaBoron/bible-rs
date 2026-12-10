@@ -538,3 +538,39 @@ fn the_replacement_tablets_do_not_erase_the_first_pairs_destruction() {
     );
     assert!(renewed.exodus.sinai_covenant_renewed && renewed.exodus.sinai_covenant_violated);
 }
+
+#[test]
+fn sanctuary_plan_becomes_materials_then_an_inspected_and_occupied_tent() {
+    use bible_rs::TabletState;
+    let planned = after_exodus(26);
+    assert!(planned.exodus.sanctuary_components_made.is_empty());
+    assert!(!planned.exodus.sanctuary_erected);
+    assert!(after_exodus(35).exodus.sanctuary_offering_open);
+    let built = after_exodus(36);
+    assert!(!built.exodus.sanctuary_offering_open);
+    assert!(built.exodus.sanctuary_material_surplus);
+    let inspected = after_exodus(39);
+    assert_eq!(inspected.exodus.census_silver_gerahs, Some(6_035_500));
+    assert!(inspected.exodus.sanctuary_inspected);
+    assert!(!inspected.exodus.sanctuary_erected);
+    assert_eq!(
+        inspected.exodus.testimony_tablets,
+        TabletState::RenewedPairWithMoses
+    );
+    let final_world = after_exodus(40);
+    let e = &final_world.exodus;
+    assert_eq!(e.testimony_tablets, TabletState::InTheArk);
+    assert_eq!(e.sanctuary_erection_date, Some((2, 1, 1)));
+    assert_eq!(e.sanctuary_placements["ark"], "Most Holy Place");
+    assert_eq!(
+        e.sanctuary_placements["lampstand"],
+        "south of the Holy Place"
+    );
+    assert_eq!(e.priests_anointed, e.priests_designated);
+    assert!(e.sanctuary_lamps_lit && e.sanctuary_consecrated);
+    assert_eq!(e.provisional_meeting_tent, Some("Outside Sinai camp"));
+    assert!(!e.camp_may_depart());
+    let mut lifted = e.clone();
+    lifted.cloud_over_sanctuary = Some(false);
+    assert!(lifted.camp_may_depart());
+}
