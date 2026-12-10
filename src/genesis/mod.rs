@@ -28,6 +28,7 @@ mod ch29;
 mod ch30;
 mod ch31;
 mod ch32;
+mod ch33;
 
 mod ch01;
 mod ch02;
@@ -257,5 +258,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Mahanaim, the gift, and Peniel",
         verses: 32,
         run: ch32::run,
+    },
+    Chapter {
+        book: "Genesis",
+        number: 33,
+        title: "Reconciliation and the return to Canaan",
+        verses: 20,
+        run: ch33::run,
     },
 ];

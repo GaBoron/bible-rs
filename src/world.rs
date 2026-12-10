@@ -84,6 +84,8 @@ pub enum Structure {
     Well,
     Vineyard,
     Pillar,
+    House,
+    LivestockShelter,
 }
 
 #[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
@@ -208,6 +210,7 @@ pub struct World {
     pub servants_of: BTreeMap<Id, Id>,
     pub esau_gift: BTreeMap<&'static str, Option<u16>>,
     pub esau_gift_accepted: bool,
+    pub shechem_parcel: Option<(Id, u16)>,
     pub flock_terms: Option<(&'static str, &'static str)>,
 }
 
