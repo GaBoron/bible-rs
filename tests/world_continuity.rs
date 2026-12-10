@@ -500,3 +500,18 @@ fn manna_sabbath_ration_is_consumed_but_the_memorial_persists() {
     assert_eq!(w.exodus.sabbath_manna_portion, None);
     assert_eq!(w.exodus.manna_memorial_omers, Some(1));
 }
+
+#[test]
+fn assent_and_prescriptions_precede_sinai_ratification_and_the_actual_altar() {
+    let pledged = after_exodus(19);
+    assert!(pledged.exodus.sinai_pledge);
+    assert!(!pledged.exodus.sinai_covenant_ratified);
+    let commands = after_exodus(20);
+    assert!(!commands.buildings.contains_key("Sinai"));
+    assert_eq!(commands.exodus.sinai_mediator, Some("Moses"));
+    let covenant = after_exodus(24);
+    assert!(covenant.exodus.sinai_covenant_ratified);
+    assert_eq!(covenant.exodus.sinai_tribal_pillars, Some(12));
+    assert!(covenant.buildings["Sinai"].contains(&("Covenant altar", Structure::Altar)));
+    assert!(covenant.exodus.moses_deputies.contains("Aaron"));
+}
