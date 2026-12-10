@@ -29,6 +29,7 @@ mod ch30;
 mod ch31;
 mod ch32;
 mod ch33;
+mod ch34;
 
 mod ch01;
 mod ch02;
@@ -265,5 +266,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Reconciliation and the return to Canaan",
         verses: 20,
         run: ch33::run,
+    },
+    Chapter {
+        book: "Genesis",
+        number: 34,
+        title: "Dinah and the city of Shechem",
+        verses: 31,
+        run: ch34::run,
     },
 ];

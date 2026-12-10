@@ -241,3 +241,23 @@ fn household_records_feed_the_next_generation_without_reassigning_parentage() {
             .contains("unmarked goats")
     );
 }
+
+#[test]
+fn esau_receives_the_prepared_gift_and_the_later_shechem_scene_uses_the_same_city() {
+    let approach = after(32);
+    assert!(approach.estranged_brothers.contains(&("Esau", "Jacob")));
+    assert!(!approach.esau_gift_accepted);
+    assert_eq!(approach.esau_gift["camel colts"], None);
+    let reconciled = after(33);
+    assert!(reconciled.esau_gift_accepted);
+    assert!(reconciled.estranged_brothers.is_empty());
+    assert_eq!(reconciled.esau_gift, approach.esau_gift);
+    assert_eq!(reconciled.person("Dinah").unwrap().place, Some("Shechem"));
+    let next = after(34);
+    assert_eq!(next.shechem_parcel, reconciled.shechem_parcel);
+    assert_eq!(
+        next.person("Shechem (son of Hamor)").unwrap().life,
+        Life::Dead
+    );
+    assert!(next.places.contains("Shechem"));
+}
