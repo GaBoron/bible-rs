@@ -233,8 +233,22 @@ pub struct SanctuaryPlan {
     pub placement: BTreeMap<&'static str, &'static str>,
 }
 
+/// Successive states of the testimony; a broken pair cannot be installed.
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
+pub enum TabletState {
+    #[default]
+    NotGiven,
+    FirstPairWithMoses,
+    Broken,
+    RenewedPairWithMoses,
+    InTheArk,
+}
+
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
 pub struct ExodusState {
+    pub sanctuary_artisans: BTreeSet<Id>,
+    pub sabbath_covenant_sign: bool,
+    pub testimony_tablets: TabletState,
     pub census_offering_gerahs: Option<u8>,
     pub census_minimum_age: Option<u8>,
     pub consecration_days_prescribed: Option<u8>,
