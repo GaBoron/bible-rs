@@ -16,6 +16,7 @@ mod ch17;
 mod ch18;
 mod ch19;
 mod ch20;
+mod ch21;
 
 mod ch01;
 mod ch02;
@@ -161,5 +162,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Abraham and Abimelech",
         verses: 18,
         run: ch20::run,
+    },
+    Chapter {
+        book: "Genesis",
+        number: 21,
+        title: "The promise fulfilled and the oath at Beersheba",
+        verses: 34,
+        run: ch21::run,
     },
 ];

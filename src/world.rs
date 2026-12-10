@@ -184,6 +184,8 @@ pub struct World {
     pub spared_locations: BTreeSet<Place>,
     pub sodom_threshold: Option<u8>,
     pub gerar_household_healed: bool,
+    pub agreements: BTreeSet<(Id, Id, Place)>,
+    pub well_claims: BTreeMap<Place, Id>,
 }
 
 impl World {

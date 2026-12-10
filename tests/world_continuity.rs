@@ -123,3 +123,22 @@ fn cli_runs_chapter_20_without_printing_the_replayed_chapters() {
     assert!(text.starts_with("Genesis 20"));
     assert!(text.lines().skip(1).all(|line| line.starts_with("20:")));
 }
+
+#[test]
+fn the_promised_child_is_born_only_at_the_appointed_chapter() {
+    let promise = after(20);
+    let birth = after(21);
+    assert!(promise.person("Isaac").is_none());
+    let isaac = birth.person("Isaac").unwrap();
+    assert!(isaac.parents.contains("Sarai") && isaac.parents.contains("Abram"));
+    assert!(isaac.covenant_sign);
+    assert_eq!(
+        birth.person("Ishmael").unwrap().place,
+        Some("Wilderness of Paran")
+    );
+    assert!(
+        birth
+            .agreements
+            .contains(&("Abram", "Abimelech", "Beersheba"))
+    );
+}
