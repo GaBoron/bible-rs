@@ -38,6 +38,7 @@ mod ch39;
 mod ch40;
 mod ch41;
 mod ch42;
+mod ch43;
 
 mod ch01;
 mod ch02;
@@ -337,5 +338,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The first journey for grain",
         verses: 38,
         run: ch42::run,
+    },
+    Chapter {
+        book: "Genesis",
+        number: 43,
+        title: "The second journey and Simeon’s release",
+        verses: 34,
+        run: ch43::run,
     },
 ];
