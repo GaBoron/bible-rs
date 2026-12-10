@@ -142,3 +142,39 @@ fn the_promised_child_is_born_only_at_the_appointed_chapter() {
             .contains(&("Abram", "Abimelech", "Beersheba"))
     );
 }
+
+#[test]
+fn earlier_birth_and_death_change_the_marriage_chapter() {
+    let before = after(22);
+    assert!(
+        before
+            .person("Rebekah")
+            .unwrap()
+            .parents
+            .contains("Bethuel")
+    );
+    assert_eq!(before.person("Isaac").unwrap().life, Life::Alive);
+    assert!(!before.person("Isaac").unwrap().spouses.contains("Rebekah"));
+    let funeral = after(23);
+    let deed = &funeral.burial_deeds["Machpelah"];
+    assert_eq!(deed.price_shekels, 400);
+    assert_eq!(deed.owner, "Abram");
+    assert!(deed.buried.contains("Sarai"));
+    let marriage = after(24);
+    assert_eq!(marriage.burial_deeds["Machpelah"], *deed);
+    assert_eq!(marriage.person("Sarai").unwrap().life, Life::Dead);
+    assert!(
+        marriage
+            .person("Isaac")
+            .unwrap()
+            .spouses
+            .contains("Rebekah")
+    );
+    assert!(
+        marriage
+            .person("Rebekah")
+            .unwrap()
+            .assets
+            .contains("gold ring")
+    );
+}

@@ -19,6 +19,7 @@ mod ch20;
 mod ch21;
 mod ch22;
 mod ch23;
+mod ch24;
 
 mod ch01;
 mod ch02;
@@ -185,5 +186,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Sarah’s burial and the Machpelah deed",
         verses: 20,
         run: ch23::run,
+    },
+    Chapter {
+        book: "Genesis",
+        number: 24,
+        title: "Rebekah comes to Isaac",
+        verses: 67,
+        run: ch24::run,
     },
 ];
