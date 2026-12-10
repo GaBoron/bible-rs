@@ -466,3 +466,15 @@ fn warning_does_not_release_israel_but_the_passover_does() {
             .is_superset(&warned.exodus.departure_gifts_requested)
     );
 }
+
+#[test]
+fn exodus_carries_josephs_genesis_oath_into_the_wilderness() {
+    let genesis = after(50);
+    let succoth = after_exodus(12);
+    let etham = after_exodus(13);
+    assert!(genesis.joseph_bones_oath);
+    assert!(!succoth.exodus.joseph_bones_carried);
+    assert!(etham.exodus.joseph_bones_carried);
+    assert!(etham.exodus.pillar_guidance);
+    assert_eq!(etham.exodus.camp, Some("Etham"));
+}

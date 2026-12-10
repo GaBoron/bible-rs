@@ -243,6 +243,9 @@ pub struct ExodusState {
     pub departure_gifts_requested: BTreeSet<&'static str>,
     pub passover_memorial_established: bool,
     pub passover_observed_in_egypt: bool,
+    pub firstborn_consecration_established: bool,
+    pub joseph_bones_carried: bool,
+    pub pillar_guidance: bool,
     pub departure_gifts_received: BTreeSet<&'static str>,
     pub camp: Option<Place>,
 }
