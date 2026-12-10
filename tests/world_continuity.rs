@@ -196,3 +196,48 @@ fn abrahams_purchased_plot_is_reused_and_his_estate_passes_to_isaac() {
     assert_eq!(next.isaac_birthright_holder, Some("Jacob"));
     assert!(next.person("Esau").unwrap().parents.contains("Isaac"));
 }
+
+#[test]
+fn the_later_well_and_new_oath_do_not_overwrite_the_original() {
+    let siege = after(26);
+    assert_eq!(siege.well_claims["Beersheba"], "Abram");
+    assert_eq!(siege.well_claims["Shibah"], "Isaac");
+    assert!(siege.disputed_wells.contains("Esek"));
+    assert!(!siege.well_claims.contains_key("Esek"));
+    assert!(
+        siege
+            .agreements
+            .contains(&("Abram", "Abimelech", "Beersheba"))
+    );
+    assert!(
+        siege
+            .agreements
+            .contains(&("Isaac", "Abimelech", "Beersheba"))
+    );
+}
+
+#[test]
+fn household_records_feed_the_next_generation_without_reassigning_parentage() {
+    let before = after(29);
+    assert_eq!(before.servants_of["Bilhah"], "Rachel");
+    assert!(before.person("Joseph").is_none());
+    let next = after(30);
+    assert!(next.person("Dan").unwrap().parents.contains("Bilhah"));
+    assert!(next.person("Joseph").unwrap().parents.contains("Rachel"));
+    assert_eq!(
+        next.person("Judah").unwrap().parents,
+        before.person("Judah").unwrap().parents
+    );
+    assert!(
+        next.person("Jacob")
+            .unwrap()
+            .assets
+            .contains("spotted goats")
+    );
+    assert!(
+        next.person("Laban")
+            .unwrap()
+            .assets
+            .contains("unmarked goats")
+    );
+}

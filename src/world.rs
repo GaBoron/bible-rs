@@ -206,6 +206,7 @@ pub struct World {
     pub bethel_vow: Option<Id>,
     pub jacob_service_years: u16,
     pub servants_of: BTreeMap<Id, Id>,
+    pub flock_terms: Option<(&'static str, &'static str)>,
 }
 
 impl World {
