@@ -44,6 +44,7 @@ mod ch45;
 mod ch46;
 mod ch47;
 mod ch48;
+mod ch49;
 
 mod ch01;
 mod ch02;
@@ -385,5 +386,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Ephraim before Manasseh",
         verses: 22,
         run: ch48::run,
+    },
+    Chapter {
+        book: "Genesis",
+        number: 49,
+        title: "The blessings and death of Israel",
+        verses: 33,
+        run: ch49::run,
     },
 ];

@@ -69,7 +69,14 @@ impl Chapter {
     pub fn render(self) -> String {
         let mut out = format!("{} {} — {}\n", self.book, self.number, self.title);
         for entry in self.execute().trace.entries() {
-            writeln!(out, "{}:{:02} {}", self.number, entry.verse, entry.line).unwrap();
+            writeln!(
+                out,
+                "{}:{:02} {}",
+                self.number,
+                entry.verse,
+                entry.line.replace('\n', "\n     ")
+            )
+            .unwrap();
         }
         out
     }
