@@ -373,3 +373,34 @@ fn the_genesis_registry_runs_through_50_and_no_further() {
         .collect();
     assert_eq!(chapters, (1..=50).collect::<Vec<_>>());
 }
+
+fn after_exodus(number: u16) -> World {
+    CHAPTERS
+        .iter()
+        .find(|chapter| chapter.book == "Exodus" && chapter.number == number)
+        .expect("implemented Exodus chapter")
+        .execute()
+        .world
+}
+
+#[test]
+fn exodus_inherits_the_covenant_without_resurrecting_the_immigrant_generation() {
+    let egypt = after(50);
+    let labor = after_exodus(1);
+    assert_eq!(egypt.burial_deeds, labor.burial_deeds);
+    assert!(labor.joseph_bones_oath && labor.exodus.forced_labor);
+    assert_eq!(labor.person("Joseph").unwrap().life, Life::Dead);
+    assert_eq!(labor.person("Levi").unwrap().life, Life::Dead);
+    let escape = after_exodus(2);
+    let m = escape.person("Moses").unwrap();
+    assert!(
+        m.parents.contains("Moses’s mother")
+            && m.adoptive_parents.contains("Pharaoh’s daughter (Moses)")
+    );
+    assert_eq!(m.place, Some("Midian"));
+    assert!(escape.exodus.covenant_remembered);
+    let call = after_exodus(3);
+    assert_eq!(call.person("Moses").unwrap().place, Some("Horeb"));
+    assert_eq!(call.person("Moses").unwrap().spouses, m.spouses);
+    assert!(call.exodus.moses_commissioned);
+}
