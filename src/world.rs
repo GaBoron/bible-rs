@@ -211,6 +211,10 @@ pub struct World {
     pub esau_gift: BTreeMap<&'static str, Option<u16>>,
     pub esau_gift_accepted: bool,
     pub shechem_parcel: Option<(Id, u16)>,
+    /// Jacob’s conclusion from the tunic is not Joseph’s life status.
+    pub jacob_believes_joseph_dead: bool,
+    pub joseph_sale_silver: Option<u16>,
+    pub joseph_under_authority_of: Option<Id>,
     pub flock_terms: Option<(&'static str, &'static str)>,
 }
 

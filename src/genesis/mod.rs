@@ -32,6 +32,7 @@ mod ch33;
 mod ch34;
 mod ch35;
 mod ch36;
+mod ch37;
 
 mod ch01;
 mod ch02;
@@ -289,5 +290,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The line and chiefs of Edom",
         verses: 43,
         run: ch36::run,
+    },
+    Chapter {
+        book: "Genesis",
+        number: 37,
+        title: "Joseph is taken to Egypt",
+        verses: 36,
+        run: ch37::run,
     },
 ];

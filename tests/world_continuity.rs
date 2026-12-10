@@ -261,3 +261,33 @@ fn esau_receives_the_prepared_gift_and_the_later_shechem_scene_uses_the_same_cit
     );
     assert!(next.places.contains("Shechem"));
 }
+
+#[test]
+fn patriarchal_names_and_the_report_of_josephs_death_are_not_identity_changes() {
+    let peniel = after(32);
+    let bethel = after(35);
+    assert_eq!(peniel.person("Jacob").unwrap().name, "Israel");
+    assert_eq!(
+        bethel.person("Jacob").unwrap().parents,
+        peniel.person("Jacob").unwrap().parents
+    );
+    assert_eq!(bethel.person("Rachel").unwrap().life, Life::Dead);
+    assert!(
+        bethel
+            .person("Benjamin")
+            .unwrap()
+            .parents
+            .contains("Rachel")
+    );
+    assert!(
+        !bethel
+            .person("Rachel")
+            .unwrap()
+            .assets
+            .contains("Laban’s teraphim")
+    );
+    let egypt = after(37);
+    assert!(egypt.jacob_believes_joseph_dead);
+    assert_eq!(egypt.person("Joseph").unwrap().life, Life::Alive);
+    assert_eq!(egypt.joseph_under_authority_of, Some("Potiphar"));
+}
