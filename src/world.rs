@@ -223,8 +223,17 @@ pub enum DepartureOffer {
     WithoutLivestock,
 }
 
+/// The revealed pattern is distinct from what the builders actually finish.
+#[derive(Clone, Debug, Default, PartialEq, Eq)]
+pub struct SanctuaryPlan {
+    pub components: BTreeSet<&'static str>,
+    pub lamp_count: Option<u8>,
+}
+
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
 pub struct ExodusState {
+    pub sanctuary_willing_offering_requested: bool,
+    pub sanctuary_plan: Option<SanctuaryPlan>,
     pub sinai_book_written: bool,
     pub sinai_tribal_pillars: Option<u8>,
     pub sinai_covenant_ratified: bool,
