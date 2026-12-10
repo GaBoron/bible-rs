@@ -246,6 +246,12 @@ pub enum TabletState {
 
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
 pub struct ExodusState {
+    pub made_court_dimensions_cubits: Option<(u8, u8, u8)>,
+    pub sanctuary_accountant: Option<Id>,
+    /// Recorded weights as (talents, sanctuary shekels).
+    pub sanctuary_metal_account: BTreeMap<&'static str, (u32, u32)>,
+    pub sanctuary_census_count: Option<u32>,
+    pub census_silver_gerahs: Option<u64>,
     pub made_lamp_count: Option<u8>,
     pub sanctuary_material_surplus: bool,
     pub made_curtain_groups: BTreeMap<&'static str, (u8, u8)>,
