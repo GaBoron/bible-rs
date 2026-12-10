@@ -254,6 +254,8 @@ pub struct ExodusState {
     pub sabbath_manna_portion: Option<u8>,
     pub sabbath_observed: bool,
     pub manna_memorial_omers: Option<u8>,
+    pub judicial_group_sizes: BTreeSet<u16>,
+    pub hard_cases_referred_to: Option<Id>,
     pub departure_gifts_received: BTreeSet<&'static str>,
     pub camp: Option<Place>,
 }
