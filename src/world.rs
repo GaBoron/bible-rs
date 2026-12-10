@@ -215,6 +215,9 @@ pub struct World {
     pub jacob_believes_joseph_dead: bool,
     pub joseph_sale_silver: Option<u16>,
     pub joseph_under_authority_of: Option<Id>,
+    pub joseph_oversees: Option<&'static str>,
+    pub cupbearer_restored: bool,
+    pub cupbearer_recall_pending: bool,
     pub flock_terms: Option<(&'static str, &'static str)>,
 }
 

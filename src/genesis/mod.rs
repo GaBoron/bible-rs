@@ -34,6 +34,7 @@ mod ch35;
 mod ch36;
 mod ch37;
 mod ch38;
+mod ch39;
 
 mod ch01;
 mod ch02;
@@ -305,5 +306,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Judah and Tamar’s pledge",
         verses: 30,
         run: ch38::run,
+    },
+    Chapter {
+        book: "Genesis",
+        number: 39,
+        title: "Joseph in Potiphar’s house and in prison",
+        verses: 23,
+        run: ch39::run,
     },
 ];
