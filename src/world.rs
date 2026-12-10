@@ -83,6 +83,7 @@ pub enum Structure {
     Altar,
     Well,
     Vineyard,
+    Pillar,
 }
 
 #[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
@@ -203,6 +204,8 @@ pub struct World {
     pub estranged_brothers: BTreeSet<(Id, Id)>,
     pub disputed_wells: BTreeSet<Place>,
     pub bethel_vow: Option<Id>,
+    pub jacob_service_years: u16,
+    pub servants_of: BTreeMap<Id, Id>,
 }
 
 impl World {
