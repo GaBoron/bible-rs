@@ -199,6 +199,10 @@ pub struct World {
     pub burial_deeds: BTreeMap<Place, BurialDeed>,
     /// Title transferred by oath in Genesis 25, distinct from a blessing.
     pub isaac_birthright_holder: Option<Id>,
+    pub primary_blessing_recipient: Option<Id>,
+    pub estranged_brothers: BTreeSet<(Id, Id)>,
+    pub disputed_wells: BTreeSet<Place>,
+    pub bethel_vow: Option<Id>,
 }
 
 impl World {
