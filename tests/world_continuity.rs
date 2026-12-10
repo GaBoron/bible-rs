@@ -404,3 +404,26 @@ fn exodus_inherits_the_covenant_without_resurrecting_the_immigrant_generation() 
     assert_eq!(call.person("Moses").unwrap().spouses, m.spouses);
     assert!(call.exodus.moses_commissioned);
 }
+
+#[test]
+fn later_genealogy_names_existing_people_and_labor_policy_has_consequences() {
+    let public_signs = after_exodus(4);
+    assert_eq!(public_signs.exodus.spokesman, Some("Aaron"));
+    assert!(public_signs.exodus.israel_receptive);
+    let quota = after_exodus(5).exodus.brick_policy.unwrap();
+    assert!(!quota.state_supplies_straw && quota.existing_quota_retained);
+    let genealogy = after_exodus(6);
+    assert!(!genealogy.exodus.israel_receptive);
+    let original = public_signs.person("Moses").unwrap();
+    let named = genealogy.person("Moses").unwrap();
+    assert_eq!(original.parents, named.parents);
+    assert_eq!(original.adoptive_parents, named.adoptive_parents);
+    assert_eq!(genealogy.person("Moses’s mother").unwrap().name, "Jochebed");
+    assert!(
+        genealogy
+            .person("Moses’s father")
+            .unwrap()
+            .parents
+            .contains("Kohath")
+    );
+}
