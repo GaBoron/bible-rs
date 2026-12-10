@@ -1,11 +1,5 @@
-use crate::Trace;
-
-#[derive(PartialEq, Eq)]
-enum Lot {
-    InSodom,
-    Captive,
-    Returned,
-}
+use crate::world::ABRAHAM;
+use crate::{Trace, World};
 
 const INVADERS: [(&str, &str); 4] = [
     ("Amraphel", "Shinar"),
@@ -16,9 +10,7 @@ const INVADERS: [(&str, &str); 4] = [
 const CITIES: [&str; 5] = ["Sodom", "Gomorrah", "Admah", "Zeboiim", "Bela (Zoar)"];
 const ALLIES: [&str; 3] = ["Aner", "Eshcol", "Mamre"];
 
-pub fn run() -> Trace {
-    let mut t = Trace::default();
-    let mut lot = Lot::InSodom;
+pub fn run(world: &mut World, t: &mut Trace) {
     let kings = INVADERS
         .iter()
         .map(|(king, land)| format!("{king} of {land}"))
@@ -54,14 +46,16 @@ pub fn run() -> Trace {
         "The invaders seize the goods and food of Sodom and Gomorrah.",
     );
     // 14:12–16 changes the fate of a named captive as well as the captured property.
-    assert!(lot == Lot::InSodom);
-    lot = Lot::Captive;
+    assert_eq!(world.person("Lot").unwrap().place, Some("Sodom"));
+    world.capture("Lot");
+    world.move_to("Lot", "Captivity");
     t.note(
         12,
         "Lot, Abram's nephew who lives in Sodom, is taken with his possessions.",
     );
+    assert_eq!(world.person(ABRAHAM).unwrap().place, Some("Mamre"));
     t.note(13,"An escapee brings news to Abram the Hebrew at the oaks of Mamre, whose household allies include Eshcol and Aner.");
-    assert!(lot == Lot::Captive);
+    assert!(world.captives.contains("Lot"));
     t.note(
         14,
         "On hearing this, Abram leads his 318 trained household men in pursuit to Dan.",
@@ -70,7 +64,8 @@ pub fn run() -> Trace {
         15,
         "Abram defeats the enemy and pursues them toward Hobah beyond Damascus.",
     );
-    lot = Lot::Returned;
+    world.free("Lot");
+    world.move_to("Lot", "Sodom");
     t.note(
         16,
         "Abram brings back Lot, the other people, and the possessions.",
@@ -110,6 +105,5 @@ pub fn run() -> Trace {
             ALLIES.join(", ")
         ),
     );
-    assert!(lot == Lot::Returned);
-    t
+    assert!(!world.captives.contains("Lot"));
 }

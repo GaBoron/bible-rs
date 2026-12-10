@@ -1,39 +1,16 @@
-use crate::Trace;
+use crate::world::{ABRAHAM, SARAH};
+use crate::{Trace, World};
 
-#[derive(PartialEq, Eq)]
-enum Custody {
-    WithAbraham,
-    WithAbimelech,
-}
-struct Gerar {
-    sarah: Custody,
-    household_healed: bool,
-}
-
-impl Gerar {
-    /// 20:7 and 17: restoration comes before the promised prayer and healing.
-    fn restore(&mut self) {
-        assert!(self.sarah == Custody::WithAbimelech);
-        self.sarah = Custody::WithAbraham;
-    }
-
-    fn heal_after_prayer(&mut self) {
-        assert!(self.sarah == Custody::WithAbraham);
-        self.household_healed = true;
-    }
-}
-
-pub fn run() -> Trace {
-    let mut t = Trace::default();
-    let mut gerar = Gerar {
-        sarah: Custody::WithAbraham,
-        household_healed: false,
-    };
+pub fn run(world: &mut World, t: &mut Trace) {
+    assert_eq!(world.person(ABRAHAM).unwrap().name, "Abraham");
+    world.relocate(&[ABRAHAM, SARAH], "Gerar");
+    world.born("Abimelech", "Abimelech", &[]);
+    world.move_to("Abimelech", "Gerar");
     t.note(
         1,
         "Abraham goes toward the Negev, between Kadesh and Shur, and sojourns in Gerar.",
     );
-    gerar.sarah = Custody::WithAbimelech;
+    world.move_to(SARAH, "Abimelech’s house");
     t.note(
         2,
         "Abraham calls Sarah his sister; Abimelech king of Gerar takes her.",
@@ -68,27 +45,38 @@ pub fn run() -> Trace {
         "Abimelech asks what Abraham saw in Gerar that prompted it.",
     );
     t.note(11,"Abraham says he feared there was no fear of God there and that he would be killed for his wife.");
+    // 20:12 first gives Sarah’s paternal relation; attach it to the existing Sarah.
+    world.parentage("Terah", SARAH, "Sarah");
     t.note(
         12,
         "He says Sarah shares his father, but not his mother, and became his wife.",
     );
     t.note(13,"He explains that since leaving his father's house, he had asked Sarah to call him her brother wherever they traveled.");
-    gerar.restore();
+    // 20:7 and 17: restore Sarah to the same household before Abraham intercedes.
+    assert_eq!(
+        world.person(SARAH).unwrap().place,
+        Some("Abimelech’s house")
+    );
+    world.move_to(SARAH, world.person(ABRAHAM).unwrap().place.unwrap());
+    world.possessions(ABRAHAM, &["sheep", "cattle", "servants"]);
     t.note(
         14,
         "Abimelech gives Abraham livestock and servants and returns Sarah to him.",
     );
     t.note(15, "Abimelech tells him to settle anywhere in his land.");
+    world.possessions(ABRAHAM, &["Abimelech’s thousand pieces of silver"]);
     t.note(
         16,
         "He tells Sarah that a thousand pieces of silver are given as a public vindication.",
     );
-    gerar.heal_after_prayer();
+    assert_eq!(
+        world.person(SARAH).unwrap().place,
+        world.person(ABRAHAM).unwrap().place
+    );
+    world.gerar_household_healed = true;
     t.note(17,"Abraham prays, and God heals Abimelech, his wife, and his servants so they can bear children.");
     t.note(
         18,
         "The LORD had closed the wombs of Abimelech's house because of Sarah.",
     );
-    assert!(gerar.household_healed);
-    t
 }

@@ -1,24 +1,16 @@
-use crate::Trace;
+use crate::world::Creation;
+use crate::{Trace, World};
 
-#[derive(Default)]
-struct World {
-    day: u8,
-    light: bool,
-    sky: bool,
-    dry_land: bool,
-    plants: Vec<&'static str>,
-    lights: Vec<(&'static str, &'static str)>,
-    habitats: Vec<(&'static str, &'static str)>,
-    humans_in_divine_image: bool,
-}
-
-impl World {
+impl Creation {
     // Genesis 1 closes each day with evening and morning, not a clock time.
     fn end_day(&mut self, trace: &mut Trace, verse: u16, prelude: &str) {
-        self.day += 1;
+        self.completed_days += 1;
         trace.note(
             verse,
-            format!("{prelude}Evening and morning. Day {} complete.", self.day),
+            format!(
+                "{prelude}Evening and morning. Day {} complete.",
+                self.completed_days
+            ),
         );
     }
 
@@ -66,9 +58,8 @@ impl World {
     }
 }
 
-pub fn run() -> Trace {
-    let mut world = World::default();
-    let mut trace = Trace::default();
+pub fn run(world: &mut World, trace: &mut Trace) {
+    let world = &mut world.creation;
     trace.note(1, "God creates the heavens and the earth.");
     trace.note(
         2,
@@ -82,11 +73,7 @@ pub fn run() -> Trace {
         4,
         "God sees that the light is good and separates it from darkness.",
     );
-    world.end_day(
-        &mut trace,
-        5,
-        "Light is called day; darkness is called night. ",
-    );
+    world.end_day(trace, 5, "Light is called day; darkness is called night. ");
 
     trace.note(6, "God calls for an expanse between the waters.");
     world.sky = true;
@@ -95,7 +82,7 @@ pub fn run() -> Trace {
         "The expanse separates the waters below from the waters above.",
     );
     // 1:8 calls the expanse sky; 1:9 only gathers the waters below it.
-    world.end_day(&mut trace, 8, "God names it sky. ");
+    world.end_day(trace, 8, "God names it sky. ");
     world.dry_land = true;
     trace.note(
         9,
@@ -106,12 +93,12 @@ pub fn run() -> Trace {
         "God names the dry land earth, the waters seas, and sees that it is good.",
     );
     trace.note(11, "God calls for grass, seed-bearing herbs, and trees bearing seeded fruit of their own kinds.");
-    world.seed_land(&mut trace);
-    world.end_day(&mut trace, 13, "");
+    world.seed_land(trace);
+    world.end_day(trace, 13, "");
 
     trace.note(14, "God calls for lights in the sky to mark seasons, days, and years, and distinguish day from night.");
     trace.note(15, "Those lights are to illuminate the earth; it is so.");
-    world.place_lights(&mut trace);
+    world.place_lights(trace);
     trace.note(
         17,
         "God places the lights in the expanse to illuminate the earth.",
@@ -120,7 +107,7 @@ pub fn run() -> Trace {
         18,
         "They govern day and night and separate light from darkness. God sees that it is good.",
     );
-    world.end_day(&mut trace, 19, "");
+    world.end_day(trace, 19, "");
 
     trace.note(
         20,
@@ -144,7 +131,7 @@ pub fn run() -> Trace {
         22,
         "God blesses them to multiply and fill the seas and the earth.",
     );
-    world.end_day(&mut trace, 23, "");
+    world.end_day(trace, 23, "");
 
     trace.note(
         24,
@@ -185,6 +172,5 @@ pub fn run() -> Trace {
         30,
         "God assigns green plants to the beasts, birds, and creeping creatures for food.",
     );
-    world.end_day(&mut trace, 31, "God sees that all of it is very good. ");
-    trace
+    world.end_day(trace, 31, "God sees that all of it is very good. ");
 }

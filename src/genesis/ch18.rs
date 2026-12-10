@@ -1,19 +1,9 @@
-use crate::Trace;
+use crate::world::{ABRAHAM, SARAH};
+use crate::{Heir, Trace, World};
 
-struct Intercession {
-    threshold: u8,
-}
-impl Intercession {
-    // 18:26–32 records the thresholds accepted in dialogue, not a census of Sodom.
-    fn lower(&mut self, count: u8) {
-        assert!(count < self.threshold);
-        self.threshold = count;
-    }
-}
-
-pub fn run() -> Trace {
-    let mut t = Trace::default();
+pub fn run(world: &mut World, t: &mut Trace) {
     let guests = 3;
+    assert_eq!(world.person(ABRAHAM).unwrap().place, Some("Mamre"));
     t.note(
         1,
         "The LORD appears near the oaks of Mamre while Abraham sits at his tent in the day's heat.",
@@ -50,6 +40,11 @@ pub fn run() -> Trace {
     t.note(
         9,
         "They ask where Sarah is; Abraham says she is in the tent.",
+    );
+    assert!(world.covenants.isaac_birth_promised);
+    assert_eq!(
+        world.covenants.abraham_heir,
+        Some(Heir::Named(world.promised_children[SARAH]))
     );
     t.note(10,"The visitor promises to return about this time next year, when Sarah will have a son. She hears from the tent door.");
     t.note(
@@ -109,12 +104,12 @@ pub fn run() -> Trace {
         25,
         "He appeals to the Judge of all the earth not to treat the righteous like the wicked.",
     );
-    let mut request = Intercession { threshold: 50 };
+    world.sodom_threshold = Some(50);
     t.note(
         26,
         format!(
             "The LORD agrees to spare the whole city if he finds {} righteous people.",
-            request.threshold
+            world.sodom_threshold.unwrap()
         ),
     );
     t.note(
@@ -128,12 +123,13 @@ pub fn run() -> Trace {
         (31, 20, "venturing to speak again"),
         (32, 10, "asking one last time"),
     ] {
-        request.lower(threshold);
+        // This is an agreed threshold, not a count of Sodom's residents.
+        assert!(threshold < world.sodom_threshold.unwrap());
+        world.sodom_threshold = Some(threshold);
         t.note(verse,format!("Abraham pleads {appeal}; the LORD agrees not to destroy the city if {threshold} are found."));
     }
     t.note(
         33,
         "The LORD departs when the conversation ends, and Abraham goes home.",
     );
-    t
 }

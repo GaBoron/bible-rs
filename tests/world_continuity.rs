@@ -1,0 +1,125 @@
+use bible_rs::{ArkStage, CHAPTERS, Heir, Life, Structure, Tree, World};
+use std::process::Command;
+
+fn after(number: u16) -> World {
+    CHAPTERS
+        .iter()
+        .find(|ch| ch.book == "Genesis" && ch.number == number)
+        .unwrap()
+        .execute()
+        .world
+}
+
+#[test]
+fn creation_recount_does_not_reset_eden_or_the_family() {
+    let creation = after(1).creation;
+    assert_eq!(creation.completed_days, 6);
+    let garden = after(2);
+    assert!(garden.creation.seventh_day_rest);
+    assert!(garden.eden.allows(Tree::Life));
+    assert!(!garden.eden.allows(Tree::Knowledge));
+    let fall = after(3);
+    assert_eq!(fall.creation, garden.creation);
+    assert_eq!(fall.eden.rivers, garden.eden.rivers);
+    assert!(!fall.eden.allows(Tree::Life));
+    assert_eq!(fall.person("Eve").unwrap().name, "Eve");
+    assert!(fall.person("Adam").unwrap().knows_good_and_evil);
+    let family = after(5);
+    assert_eq!(family.person("Abel").unwrap().life, Life::Dead);
+    assert!(family.person("Seth").unwrap().parents.contains("Eve"));
+    assert!(
+        family
+            .person("Enoch (Cain)")
+            .unwrap()
+            .parents
+            .contains("Cain")
+    );
+    assert_eq!(family.person("Enoch (Seth)").unwrap().life, Life::Taken);
+    assert_eq!(family.person("Adam").unwrap().lifespan, Some(930));
+}
+
+#[test]
+fn one_ark_is_prepared_floated_and_emptied_then_the_covenant_is_kept() {
+    let plan = after(6);
+    assert_eq!(plan.ark.stage, ArkStage::Prepared);
+    assert!(!plan.covenants.noah_established);
+    let flood = after(7);
+    assert_eq!(flood.ark.stage, ArkStage::Afloat);
+    assert_eq!(flood.ark.dimensions_cubits, plan.ark.dimensions_cubits);
+    assert_eq!(flood.person("Noah").unwrap().place, Some("Ark"));
+    assert_eq!(flood.ark.passengers.len(), 8);
+    let landing = after(8);
+    assert_eq!(landing.ark.stage, ArkStage::Emptied);
+    assert_eq!(landing.ark.passengers, flood.ark.passengers);
+    assert!(landing.ark.receding_observed);
+    assert!(
+        landing
+            .ark
+            .passengers
+            .iter()
+            .all(|id| landing.person(id).unwrap().place == Some("Ararat"))
+    );
+    let covenant = after(10);
+    assert!(covenant.covenants.noah_established && covenant.covenants.noah_includes_creatures);
+    assert_eq!(covenant.covenants.noah_sign, Some("bow in the cloud"));
+    assert_eq!(covenant.person("Noah").unwrap().lifespan, Some(950));
+    assert!(covenant.person("Canaan").unwrap().parents.contains("Ham"));
+}
+
+#[test]
+fn babel_recount_and_abrahams_journeys_preserve_existing_objects() {
+    let before = after(10);
+    let after_babel = after(11);
+    assert!(after_babel.babel.scattered && !after_babel.babel.building);
+    assert_eq!(before.clan_children, after_babel.clan_children);
+    assert_ne!(
+        after_babel.person("Nahor (elder)").unwrap().parents,
+        after_babel.person("Nahor (younger)").unwrap().parents
+    );
+    let egypt = after(12);
+    assert!(egypt.buildings["Bethel–Ai"].contains(&("Abram’s altar", Structure::Altar)));
+    let split = after(13);
+    assert_eq!(split.person("Lot").unwrap().place, Some("Sodom"));
+    let rescue = after(14);
+    assert_eq!(
+        rescue.person("Lot").unwrap().assets,
+        split.person("Lot").unwrap().assets
+    );
+    assert!(rescue.captives.is_empty() && rescue.sequestered_goods.is_empty());
+    assert_eq!(rescue.buildings["Bethel–Ai"], egypt.buildings["Bethel–Ai"]);
+}
+
+#[test]
+fn renaming_does_not_replace_family_state_or_create_the_promised_child_early() {
+    let before = after(16);
+    let promise = after(17);
+    assert_eq!(promise.people().len(), before.people().len());
+    assert_eq!(promise.person("Abram").unwrap().name, "Abraham");
+    assert_eq!(promise.person("Sarai").unwrap().name, "Sarah");
+    assert!(promise.person("Ishmael").unwrap().parents.contains("Abram"));
+    assert_eq!(promise.person("Ishmael").unwrap().ages["covenant sign"], 13);
+    assert_eq!(promise.covenants.abraham_heir, Some(Heir::Named("Isaac")));
+    assert!(
+        promise.person("Isaac").is_none(),
+        "a promise is not a birth"
+    );
+    let sodom = after(19);
+    assert!(sodom.destroyed_places.contains("Sodom") && sodom.spared_locations.contains("Zoar"));
+    let gerar = after(20);
+    assert_eq!(gerar.person("Sarai").unwrap().place, Some("Gerar"));
+    assert!(gerar.person("Sarai").unwrap().spouses.contains("Abram"));
+    assert!(gerar.gerar_household_healed);
+}
+
+#[test]
+fn cli_runs_chapter_20_without_printing_the_replayed_chapters() {
+    let out = Command::new(env!("CARGO_BIN_EXE_bible-rs"))
+        .args(["Genesis", "20"])
+        .output()
+        .unwrap();
+    assert!(out.status.success());
+    let text = String::from_utf8(out.stdout).unwrap();
+    assert_eq!(text.lines().count(), 19);
+    assert!(text.starts_with("Genesis 20"));
+    assert!(text.lines().skip(1).all(|line| line.starts_with("20:")));
+}

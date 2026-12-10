@@ -1,21 +1,7 @@
-use super::ch02::{self, Eden, Location, Tree};
-use crate::Trace;
+use crate::world::Clothing;
+use crate::{Trace, Tree, World};
 
-#[derive(PartialEq, Eq, Debug)]
-enum Clothing {
-    None,
-    FigLeaves,
-    Skins,
-}
-
-struct Pair {
-    has_eaten: bool,
-    clothing: Clothing,
-    hiding: bool,
-    name: Option<&'static str>,
-}
-
-fn enact(eden: &mut Eden, pair: &mut Pair, trace: &mut Trace) {
+pub fn run(world: &mut World, trace: &mut Trace) {
     trace.note(1, "The serpent, the craftiest of the field animals, asks the woman whether God really forbade every tree.");
     trace.note(2, "The woman says they may eat fruit from the garden.");
     trace.note(3, "She names the exception in the middle, and says they are not to eat or touch it lest they die.");
@@ -26,20 +12,24 @@ fn enact(eden: &mut Eden, pair: &mut Pair, trace: &mut Trace) {
     );
 
     // 3:6 is a violation of the rule introduced in 2:17, not a change to it.
-    assert!(!eden.allows(Tree::Knowledge) && eden.location == Location::Garden);
-    pair.has_eaten = true;
+    assert!(!world.eden.allows(Tree::Knowledge));
+    for id in ["Eve", "Adam"] {
+        assert_eq!(world.person(id).unwrap().place, Some("Eden"));
+        world.person_mut(id).knows_good_and_evil = true;
+    }
     trace.note(6, "Seeing food, beauty, and the promise of wisdom, the woman eats and also gives the fruit to her husband, who eats.");
-    if pair.has_eaten {
-        pair.clothing = Clothing::FigLeaves;
+    for id in ["Adam", "Eve"] {
+        let person = world.person_mut(id);
+        if person.knows_good_and_evil {
+            person.clothing = Clothing::FigLeaves;
+        }
     }
     trace.note(
         7,
         "Their eyes open. They know they are naked and sew fig leaves into coverings.",
     );
-    pair.hiding = true;
     trace.note(8, "Hearing the LORD God walking in the garden in the cool of the day, both hide among the trees.");
     trace.note(9, "The LORD God calls to the man: Where are you?");
-    assert!(pair.hiding);
     trace.note(
         10,
         "The man answers that he heard God, was afraid because he was naked, and hid.",
@@ -62,64 +52,35 @@ fn enact(eden: &mut Eden, pair: &mut Pair, trace: &mut Trace) {
         16,
         "God tells the woman of pain in childbirth, desire for her husband, and his rule over her.",
     );
+    world.cursed_ground.insert("Adam");
     trace.note(17, "Because the man listened to his wife and ate, the ground is cursed, and he will eat from it with labor all his days.");
     trace.note(18, "The ground will bring forth thorns and thistles, and the man will eat the plants of the field.");
     trace.note(19, "He will eat bread by his sweat until he returns to the ground: taken from dust, to dust he will return.");
 
-    pair.name = Some("Eve");
+    world.rename("Eve", "Eve");
     trace.note(
         20,
         format!(
             "The man names his wife {} because she is to be the mother of all the living.",
-            pair.name.unwrap()
+            world.person("Eve").unwrap().name
         ),
     );
-    pair.clothing = Clothing::Skins;
+    for id in ["Adam", "Eve"] {
+        world.person_mut(id).clothing = Clothing::Skins;
+    }
     trace.note(
         21,
         "The LORD God makes garments of skins and clothes them both.",
     );
 
-    assert!(eden.allows(Tree::Life));
+    assert!(world.eden.allows(Tree::Life));
     trace.note(22, "God says the man now knows good and evil like one of them, and must not take from the tree of life and live forever.");
-    eden.location = Location::Outside;
+    world.relocate(&["Adam", "Eve"], "Outside Eden");
     trace.note(
         23,
         "The LORD God sends the man out of Eden to cultivate the ground from which he was taken.",
     );
-    eden.guard_at_east = true;
-    assert!(!eden.allows(Tree::Life));
+    world.eden.east_guard = true;
+    assert!(!world.eden.allows(Tree::Life));
     trace.note(24, "Cherubim and a flame of a sword turning every way guard the way to the tree of life east of Eden.");
-}
-
-fn initial_state() -> (Eden, Pair) {
-    // Reuse the end state of chapter 2, without printing its verses again.
-    (
-        ch02::setup(&mut Trace::default()),
-        Pair {
-            has_eaten: false,
-            clothing: Clothing::None,
-            hiding: false,
-            name: None,
-        },
-    )
-}
-
-pub fn run() -> Trace {
-    let (mut eden, mut pair) = initial_state();
-    let mut trace = Trace::default();
-    enact(&mut eden, &mut pair, &mut trace);
-    trace
-}
-
-#[test]
-fn the_fall_changes_access_to_the_tree_of_life() {
-    let (mut eden, mut pair) = initial_state();
-    assert!(eden.allows(Tree::Life));
-    enact(&mut eden, &mut pair, &mut Trace::default());
-    assert!(pair.has_eaten);
-    assert_eq!(pair.clothing, Clothing::Skins);
-    assert_eq!(pair.name, Some("Eve"));
-    assert_eq!(eden.location, Location::Outside);
-    assert!(!eden.allows(Tree::Life));
 }

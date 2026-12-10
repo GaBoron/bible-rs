@@ -1,30 +1,21 @@
-use crate::Trace;
+use crate::world::LOT_WIFE;
+use crate::{Life, Trace, World};
 
-#[derive(PartialEq, Eq)]
-enum Refuge {
-    Sodom,
-    Outside,
-    Zoar,
-    Cave,
-}
-struct Escape {
-    stage: Refuge,
-    wife_looked_back: bool,
-}
-
-impl Escape {
-    // In 19:21–24 the granted refuge must be reached before judgment falls.
-    fn can_overthrow(&self) -> bool {
-        self.stage == Refuge::Zoar
+pub fn run(world: &mut World, t: &mut Trace) {
+    assert_eq!(world.person("Lot").unwrap().place, Some("Sodom"));
+    assert_eq!(world.sodom_threshold, Some(10));
+    world.born(LOT_WIFE, LOT_WIFE, &[]);
+    world.marry("Lot", LOT_WIFE);
+    let family = [
+        "Lot",
+        LOT_WIFE,
+        "Lot’s elder daughter",
+        "Lot’s younger daughter",
+    ];
+    for daughter in &family[2..] {
+        world.born(daughter, daughter, &["Lot", LOT_WIFE]);
     }
-}
-
-pub fn run() -> Trace {
-    let mut t = Trace::default();
-    let mut lot = Escape {
-        stage: Refuge::Sodom,
-        wife_looked_back: false,
-    };
+    world.relocate(&family, "Sodom");
     t.note(
         1,
         "Two angels reach Sodom in the evening. Lot sees them at the city gate and bows.",
@@ -73,8 +64,7 @@ pub fn run() -> Trace {
         15,
         "At dawn the angels urge Lot to take his wife and two daughters and leave.",
     );
-    assert!(lot.stage == Refuge::Sodom);
-    lot.stage = Refuge::Outside;
+    world.relocate(&family, "Outside Sodom");
     t.note(16,"Lot hesitates. In the LORD's mercy, the visitors take the four by the hands and lead them outside.");
     t.note(
         17,
@@ -86,25 +76,33 @@ pub fn run() -> Trace {
         "Grateful for being spared, Lot fears he will die before reaching the mountains.",
     );
     t.note(20, "He asks instead to flee to a small town nearby.");
+    world.spared_locations.insert("Zoar");
     t.note(
         21,
         "The request is granted; the town will not be overthrown.",
     );
-    assert!(!lot.can_overthrow());
+    assert_ne!(world.person("Lot").unwrap().place, Some("Zoar"));
     t.note(
         22,
         "He is told to hurry, because the judgment waits for his arrival; the town is called Zoar.",
     );
-    lot.stage = Refuge::Zoar;
+    world.relocate(
+        &["Lot", "Lot’s elder daughter", "Lot’s younger daughter"],
+        "Zoar",
+    );
     t.note(23, "The sun has risen when Lot reaches Zoar.");
-    assert!(lot.can_overthrow());
+    // The judgment waits for Lot to reach the granted refuge (19:21–24).
+    assert_eq!(world.person("Lot").unwrap().place, Some("Zoar"));
+    assert!(world.spared_locations.contains("Zoar"));
+    world.destroyed_places.extend(["Sodom", "Gomorrah"]);
     t.note(24, "The LORD rains sulfur and fire on Sodom and Gomorrah.");
     t.note(
         25,
         "The cities, plain, inhabitants, and vegetation are overthrown.",
     );
-    lot.wife_looked_back = true;
-    if lot.wife_looked_back {
+    {
+        world.person_mut(LOT_WIFE).life = Life::Transformed;
+        world.move_to(LOT_WIFE, "Plain outside Sodom");
         t.note(26, "Lot's wife looks back and becomes a pillar of salt.");
     }
     t.note(
@@ -119,7 +117,10 @@ pub fn run() -> Trace {
         29,
         "In destroying the cities, God remembers Abraham and sends Lot out of the overthrow.",
     );
-    lot.stage = Refuge::Cave;
+    world.relocate(
+        &["Lot", "Lot’s elder daughter", "Lot’s younger daughter"],
+        "Mountain cave",
+    );
     t.note(
         30,
         "Afraid to stay in Zoar, Lot settles in a mountain cave with his daughters.",
@@ -152,6 +153,4 @@ pub fn run() -> Trace {
             format!("The {mother} daughter bears {child}, ancestor of the {people}."),
         );
     }
-    assert!(lot.stage == Refuge::Cave);
-    t
 }

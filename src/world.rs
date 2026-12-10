@@ -1,0 +1,300 @@
+use std::collections::{BTreeMap, BTreeSet};
+
+#[derive(Clone, Debug, Default, PartialEq, Eq)]
+pub struct Creation {
+    pub completed_days: u8,
+    pub seventh_day_rest: bool,
+    pub(crate) light: bool,
+    pub(crate) sky: bool,
+    pub(crate) dry_land: bool,
+    pub(crate) plants: Vec<&'static str>,
+    pub(crate) lights: Vec<(&'static str, &'static str)>,
+    pub(crate) habitats: Vec<(&'static str, &'static str)>,
+    pub(crate) humans_in_divine_image: bool,
+}
+
+/// Canonical identity, separate from a changeable display name.
+pub type Id = &'static str;
+pub type Place = &'static str;
+pub(crate) const ABRAHAM: Id = "Abram";
+pub(crate) const SARAH: Id = "Sarai";
+pub(crate) const LOT_WIFE: Id = "Lot's wife";
+pub(crate) const ENOCH_CAIN: Id = "Enoch (Cain)";
+pub(crate) const ENOCH_SETH: Id = "Enoch (Seth)";
+pub(crate) const LAMECH_CAIN: Id = "Lamech (Cain)";
+pub(crate) const LAMECH_SETH: Id = "Lamech (Seth)";
+
+/// Taken models Genesis 5:24 without inventing a death.
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
+pub enum Life {
+    #[default]
+    Unstated,
+    Alive,
+    Dead,
+    Taken,
+    Transformed,
+}
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
+pub enum Clothing {
+    #[default]
+    None,
+    FigLeaves,
+    Skins,
+}
+
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct Person {
+    pub name: &'static str,
+    pub life: Life,
+    pub place: Option<Place>,
+    /// Explicit observations, not a synchronized calendar for the whole cast.
+    pub ages: BTreeMap<&'static str, u16>,
+    /// A genealogy may close out a lifespan without advancing the current scene.
+    pub lifespan: Option<u16>,
+    pub parents: BTreeSet<Id>,
+    pub spouses: BTreeSet<Id>,
+    pub assets: BTreeSet<&'static str>,
+    pub clothing: Clothing,
+    pub knows_good_and_evil: bool,
+    pub covenant_sign: bool,
+}
+
+impl Person {
+    fn new(name: &'static str) -> Self {
+        Self {
+            name,
+            life: Life::Unstated,
+            place: None,
+            ages: BTreeMap::new(),
+            lifespan: None,
+            parents: BTreeSet::new(),
+            spouses: BTreeSet::new(),
+            assets: BTreeSet::new(),
+            clothing: Clothing::None,
+            knows_good_and_evil: false,
+            covenant_sign: false,
+        }
+    }
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord)]
+pub enum Structure {
+    City,
+    Altar,
+    Well,
+    Vineyard,
+}
+
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
+pub enum ArkStage {
+    #[default]
+    NotBuilt,
+    Prepared,
+    Loaded,
+    Sealed,
+    Afloat,
+    Resting,
+    Emptied,
+}
+
+#[derive(Clone, Debug, Default, PartialEq, Eq)]
+pub struct Ark {
+    pub stage: ArkStage,
+    pub dimensions_cubits: [u16; 3],
+    pub decks: u8,
+    pub pitch_inside_and_out: bool,
+    pub passengers: BTreeSet<Id>,
+    pub provisions: bool,
+    pub place: Option<Place>,
+    pub flood_days: Option<u16>,
+    pub receding_observed: bool,
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Tree {
+    OrdinaryFruit,
+    Knowledge,
+    Life,
+}
+
+#[derive(Clone, Debug, Default, PartialEq, Eq)]
+pub struct Eden {
+    pub planted: bool,
+    pub prohibition_given: bool,
+    pub east_guard: bool,
+    pub rivers: Vec<&'static str>,
+}
+impl Eden {
+    pub fn allows(&self, tree: Tree) -> bool {
+        self.planted
+            && match tree {
+                Tree::OrdinaryFruit => true,
+                Tree::Knowledge => !self.prohibition_given,
+                Tree::Life => !self.east_guard,
+            }
+    }
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Heir {
+    Household,
+    AbramOffspring,
+    Named(Id),
+}
+
+#[derive(Clone, Debug, Default, PartialEq, Eq)]
+pub struct Covenants {
+    pub noah_promised: bool,
+    pub noah_established: bool,
+    pub noah_includes_creatures: bool,
+    pub no_world_destroying_flood: bool,
+    pub noah_sign: Option<&'static str>,
+    pub abraham_heir: Option<Heir>,
+    pub abraham_land: Option<(Place, Place)>,
+    pub abraham_sign_age_days: Option<u8>,
+    pub ishmael_princes: Option<u8>,
+    pub isaac_birth_promised: bool,
+}
+
+#[derive(Clone, Debug, Default, PartialEq, Eq)]
+pub struct Babel {
+    pub shared_speech: bool,
+    pub building: bool,
+    pub scattered: bool,
+}
+
+#[derive(Clone, Debug, Default, PartialEq, Eq)]
+pub struct World {
+    pub creation: Creation,
+    pub eden: Eden,
+    pub ark: Ark,
+    pub covenants: Covenants,
+    pub babel: Babel,
+    people: BTreeMap<Id, Person>,
+    pub clan_children: BTreeMap<&'static str, Vec<&'static str>>,
+    pub places: BTreeSet<Place>,
+    pub buildings: BTreeMap<Place, BTreeSet<(&'static str, Structure)>>,
+    pub destroyed_places: BTreeSet<Place>,
+    pub cain_protection: Option<u8>,
+    pub cursed_ground: BTreeSet<Id>,
+    pub captives: BTreeSet<Id>,
+    pub sequestered_goods: BTreeMap<Id, BTreeSet<&'static str>>,
+    pub pregnancy: BTreeMap<Id, Id>,
+    pub promised_children: BTreeMap<Id, Id>,
+    pub spared_locations: BTreeSet<Place>,
+    pub sodom_threshold: Option<u8>,
+    pub gerar_household_healed: bool,
+}
+
+impl World {
+    pub fn person(&self, id: Id) -> Option<&Person> {
+        self.people.get(id)
+    }
+    pub fn people(&self) -> &BTreeMap<Id, Person> {
+        &self.people
+    }
+
+    pub(crate) fn record(&mut self, id: Id, name: &'static str) -> &mut Person {
+        self.people.entry(id).or_insert_with(|| Person::new(name))
+    }
+
+    pub(crate) fn person_mut(&mut self, id: Id) -> &mut Person {
+        self.people
+            .get_mut(id)
+            .unwrap_or_else(|| panic!("Unknown character {id}"))
+    }
+
+    pub(crate) fn born(&mut self, id: Id, name: &'static str, parents: &[Id]) {
+        assert!(!parents.contains(&id));
+        for parent in parents {
+            assert!(
+                self.person(parent).is_some(),
+                "Unestablished parent {parent}"
+            );
+        }
+        let p = self.record(id, name);
+        // A restated birth must not revive someone.
+        if p.life == Life::Unstated {
+            p.life = Life::Alive;
+        }
+        p.parents.extend(parents);
+    }
+
+    pub(crate) fn parentage(&mut self, parent: Id, id: Id, name: &'static str) {
+        assert_ne!(parent, id);
+        assert!(self.person(parent).is_some());
+        self.record(id, name).parents.insert(parent);
+    }
+
+    pub(crate) fn marry(&mut self, left: Id, right: Id) {
+        assert_ne!(left, right);
+        self.person_mut(left).spouses.insert(right);
+        self.person_mut(right).spouses.insert(left);
+    }
+
+    pub(crate) fn move_to(&mut self, id: Id, to: Place) {
+        self.places.insert(to);
+        self.person_mut(id).place = Some(to);
+    }
+
+    pub(crate) fn relocate(&mut self, party: &[Id], to: Place) {
+        for id in party {
+            self.move_to(id, to);
+        }
+    }
+
+    pub(crate) fn build(&mut self, place: Place, label: &'static str, kind: Structure) {
+        self.places.insert(place);
+        self.buildings
+            .entry(place)
+            .or_default()
+            .insert((label, kind));
+    }
+
+    pub(crate) fn age(&mut self, id: Id, event: &'static str, years: u16) {
+        let previous = self.person_mut(id).ages.insert(event, years);
+        assert!(previous.is_none_or(|old| old == years));
+    }
+
+    pub(crate) fn rename(&mut self, id: Id, name: &'static str) {
+        self.person_mut(id).name = name;
+    }
+
+    pub(crate) fn possessions(&mut self, id: Id, assets: &[&'static str]) {
+        self.person_mut(id).assets.extend(assets);
+    }
+
+    pub(crate) fn capture(&mut self, id: Id) {
+        let goods = std::mem::take(&mut self.person_mut(id).assets);
+        assert!(self.sequestered_goods.insert(id, goods).is_none());
+        assert!(self.captives.insert(id));
+    }
+
+    pub(crate) fn free(&mut self, id: Id) {
+        let goods = self
+            .sequestered_goods
+            .remove(id)
+            .expect("no confiscated goods");
+        assert!(self.captives.remove(id));
+        self.person_mut(id).assets.extend(goods);
+    }
+
+    pub(crate) fn die(&mut self, id: Id) {
+        self.person_mut(id).life = Life::Dead;
+    }
+
+    pub(crate) fn children_of(&self, parent: Id) -> impl Iterator<Item = Id> + '_ {
+        self.people
+            .iter()
+            .filter(move |(_, p)| p.parents.contains(parent))
+            .map(|(k, _)| *k)
+    }
+
+    pub(crate) fn apply_flood(&mut self) {
+        for (id, p) in &mut self.people {
+            if p.life == Life::Alive && !self.ark.passengers.contains(id) {
+                p.life = Life::Dead;
+            }
+        }
+    }
+}

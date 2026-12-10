@@ -3,6 +3,8 @@
 use std::fmt::{self, Write};
 
 mod genesis;
+mod world;
+pub use world::{ArkStage, Heir, Life, Person, Structure, Tree, World};
 
 /// One source verse and the event or speech associated with it.
 #[derive(Debug)]
@@ -13,18 +15,24 @@ pub struct Entry {
 
 /// Readable execution trace; scenes write entries as they run.
 #[derive(Default, Debug)]
-pub struct Trace(Vec<Entry>);
+pub struct Trace {
+    entries: Vec<Entry>,
+    silent: bool,
+}
 
 impl Trace {
     pub fn note(&mut self, verse: u16, line: impl Into<String>) {
-        self.0.push(Entry {
+        if self.silent {
+            return;
+        }
+        self.entries.push(Entry {
             verse,
             line: line.into(),
         });
     }
 
     pub fn entries(&self) -> &[Entry] {
-        &self.0
+        &self.entries
     }
 }
 
@@ -34,19 +42,44 @@ pub struct Chapter {
     pub number: u16,
     pub title: &'static str,
     pub verses: u16,
-    pub run: fn() -> Trace,
+    pub(crate) run: fn(&mut World, &mut Trace),
 }
 
 pub static CHAPTERS: &[Chapter] = genesis::CHAPTERS;
 
 impl Chapter {
+    /// Execute the same transitions in canonical order, discarding earlier traces.
+    pub fn execute(self) -> Execution {
+        let mut world = World::default();
+        let mut sink = Trace {
+            silent: true,
+            ..Trace::default()
+        };
+        for chapter in CHAPTERS {
+            if chapter.book == self.book && chapter.number == self.number {
+                let mut trace = Trace::default();
+                (chapter.run)(&mut world, &mut trace);
+                return Execution { world, trace };
+            }
+            (chapter.run)(&mut world, &mut sink);
+        }
+        unreachable!("chapters originate in the canonical registry")
+    }
+
     pub fn render(self) -> String {
         let mut out = format!("{} {} — {}\n", self.book, self.number, self.title);
-        for entry in (self.run)().entries() {
+        for entry in self.execute().trace.entries() {
             writeln!(out, "{}:{:02} {}", self.number, entry.verse, entry.line).unwrap();
         }
         out
     }
+}
+
+/// The world after the requested chapter and that chapter's presentation trace.
+#[derive(Debug)]
+pub struct Execution {
+    pub world: World,
+    pub trace: Trace,
 }
 
 impl fmt::Display for Chapter {
@@ -58,7 +91,7 @@ impl fmt::Display for Chapter {
 #[test]
 fn all_implemented_chapters_execute_and_cover_their_verse_numbers() {
     for chapter in CHAPTERS {
-        let trace = (chapter.run)();
+        let trace = chapter.execute().trace;
         assert_eq!(
             trace
                 .entries()
@@ -75,5 +108,18 @@ fn all_implemented_chapters_execute_and_cover_their_verse_numbers() {
                 .all(|entry| !entry.line.trim().is_empty()),
             "{chapter}"
         );
+    }
+}
+
+#[test]
+fn sequential_execution_and_random_access_reach_the_same_world() {
+    let mut world = World::default();
+    let mut trace = Trace::default();
+    for chapter in CHAPTERS {
+        trace.entries.clear();
+        (chapter.run)(&mut world, &mut trace);
+        let replayed = chapter.execute();
+        assert_eq!(replayed.world, world, "state differs at {chapter}");
+        assert_eq!(replayed.trace.entries().len(), trace.entries().len());
     }
 }

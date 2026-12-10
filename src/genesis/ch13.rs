@@ -1,39 +1,30 @@
-use crate::Trace;
+use crate::world::{ABRAHAM, SARAH};
+use crate::{Structure, Trace, World};
 
-#[derive(PartialEq, Eq)]
-enum Camp {
-    Shared,
-    Canaan,
-    JordanPlain,
-    BySodom,
-    Mamre,
-}
-struct Herds {
-    abram: Camp,
-    lot: Camp,
-    shared_pasture: bool,
-}
-
-pub fn run() -> Trace {
-    let mut t = Trace::default();
-    let mut camps = Herds {
-        abram: Camp::Shared,
-        lot: Camp::Shared,
-        shared_pasture: true,
-    };
+pub fn run(world: &mut World, t: &mut Trace) {
+    assert_eq!(world.person(ABRAHAM).unwrap().place, Some("Out of Egypt"));
+    world.relocate(&[ABRAHAM, SARAH, "Lot"], "Negev");
     t.note(
         1,
         "Abram, Sarai, their possessions, and Lot leave Egypt for the Negev.",
     );
+    world.possessions(ABRAHAM, &["herds", "silver", "gold"]);
     t.note(2, "Abram is rich in livestock, silver, and gold.");
+    world.relocate(&[ABRAHAM, SARAH, "Lot"], "Bethel–Ai");
     t.note(
         3,
         "Abram goes back to the site of his first camp between Bethel and Ai.",
     );
+    assert!(world.buildings["Bethel–Ai"].contains(&("Abram’s altar", Structure::Altar)));
     t.note(4, "At the earlier altar Abram calls on the LORD.");
+    world.possessions("Lot", &["flocks", "herds", "tents"]);
     t.note(5, "Lot also has flocks, herds, and tents.");
     // 13:6–12 makes the shortage of shared pasture the reason to separate; Abram offers Lot first choice.
-    camps.shared_pasture = false;
+    let same_camp = world.person(ABRAHAM).unwrap().place == world.person("Lot").unwrap().place;
+    let both_have_livestock = [ABRAHAM, "Lot"]
+        .into_iter()
+        .all(|id| world.person(id).unwrap().assets.contains("herds"));
+    let crowded = same_camp && both_have_livestock;
     t.note(
         6,
         "Their combined possessions are more than the land can support together.",
@@ -51,15 +42,14 @@ pub fn run() -> Trace {
         "Abram offers Lot first choice: whichever direction Lot takes, Abram will take the other.",
     );
     t.note(10,"Lot sees the well-watered Jordan plain toward Zoar, like the LORD's garden or Egypt before the destruction of Sodom and Gomorrah.");
-    assert!(!camps.shared_pasture);
-    camps.lot = Camp::JordanPlain;
-    camps.abram = Camp::Canaan;
+    assert!(crowded);
+    world.move_to("Lot", "Jordan plain");
+    world.relocate(&[ABRAHAM, SARAH], "Canaan");
     t.note(
         11,
         "Lot chooses the Jordan plain and travels east, separating from Abram.",
     );
-    assert!(camps.lot == Camp::JordanPlain && camps.abram == Camp::Canaan);
-    camps.lot = Camp::BySodom;
+    world.move_to("Lot", "Sodom");
     t.note(
         12,
         "Abram stays in Canaan while Lot camps near Sodom among the towns of the plain.",
@@ -81,11 +71,10 @@ pub fn run() -> Trace {
         17,
         "The LORD tells Abram to walk the length and breadth of the promised land.",
     );
-    camps.abram = Camp::Mamre;
+    world.relocate(&[ABRAHAM, SARAH], "Mamre");
+    world.build("Mamre", "Abram’s altar", Structure::Altar);
     t.note(
         18,
         "Abram settles among the oaks of Mamre at Hebron and builds an altar to the LORD.",
     );
-    assert!(camps.abram == Camp::Mamre && camps.lot == Camp::BySodom);
-    t
 }

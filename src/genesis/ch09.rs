@@ -1,28 +1,12 @@
 use super::ch06::NOAH_SONS;
-use crate::Trace;
-
-struct Covenant {
-    includes_all_creatures: bool,
-    no_world_destroying_flood: bool,
-}
-
-impl Covenant {
-    // 9:12–17 uses the bow as a reminder of the covenant, not as its condition.
-    fn sign(&self) -> &'static str {
-        "bow in the cloud"
-    }
-
-    fn applies_to(&self, is_living: bool) -> bool {
-        self.includes_all_creatures && is_living
-    }
-}
+use crate::{ArkStage, Structure, Trace, World};
 
 fn permitted_food(moving_life: bool, blood_present: bool) -> bool {
     moving_life && !blood_present
 }
 
-pub fn run() -> Trace {
-    let mut t = Trace::default();
+pub fn run(world: &mut World, t: &mut Trace) {
+    assert_eq!(world.ark.stage, ArkStage::Emptied);
     t.note(
         1,
         "God blesses Noah and his sons to multiply and fill the earth.",
@@ -50,17 +34,15 @@ pub fn run() -> Trace {
         "Noah's family is again charged to be fruitful and multiply.",
     );
     t.note(8, "God addresses Noah and his sons.");
-    let covenant = Covenant {
-        includes_all_creatures: true,
-        no_world_destroying_flood: true,
-    };
+    assert!(world.covenants.noah_promised);
+    world.covenants.noah_established = true;
     t.note(
         9,
         "God establishes a covenant with Noah's family and their descendants.",
     );
-    assert!(covenant.applies_to(true));
+    world.covenants.noah_includes_creatures = true;
     t.note(10, "Every creature that came out of the ark is also included, from birds and livestock to wild animals.");
-    assert!(covenant.no_world_destroying_flood);
+    world.covenants.no_world_destroying_flood = true;
     t.note(
         11,
         "The waters will never again cut off all flesh in a flood that destroys the earth.",
@@ -69,11 +51,12 @@ pub fn run() -> Trace {
         12,
         "The sign stands for God's covenant with every creature across generations.",
     );
+    world.covenants.noah_sign = Some("bow in the cloud");
     t.note(
         13,
         format!(
             "God sets the {} as the sign between himself and the earth.",
-            covenant.sign()
+            world.covenants.noah_sign.unwrap()
         ),
     );
     t.note(14, "The bow will appear when clouds cover the earth.");
@@ -87,11 +70,13 @@ pub fn run() -> Trace {
         "God identifies it to Noah as the sign of the covenant with all flesh.",
     );
     let [shem, ham, japheth] = NOAH_SONS;
+    world.parentage(ham, "Canaan", "Canaan");
     t.note(
         18,
         format!("{shem}, {ham}, and {japheth} leave the ark; {ham} is Canaan's father."),
     );
     t.note(19, "From these three sons the earth is populated.");
+    world.build("Noah’s settlement", "Noah’s vineyard", Structure::Vineyard);
     t.note(20, "Noah becomes a farmer and plants a vineyard.");
     t.note(
         21,
@@ -116,9 +101,11 @@ pub fn run() -> Trace {
         "Noah blesses the LORD, Shem's God, and says Canaan is to be Shem's servant.",
     );
     t.note(27, "Noah asks God to enlarge Japheth, let him dwell in Shem's tents, and make Canaan his servant.");
-    let age_at_flood = 600;
+    let age_at_flood = world.person("Noah").unwrap().ages["flood"];
     let after = 350;
     t.note(28, format!("Noah lives {after} years after the flood."));
+    // A closing lifespan notice does not kill Noah retroactively in subsequent genealogies.
+    world.person_mut("Noah").lifespan = Some(age_at_flood + after);
     t.note(
         29,
         format!(
@@ -126,5 +113,4 @@ pub fn run() -> Trace {
             age_at_flood + after
         ),
     );
-    t
 }

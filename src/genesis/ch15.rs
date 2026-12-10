@@ -1,10 +1,5 @@
-use crate::Trace;
-
-#[derive(Debug, PartialEq, Eq)]
-enum Heir {
-    Household,
-    AbramOffspring,
-}
+use crate::world::ABRAHAM;
+use crate::{Heir, Trace, World};
 
 struct Offering {
     animal: &'static str,
@@ -25,9 +20,8 @@ impl Offering {
     }
 }
 
-pub fn run() -> Trace {
-    let mut t = Trace::default();
-    let mut heir = Heir::Household;
+pub fn run(world: &mut World, t: &mut Trace) {
+    assert_eq!(world.children_of(ABRAHAM).count(), 0);
     t.note(
         1,
         "In a vision the LORD tells Abram not to fear: God is his shield and great reward.",
@@ -36,12 +30,12 @@ pub fn run() -> Trace {
         2,
         "Abram asks what he can be given while childless and with Eliezer of Damascus to inherit.",
     );
-    assert_eq!(heir, Heir::Household);
+    world.covenants.abraham_heir = Some(Heir::Household);
     t.note(
         3,
         "Abram says one born in his household stands to inherit because he has no child.",
     );
-    heir = Heir::AbramOffspring;
+    world.covenants.abraham_heir = Some(Heir::AbramOffspring);
     t.note(
         4,
         "The LORD says the heir will come from Abram himself, not the household heir.",
@@ -110,6 +104,8 @@ pub fn run() -> Trace {
         17,
         "After sunset a smoking furnace and flaming torch pass between the pieces.",
     );
+    world.covenants.abraham_land = Some(("river of Egypt", "Euphrates"));
+    world.places.extend(["river of Egypt", "Euphrates"]);
     t.note(18,"The LORD covenants to give Abram's descendants the land from the river of Egypt to the Euphrates.");
     t.note(
         19,
@@ -123,6 +119,4 @@ pub fn run() -> Trace {
         21,
         "They include those of the Amorites, Canaanites, Girgashites, and Jebusites.",
     );
-    assert_eq!(heir, Heir::AbramOffspring);
-    t
 }

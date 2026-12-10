@@ -1,6 +1,4 @@
-use super::ch06::FLOOD_DAYS;
-use super::ch07::RAIN_DAYS;
-use crate::Trace;
+use crate::{ArkStage, Structure, Trace, World};
 
 #[derive(Debug, PartialEq, Eq)]
 enum DoveReport {
@@ -28,17 +26,20 @@ impl Survey {
     }
 }
 
-pub fn run() -> Trace {
-    let mut t = Trace::default();
+pub fn run(world: &mut World, t: &mut Trace) {
+    assert_eq!(world.ark.stage, ArkStage::Afloat);
     t.note(1, "God remembers Noah and the animals aboard; a wind passes over the earth and the water subsides.");
     t.note(
         2,
         "The fountains and sky windows close, and the rain is restrained.",
     );
+    let flood_days = world.ark.flood_days.expect("Genesis 7 flood duration");
     t.note(
         3,
-        format!("The waters continue to recede; the account marks {FLOOD_DAYS} days."),
+        format!("The waters continue to recede; the account marks {flood_days} days."),
     );
+    world.ark.stage = ArkStage::Resting;
+    world.ark.place = Some("Ararat");
     t.note(
         4,
         "On month 7, day 17, the ark rests on the mountains of Ararat.",
@@ -46,7 +47,7 @@ pub fn run() -> Trace {
     t.note(5, "By month 10, day 1, the mountain tops are visible.");
     t.note(
         6,
-        format!("After a period of {RAIN_DAYS} days Noah opens the window he made in the ark."),
+        format!("After a period of forty days Noah opens the window he made in the ark."),
     );
     t.note(
         7,
@@ -72,6 +73,7 @@ pub fn run() -> Trace {
     );
     survey.observe(DoveReport::OliveLeaf);
     if survey.receding_confirmed {
+        world.ark.receding_observed = true;
         t.note(
             11,
             "At evening the dove brings a fresh olive leaf; Noah knows the waters have receded.",
@@ -83,6 +85,7 @@ pub fn run() -> Trace {
         12,
         format!("The third release is {elapsed} days after the first; the dove does not return."),
     );
+    world.age("Noah", "dry ground", 601);
     t.note(
         13,
         "In year 601, month 1, day 1, Noah lifts the cover and sees that the surface has dried.",
@@ -97,16 +100,21 @@ pub fn run() -> Trace {
         17,
         "Bring out the birds, livestock, and moving things so they can multiply on the earth.",
     );
+    assert_eq!(world.ark.stage, ArkStage::Resting);
+    let survivors: Vec<_> = world.ark.passengers.iter().copied().collect();
+    let landing = world.ark.place.unwrap();
+    world.relocate(&survivors, landing);
+    world.ark.stage = ArkStage::Emptied;
     t.note(18, "Noah and his household leave.");
     t.note(
         19,
         "The animals, creeping things, and birds go out by families.",
     );
+    world.build(world.ark.place.unwrap(), "Noah’s altar", Structure::Altar);
     t.note(
         20,
         "Noah builds an altar and offers representatives of the clean animals and birds.",
     );
     t.note(21, "The LORD receives the aroma and resolves not to repeat this destruction or curse the ground because of humanity.");
     t.note(22, "While earth remains, sowing and harvest, cold and heat, summer and winter, day and night will not cease.");
-    t
 }

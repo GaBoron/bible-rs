@@ -1,4 +1,5 @@
-use crate::Trace;
+use crate::world::{ENOCH_SETH, LAMECH_SETH};
+use crate::{Life, Trace, World};
 
 struct Generation {
     verse: u16,
@@ -13,7 +14,24 @@ impl Generation {
         self.before + self.after
     }
 
-    fn ordinary_record(&self, t: &mut Trace) {
+    fn id(name: &'static str) -> &'static str {
+        match name {
+            "Enoch" => ENOCH_SETH,
+            "Lamech" => LAMECH_SETH,
+            _ => name,
+        }
+    }
+
+    fn record(&self, world: &mut World) {
+        let parent = Self::id(self.parent);
+        world.born(Self::id(self.child), self.child, &[parent]);
+        world.age(parent, "birth recorded in Genesis 5", self.before);
+        world.person_mut(parent).lifespan = Some(self.lifespan());
+    }
+
+    fn ordinary_record(&self, world: &mut World, t: &mut Trace) {
+        self.record(world);
+        world.die(Self::id(self.parent));
         t.note(
             self.verse,
             format!(
@@ -39,8 +57,7 @@ impl Generation {
     }
 }
 
-pub fn run() -> Trace {
-    let mut t = Trace::default();
+pub fn run(world: &mut World, t: &mut Trace) {
     t.note(
         1,
         "Adam's genealogy begins with God creating humanity in his likeness.",
@@ -94,6 +111,7 @@ pub fn run() -> Trace {
             after: 800,
         },
     ];
+    line[0].record(world);
     t.note(
         3,
         format!(
@@ -108,12 +126,13 @@ pub fn run() -> Trace {
             line[0].after
         ),
     );
+    world.die("Adam");
     t.note(
         5,
         format!("Adam lives {} years and dies.", line[0].lifespan()),
     );
     for g in &line[1..] {
-        g.ordinary_record(&mut t);
+        g.ordinary_record(world, t);
     }
 
     // 5:21–24 breaks the formula: the record says that God took Enoch, not that he died.
@@ -124,6 +143,7 @@ pub fn run() -> Trace {
         before: 65,
         after: 300,
     };
+    enoch.record(world);
     t.note(
         21,
         format!(
@@ -139,6 +159,7 @@ pub fn run() -> Trace {
         ),
     );
     t.note(23, format!("Enoch's total is {} years.", enoch.lifespan()));
+    world.person_mut(ENOCH_SETH).life = Life::Taken;
     t.note(
         24,
         "Enoch walks with God and is not found, because God takes him.",
@@ -150,7 +171,7 @@ pub fn run() -> Trace {
         before: 187,
         after: 782,
     }
-    .ordinary_record(&mut t);
+    .ordinary_record(world, t);
     let lamech = Generation {
         verse: 28,
         parent: "Lamech",
@@ -158,6 +179,7 @@ pub fn run() -> Trace {
         before: 182,
         after: 595,
     };
+    lamech.record(world);
     t.note(
         28,
         format!("{} fathers a son at {}.", lamech.parent, lamech.before),
@@ -173,6 +195,7 @@ pub fn run() -> Trace {
             lamech.after
         ),
     );
+    world.die(LAMECH_SETH);
     t.note(
         31,
         format!(
@@ -180,9 +203,12 @@ pub fn run() -> Trace {
             lamech.lifespan()
         ),
     );
+    world.age("Noah", "genealogy heading", 500);
+    for son in ["Shem", "Ham", "Japheth"] {
+        world.born(son, son, &["Noah"]);
+    }
     t.note(
         32,
         "Noah is five hundred years old when the genealogy names his sons: Shem, Ham, and Japheth.",
     );
-    t
 }
