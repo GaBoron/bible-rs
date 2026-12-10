@@ -246,6 +246,7 @@ pub enum TabletState {
 
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
 pub struct ExodusState {
+    pub sanctuary_inspected: bool,
     pub made_court_dimensions_cubits: Option<(u8, u8, u8)>,
     pub sanctuary_accountant: Option<Id>,
     /// Recorded weights as (talents, sanctuary shekels).
