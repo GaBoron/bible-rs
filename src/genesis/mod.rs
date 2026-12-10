@@ -7,6 +7,7 @@ mod ch08;
 mod ch09;
 mod ch10;
 mod ch11;
+mod ch12;
 
 mod ch01;
 mod ch02;
@@ -89,5 +90,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Babel and the line of Shem",
         verses: 32,
         run: ch11::run,
+    },
+    Chapter {
+        book: "Genesis",
+        number: 12,
+        title: "Abram goes to Canaan and Egypt",
+        verses: 20,
+        run: ch12::run,
     },
 ];
