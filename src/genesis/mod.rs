@@ -11,6 +11,7 @@ mod ch12;
 mod ch13;
 mod ch14;
 mod ch15;
+mod ch16;
 
 mod ch01;
 mod ch02;
@@ -121,5 +122,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The covenant with Abram",
         verses: 21,
         run: ch15::run,
+    },
+    Chapter {
+        book: "Genesis",
+        number: 16,
+        title: "Hagar and Ishmael",
+        verses: 16,
+        run: ch16::run,
     },
 ];
