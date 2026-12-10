@@ -239,7 +239,7 @@ pub struct World {
     pub priests_land_excepted: bool,
     pub jacob_burial_oath: bool,
     pub joseph_bones_oath: bool,
-    pub joseph_buried_in_egypt: bool,
+    pub joseph_coffined_in_egypt: bool,
     pub jacob_inheritance_priority: Vec<Id>,
     pub flock_terms: Option<(&'static str, &'static str)>,
 }

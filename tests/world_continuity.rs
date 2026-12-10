@@ -331,3 +331,45 @@ fn custody_and_belief_change_on_different_events_during_the_grain_journeys() {
     );
     assert!(reunion.goshen_offer);
 }
+
+#[test]
+fn the_migration_counts_exclude_egypt_born_relatives_and_the_dead() {
+    let migration = CHAPTERS
+        .iter()
+        .find(|chapter| chapter.number == 46)
+        .unwrap()
+        .execute();
+    assert!(migration.trace.entries()[25].line.starts_with("66 direct"));
+    assert!(migration.trace.entries()[26].line.ends_with("70."));
+    assert_eq!(
+        migration.world.person("Jacob").unwrap().place,
+        Some("Goshen")
+    );
+    assert_eq!(migration.world.person("Er").unwrap().life, Life::Dead);
+}
+
+#[test]
+fn the_final_oaths_have_different_outcomes_at_the_end_of_genesis() {
+    let prior = after(49);
+    assert!(prior.jacob_burial_oath && !prior.joseph_bones_oath);
+    assert!(!prior.burial_deeds["Machpelah"].buried.contains("Jacob"));
+    let end = after(50);
+    assert!(end.burial_deeds["Machpelah"].buried.contains("Jacob"));
+    assert!(end.burial_deeds["Machpelah"].buried.contains("Sarai"));
+    assert!(end.joseph_bones_oath && end.joseph_coffined_in_egypt);
+    assert_eq!(end.person("Joseph").unwrap().place, Some("Egypt"));
+    assert_eq!(end.person("Joseph").unwrap().life, Life::Dead);
+    assert_eq!(end.jacob_inheritance_priority, vec!["Ephraim", "Manasseh"]);
+    assert!(end.person("Ephraim").unwrap().parents.contains("Joseph"));
+    assert!(!end.person("Ephraim").unwrap().parents.contains("Jacob"));
+}
+
+#[test]
+fn the_genesis_registry_runs_through_50_and_no_further() {
+    let chapters: Vec<_> = CHAPTERS
+        .iter()
+        .filter(|chapter| chapter.book == "Genesis")
+        .map(|chapter| chapter.number)
+        .collect();
+    assert_eq!(chapters, (1..=50).collect::<Vec<_>>());
+}

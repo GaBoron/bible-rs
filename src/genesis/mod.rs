@@ -45,6 +45,7 @@ mod ch46;
 mod ch47;
 mod ch48;
 mod ch49;
+mod ch50;
 
 mod ch01;
 mod ch02;
@@ -393,5 +394,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The blessings and death of Israel",
         verses: 33,
         run: ch49::run,
+    },
+    Chapter {
+        book: "Genesis",
+        number: 50,
+        title: "Two burials and Joseph’s oath",
+        verses: 26,
+        run: ch50::run,
     },
 ];
