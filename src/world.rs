@@ -229,11 +229,13 @@ pub struct SanctuaryPlan {
     pub components: BTreeSet<&'static str>,
     pub lamp_count: Option<u8>,
     pub curtain_groups: BTreeMap<&'static str, (u8, u8)>,
+    pub court_dimensions_cubits: Option<(u8, u8, u8)>,
     pub placement: BTreeMap<&'static str, &'static str>,
 }
 
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
 pub struct ExodusState {
+    pub lamp_caretakers: BTreeSet<Id>,
     pub sanctuary_willing_offering_requested: bool,
     pub sanctuary_plan: Option<SanctuaryPlan>,
     pub sinai_book_written: bool,
