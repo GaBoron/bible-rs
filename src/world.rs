@@ -246,6 +246,9 @@ pub enum TabletState {
 
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
 pub struct ExodusState {
+    pub sanctuary_materials: BTreeSet<&'static str>,
+    pub sanctuary_offering_open: bool,
+    pub sanctuary_teachers: BTreeSet<Id>,
     pub sinai_covenant_renewed: bool,
     pub israel_put_away_ornaments: bool,
     pub provisional_meeting_tent: Option<Place>,
