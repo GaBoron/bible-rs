@@ -186,9 +186,25 @@ pub struct GrainReserve {
     pub famine_years_elapsed: Option<u8>,
 }
 
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum BirthEdict {
+    Midwives,
+    Public,
+}
+
+#[derive(Clone, Debug, Default, PartialEq, Eq)]
+pub struct ExodusState {
+    pub ruler: Option<Id>,
+    pub forced_labor: bool,
+    pub birth_edict: Option<BirthEdict>,
+    pub covenant_remembered: bool,
+    pub moses_commissioned: bool,
+}
+
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
 pub struct World {
     pub creation: Creation,
+    pub exodus: ExodusState,
     pub eden: Eden,
     pub ark: Ark,
     pub covenants: Covenants,

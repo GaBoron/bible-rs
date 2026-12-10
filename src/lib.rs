@@ -2,6 +2,7 @@
 
 use std::fmt::{self, Write};
 
+mod exodus;
 mod genesis;
 mod world;
 pub use world::{ArkStage, Heir, Life, Person, Structure, Tree, World};
@@ -45,7 +46,22 @@ pub struct Chapter {
     pub(crate) run: fn(&mut World, &mut Trace),
 }
 
-pub static CHAPTERS: &[Chapter] = genesis::CHAPTERS;
+// Read order is canonical; replay never resets World at a book boundary.
+const CHAPTER_COUNT: usize = genesis::CHAPTERS.len() + exodus::CHAPTERS.len();
+pub static CHAPTERS: &[Chapter] = &{
+    let mut chapters = [genesis::CHAPTERS[0]; CHAPTER_COUNT];
+    let mut i = 0;
+    while i < genesis::CHAPTERS.len() {
+        chapters[i] = genesis::CHAPTERS[i];
+        i += 1;
+    }
+    let mut j = 0;
+    while j < exodus::CHAPTERS.len() {
+        chapters[i + j] = exodus::CHAPTERS[j];
+        j += 1;
+    }
+    chapters
+};
 
 impl Chapter {
     /// Execute the same transitions in canonical order, discarding earlier traces.
