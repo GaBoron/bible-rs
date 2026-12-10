@@ -3,6 +3,7 @@ mod ch04;
 mod ch05;
 mod ch06;
 mod ch07;
+mod ch08;
 
 mod ch01;
 mod ch02;
@@ -57,5 +58,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The flood arrives",
         verses: 24,
         run: ch07::run,
+    },
+    Chapter {
+        book: "Genesis",
+        number: 8,
+        title: "The waters recede",
+        verses: 22,
+        run: ch08::run,
     },
 ];
