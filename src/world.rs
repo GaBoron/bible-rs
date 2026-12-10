@@ -163,6 +163,16 @@ pub struct Babel {
     pub scattered: bool,
 }
 
+/// Genesis 23 supplies the payment, not Abraham's previous silver balance.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct BurialDeed {
+    pub owner: Id,
+    pub former_owner: Id,
+    pub price_shekels: u16,
+    pub contents: [&'static str; 3],
+    pub buried: BTreeSet<Id>,
+}
+
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
 pub struct World {
     pub creation: Creation,
@@ -186,6 +196,7 @@ pub struct World {
     pub gerar_household_healed: bool,
     pub agreements: BTreeSet<(Id, Id, Place)>,
     pub well_claims: BTreeMap<Place, Id>,
+    pub burial_deeds: BTreeMap<Place, BurialDeed>,
 }
 
 impl World {

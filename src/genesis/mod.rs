@@ -18,6 +18,7 @@ mod ch19;
 mod ch20;
 mod ch21;
 mod ch22;
+mod ch23;
 
 mod ch01;
 mod ch02;
@@ -177,5 +178,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Isaac is spared",
         verses: 24,
         run: ch22::run,
+    },
+    Chapter {
+        book: "Genesis",
+        number: 23,
+        title: "Sarah’s burial and the Machpelah deed",
+        verses: 20,
+        run: ch23::run,
     },
 ];
