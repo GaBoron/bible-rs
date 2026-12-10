@@ -24,6 +24,7 @@ mod ch25;
 mod ch26;
 mod ch27;
 mod ch28;
+mod ch29;
 
 mod ch01;
 mod ch02;
@@ -225,5 +226,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Jacob’s vow at Bethel",
         verses: 22,
         run: ch28::run,
+    },
+    Chapter {
+        book: "Genesis",
+        number: 29,
+        title: "Jacob’s marriages and Leah’s sons",
+        verses: 35,
+        run: ch29::run,
     },
 ];
