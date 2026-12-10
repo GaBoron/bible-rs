@@ -41,6 +41,7 @@ mod ch42;
 mod ch43;
 mod ch44;
 mod ch45;
+mod ch46;
 
 mod ch01;
 mod ch02;
@@ -361,5 +362,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Joseph reveals himself",
         verses: 28,
         run: ch45::run,
+    },
+    Chapter {
+        book: "Genesis",
+        number: 46,
+        title: "The household enters Egypt",
+        verses: 34,
+        run: ch46::run,
     },
 ];

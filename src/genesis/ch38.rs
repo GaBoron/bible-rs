@@ -16,7 +16,13 @@ pub fn run(w: &mut World, t: &mut Trace) {
     w.possessions("Judah", &PLEDGE);
     t.note(2, "Judah marries the daughter of Shua, a Canaanite.");
     for (verse, child) in [(3, "Er"), (4, "Onan"), (5, "Shelah")] {
-        w.born(child, child, &["Judah", "Shua’s daughter"]);
+        // This Shelah is Judah’s son, not Arpachshad’s son in the earlier catalogue.
+        let id = if child == "Shelah" {
+            "Shelah (Judah)"
+        } else {
+            child
+        };
+        w.born(id, child, &["Judah", "Shua’s daughter"]);
         let detail = if child == "Shelah" {
             " while Judah is at Chezib"
         } else {
