@@ -444,3 +444,25 @@ fn locusts_consume_what_the_previous_plague_left_instead_of_resetting_crops() {
     assert_eq!(locusts.exodus.plagues_seen.len(), 9);
     assert!(!locusts.exodus.release_granted);
 }
+
+#[test]
+fn warning_does_not_release_israel_but_the_passover_does() {
+    let warned = after_exodus(11);
+    assert!(warned.exodus.final_plague_announced);
+    assert!(!warned.exodus.release_granted);
+    assert_eq!(warned.exodus.plagues_seen.len(), 9);
+    assert!(warned.exodus.departure_gifts_received.is_empty());
+
+    let departed = after_exodus(12);
+    assert!(departed.exodus.passover_observed_in_egypt);
+    assert!(departed.exodus.release_granted);
+    assert!(!departed.exodus.forced_labor);
+    assert_eq!(departed.exodus.plagues_seen.len(), 10);
+    assert_eq!(departed.exodus.camp, Some("Succoth"));
+    assert!(
+        departed
+            .exodus
+            .departure_gifts_received
+            .is_superset(&warned.exodus.departure_gifts_requested)
+    );
+}

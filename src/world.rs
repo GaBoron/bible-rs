@@ -241,6 +241,10 @@ pub struct ExodusState {
     pub surviving_crops: BTreeSet<&'static str>,
     pub final_plague_announced: bool,
     pub departure_gifts_requested: BTreeSet<&'static str>,
+    pub passover_memorial_established: bool,
+    pub passover_observed_in_egypt: bool,
+    pub departure_gifts_received: BTreeSet<&'static str>,
+    pub camp: Option<Place>,
 }
 
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
