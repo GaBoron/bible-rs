@@ -248,6 +248,7 @@ pub struct ExodusState {
     pub pillar_guidance: bool,
     pub egyptian_pursuit: bool,
     pub crossed_sea: bool,
+    pub wilderness_water_drinkable: Option<bool>,
     pub departure_gifts_received: BTreeSet<&'static str>,
     pub camp: Option<Place>,
 }

@@ -478,3 +478,15 @@ fn exodus_carries_josephs_genesis_oath_into_the_wilderness() {
     assert!(etham.exodus.pillar_guidance);
     assert_eq!(etham.exodus.camp, Some("Etham"));
 }
+
+#[test]
+fn the_song_does_not_replay_the_crossing_or_hold_israel_at_the_sea() {
+    assert!(!after_exodus(13).exodus.crossed_sea);
+    let crossed = after_exodus(14);
+    let elim = after_exodus(15);
+    assert!(crossed.exodus.crossed_sea);
+    assert!(!crossed.exodus.egyptian_pursuit);
+    assert!(elim.exodus.crossed_sea);
+    assert_eq!(elim.exodus.camp, Some("Elim"));
+    assert_eq!(elim.exodus.wilderness_water_drinkable, Some(true));
+}
