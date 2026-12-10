@@ -249,6 +249,10 @@ pub struct ExodusState {
     pub egyptian_pursuit: bool,
     pub crossed_sea: bool,
     pub wilderness_water_drinkable: Option<bool>,
+    pub manna_daily_omers_per_person: Option<u8>,
+    pub sabbath_manna_portion: Option<u8>,
+    pub sabbath_observed: bool,
+    pub manna_memorial_omers: Option<u8>,
     pub departure_gifts_received: BTreeSet<&'static str>,
     pub camp: Option<Place>,
 }

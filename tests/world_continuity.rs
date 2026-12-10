@@ -490,3 +490,13 @@ fn the_song_does_not_replay_the_crossing_or_hold_israel_at_the_sea() {
     assert_eq!(elim.exodus.camp, Some("Elim"));
     assert_eq!(elim.exodus.wilderness_water_drinkable, Some(true));
 }
+
+#[test]
+fn manna_sabbath_ration_is_consumed_but_the_memorial_persists() {
+    let w = after_exodus(16);
+    assert_eq!(w.exodus.camp, Some("Wilderness of Sin"));
+    assert_eq!(w.exodus.manna_daily_omers_per_person, Some(1));
+    assert!(w.exodus.sabbath_observed);
+    assert_eq!(w.exodus.sabbath_manna_portion, None);
+    assert_eq!(w.exodus.manna_memorial_omers, Some(1));
+}
