@@ -36,6 +36,7 @@ mod ch37;
 mod ch38;
 mod ch39;
 mod ch40;
+mod ch41;
 
 mod ch01;
 mod ch02;
@@ -321,5 +322,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The two prisoners’ dreams",
         verses: 23,
         run: ch40::run,
+    },
+    Chapter {
+        book: "Genesis",
+        number: 41,
+        title: "Pharaoh’s dreams and Egypt’s reserve",
+        verses: 57,
+        run: ch41::run,
     },
 ];

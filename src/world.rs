@@ -176,6 +176,16 @@ pub struct BurialDeed {
     pub buried: BTreeSet<Id>,
 }
 
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct GrainReserve {
+    pub years_of_plenty: u8,
+    pub years_of_famine: u8,
+    pub levy_denominator: u8,
+    pub stores_filled: bool,
+    pub open_for_sale: bool,
+    pub famine_years_elapsed: Option<u8>,
+}
+
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
 pub struct World {
     pub creation: Creation,
@@ -218,6 +228,7 @@ pub struct World {
     pub joseph_oversees: Option<&'static str>,
     pub cupbearer_restored: bool,
     pub cupbearer_recall_pending: bool,
+    pub egyptian_grain: Option<GrainReserve>,
     pub flock_terms: Option<(&'static str, &'static str)>,
 }
 

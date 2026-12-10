@@ -291,3 +291,22 @@ fn patriarchal_names_and_the_report_of_josephs_death_are_not_identity_changes() 
     assert_eq!(egypt.person("Joseph").unwrap().life, Life::Alive);
     assert_eq!(egypt.joseph_under_authority_of, Some("Potiphar"));
 }
+
+#[test]
+fn egypts_reserve_and_authority_follow_the_cupbearers_delayed_report() {
+    let prison = after(40);
+    assert!(prison.captives.contains("Joseph"));
+    assert!(prison.cupbearer_restored && prison.cupbearer_recall_pending);
+    assert!(prison.egyptian_grain.is_none());
+    let rule = after(41);
+    assert!(!rule.captives.contains("Joseph"));
+    assert!(!rule.cupbearer_recall_pending);
+    assert_eq!(rule.person("Joseph").unwrap().name, "Zaphenath-Paneah");
+    assert_eq!(
+        rule.person("Joseph").unwrap().parents,
+        prison.person("Joseph").unwrap().parents
+    );
+    let grain = rule.egyptian_grain.unwrap();
+    assert!(grain.stores_filled && grain.open_for_sale);
+    assert_eq!(grain.levy_denominator, 5);
+}
