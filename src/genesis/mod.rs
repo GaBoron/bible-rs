@@ -14,6 +14,7 @@ mod ch15;
 mod ch16;
 mod ch17;
 mod ch18;
+mod ch19;
 
 mod ch01;
 mod ch02;
@@ -145,5 +146,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Visitors at Mamre and a plea for Sodom",
         verses: 33,
         run: ch18::run,
+    },
+    Chapter {
+        book: "Genesis",
+        number: 19,
+        title: "Lot leaves Sodom",
+        verses: 38,
+        run: ch19::run,
     },
 ];
