@@ -52,6 +52,7 @@ pub struct Person {
     /// A genealogy may close out a lifespan without advancing the current scene.
     pub lifespan: Option<u16>,
     pub parents: BTreeSet<Id>,
+    pub adoptive_parents: BTreeSet<Id>,
     pub spouses: BTreeSet<Id>,
     pub assets: BTreeSet<&'static str>,
     pub clothing: Clothing,
@@ -68,6 +69,7 @@ impl Person {
             ages: BTreeMap::new(),
             lifespan: None,
             parents: BTreeSet::new(),
+            adoptive_parents: BTreeSet::new(),
             spouses: BTreeSet::new(),
             assets: BTreeSet::new(),
             clothing: Clothing::None,
