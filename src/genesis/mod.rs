@@ -13,6 +13,7 @@ mod ch14;
 mod ch15;
 mod ch16;
 mod ch17;
+mod ch18;
 
 mod ch01;
 mod ch02;
@@ -137,5 +138,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Abraham, Sarah, and the covenant sign",
         verses: 27,
         run: ch17::run,
+    },
+    Chapter {
+        book: "Genesis",
+        number: 18,
+        title: "Visitors at Mamre and a plea for Sodom",
+        verses: 33,
+        run: ch18::run,
     },
 ];
