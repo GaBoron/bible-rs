@@ -26,6 +26,7 @@ mod ch27;
 mod ch28;
 mod ch29;
 mod ch30;
+mod ch31;
 
 mod ch01;
 mod ch02;
@@ -241,5 +242,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Jacob’s children and flock wages",
         verses: 43,
         run: ch30::run,
+    },
+    Chapter {
+        book: "Genesis",
+        number: 31,
+        title: "The return from Laban",
+        verses: 55,
+        run: ch31::run,
     },
 ];
