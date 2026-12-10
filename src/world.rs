@@ -229,6 +229,11 @@ pub struct World {
     pub cupbearer_restored: bool,
     pub cupbearer_recall_pending: bool,
     pub egyptian_grain: Option<GrainReserve>,
+    pub grain_sack_refunds: BTreeSet<Id>,
+    pub egypt_requires_benjamin: bool,
+    pub benjamin_guarantor: Option<Id>,
+    pub joseph_identified_to_brothers: bool,
+    pub goshen_offer: bool,
     pub flock_terms: Option<(&'static str, &'static str)>,
 }
 
