@@ -228,6 +228,8 @@ pub enum DepartureOffer {
 pub struct SanctuaryPlan {
     pub components: BTreeSet<&'static str>,
     pub lamp_count: Option<u8>,
+    pub curtain_groups: BTreeMap<&'static str, (u8, u8)>,
+    pub placement: BTreeMap<&'static str, &'static str>,
 }
 
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
