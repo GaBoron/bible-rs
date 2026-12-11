@@ -70,6 +70,7 @@ mod ch66;
 mod ch67;
 mod ch68;
 mod ch69;
+mod ch70;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -554,5 +555,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "For the Chief Musician. To the tune of “Lilies.” By David.",
         verses: 36,
         run: ch69::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 70,
+        title: "For the Chief Musician. By David. A reminder.",
+        verses: 5,
+        run: ch70::run,
     },
 ];
