@@ -13,6 +13,7 @@ mod ch10;
 mod ch11;
 mod ch12;
 mod ch13;
+mod ch14;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -106,5 +107,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Now there were some present at the same time who told…",
         verses: 35,
         run: ch13::run,
+    },
+    Chapter {
+        book: "Luke",
+        number: 14,
+        title: "When he went into the house of one of the rulers…",
+        verses: 35,
+        run: ch14::run,
     },
 ];
