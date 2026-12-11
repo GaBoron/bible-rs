@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 1090 | 91.67% |
+| **The entire Bible (66 books)** | 1,189 | 1091 | 91.76% |
 | Old Testament (39 books) | 929 | 929 | 100.00% |
-| New Testament (27 books) | 260 | 161 | 61.92% |
+| New Testament (27 books) | 260 | 162 | 62.31% |
 
-The chronicle has reached 2 Corinthians 12.
+The chronicle has reached 2 Corinthians 13. The letter preserves its claims, counsel, and greetings without executing them as later events.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -84,7 +84,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Acts](src/acts/)** | 28 | 28 | 100.00% |
 | **[Romans](src/romans/)** | 16 | 16 | 100.00% |
 | **[1 Corinthians](src/corinthians1/)** | 16 | 16 | 100.00% |
-| **[2 Corinthians](src/corinthians2/)** | 13 | 12 | 92.31% |
+| **[2 Corinthians](src/corinthians2/)** | 13 | 13 | 100.00% |
 
 <details>
 <summary>The remaining 19 books of the New Testament</summary>
@@ -165,6 +165,7 @@ cargo run -- "John" 21
 cargo run -- "Acts" 28
 cargo run -- "Romans" 16
 cargo run -- "1 Corinthians" 16
+cargo run -- "2 Corinthians" 13
 cargo test --locked
 ~~~
 
