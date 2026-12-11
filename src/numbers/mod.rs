@@ -30,6 +30,7 @@ mod ch26;
 mod ch27;
 mod ch28;
 mod ch29;
+mod ch30;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -235,5 +236,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The seventh month's additional offerings do not advance time",
         verses: 40,
         run: ch29::run,
+    },
+    Chapter {
+        book: "Numbers",
+        number: 30,
+        title: "Vows are binding unless subject to the stated objection rule",
+        verses: 16,
+        run: ch30::run,
     },
 ];
