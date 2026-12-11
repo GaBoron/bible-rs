@@ -29,6 +29,7 @@ mod ch25;
 mod ch26;
 mod ch27;
 mod ch28;
+mod ch29;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -227,5 +228,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Blessings and curses are declared, not yet fulfilled",
         verses: 68,
         run: ch28::run,
+    },
+    Chapter {
+        book: "Deuteronomy",
+        number: 29,
+        title: "The covenant in Moab includes those not present",
+        verses: 29,
+        run: ch29::run,
     },
 ];
