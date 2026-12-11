@@ -1,12 +1,22 @@
 use crate::Chapter;
 
 mod ch01;
+mod ch02;
 pub mod state;
 
-pub const CHAPTERS: &[Chapter] = &[Chapter {
-    book: "Revelation",
-    number: 1,
-    title: "Patmos and the seven assemblies",
-    verses: 20,
-    run: ch01::run,
-}];
+pub const CHAPTERS: &[Chapter] = &[
+    Chapter {
+        book: "Revelation",
+        number: 1,
+        title: "Patmos and the seven assemblies",
+        verses: 20,
+        run: ch01::run,
+    },
+    Chapter {
+        book: "Revelation",
+        number: 2,
+        title: "Messages to Ephesus, Smyrna, Pergamum, and Thyatira",
+        verses: 29,
+        run: ch02::run,
+    },
+];
