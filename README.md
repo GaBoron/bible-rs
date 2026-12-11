@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 972 | 81.75% |
+| **The entire Bible (66 books)** | 1,189 | 973 | 81.83% |
 | Old Testament (39 books) | 929 | 929 | 100.00% |
-| New Testament (27 books) | 260 | 43 | 16.54% |
+| New Testament (27 books) | 260 | 44 | 16.92% |
 
-The chronicle has reached Mark 15.
+The chronicle has reached Mark 16. Mark's witness supplements Matthew without repeating the death or resurrecting John.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -78,7 +78,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Zechariah](src/zechariah/)** | 14 | 14 | 100.00% |
 | **[Malachi](src/malachi/)** | 4 | 4 | 100.00% |
 | **[Matthew](src/matthew/)** | 28 | 28 | 100.00% |
-| **[Mark](src/mark/)** | 16 | 15 | 93.75% |
+| **[Mark](src/mark/)** | 16 | 16 | 100.00% |
 
 <details>
 <summary>The remaining 25 books of the New Testament</summary>
@@ -159,6 +159,7 @@ cargo run -- "Haggai" 2
 cargo run -- "Zechariah" 14
 cargo run -- "Malachi" 4
 cargo run -- "Matthew" 28
+cargo run -- "Mark" 16
 cargo test --locked
 ~~~
 

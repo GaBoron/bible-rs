@@ -15,6 +15,7 @@ mod ch12;
 mod ch13;
 mod ch14;
 mod ch15;
+mod ch16;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -122,5 +123,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The death and burial of Jesus",
         verses: 47,
         run: ch15::run,
+    },
+    Chapter {
+        book: "Mark",
+        number: 16,
+        title: "The women at the tomb and the concluding appearances",
+        verses: 20,
+        run: ch16::run,
     },
 ];
