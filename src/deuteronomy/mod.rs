@@ -15,6 +15,7 @@ mod ch11;
 mod ch12;
 mod ch13;
 mod ch14;
+mod ch15;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -115,5 +116,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The tithe has a third-year destination",
         verses: 29,
         run: ch14::run,
+    },
+    Chapter {
+        book: "Deuteronomy",
+        number: 15,
+        title: "The seventh year brings release and an open hand",
+        verses: 23,
+        run: ch15::run,
     },
 ];
