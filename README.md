@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 154 | 12.95% |
-| Old Testament (39 books) | 929 | 154 | 16.58% |
+| **The entire Bible (66 books)** | 1,189 | 155 | 13.04% |
+| Old Testament (39 books) | 929 | 155 | 16.68% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The first four books are complete. Moses speaks in Moab: Deuteronomy stands at 1 of 34 chapters. The Jordan has yet to be crossed.
+The first four books are complete. Moses speaks in Moab: Deuteronomy stands at 2 of 34 chapters. The Jordan has yet to be crossed.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -42,7 +42,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Exodus](src/exodus/)** | 40 | 40 | 100.00% |
 | **[Leviticus](src/leviticus/)** | 27 | 27 | 100.00% |
 | **[Numbers](src/numbers/)** | 36 | 36 | 100.00% |
-| **[Deuteronomy](src/deuteronomy/)** | 34 | 1 | 2.94% |
+| **[Deuteronomy](src/deuteronomy/)** | 34 | 2 | 5.88% |
 
 <details>
 <summary>The remaining 34 books of the Old Testament</summary>
