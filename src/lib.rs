@@ -31,6 +31,7 @@ pub use bible_core::luke_state;
 pub use bible_core::mark_state;
 pub use bible_core::matthew_state;
 pub use bible_core::nehemiah_state;
+pub use bible_core::passion;
 pub use bible_core::philemon_state;
 pub use bible_core::revelation_state;
 pub use bible_core::ruth_state;

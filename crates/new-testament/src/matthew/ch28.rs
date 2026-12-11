@@ -1,16 +1,23 @@
 use crate::{Trace, World};
 
+use bible_core::passion::{Gospel::Matthew, PassionEvent::*, Witness, WitnessKind::*};
+
 pub fn run(w: &mut World, t: &mut Trace) {
     crate::literary::trace_passages(PASSAGES, t, |v| match v {
-        6 => w.matthew.tomb_empty = true,
-        9 => {
-            if w.matthew.tomb_empty && w.matthew.crucifixion_recorded {
-                w.person_mut("Jesus").life = crate::Life::Alive;
-                w.matthew.risen = true;
-            }
+        6 => {
+            w.attest_passion(JesusRose, Witness::new(Matthew, 28, 6, Announcement));
+            w.matthew.tomb_empty = true;
         }
-        16 => w.move_to("Jesus", "Galilee"),
-        19 => w.matthew.commission_given = true,
+        9 => {
+            w.attest_passion(JesusRose, Witness::new(Matthew, 28, 9, Encounter));
+            w.matthew.risen = w.person("Jesus").is_some_and(|p| p.life == crate::Life::Alive);
+        }
+        16 => {
+            w.move_to("Jesus", "Galilee");
+        }
+        19 => {
+            w.matthew.commission_given = true;
+        }
         _ => {}
     });
 }

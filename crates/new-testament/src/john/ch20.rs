@@ -1,8 +1,15 @@
 use crate::{Trace, World};
 
+use bible_core::passion::{Gospel::John, PassionEvent::*, Witness, WitnessKind::*};
+
 pub fn run(w: &mut World, t: &mut Trace) {
     crate::literary::trace_passages(PASSAGES, t, |v| match v {
-        28 => w.john.thomas_witness = w.matthew.risen,
+        16 => {
+            w.attest_passion(JesusRose, Witness::new(John, 20, 16, Encounter));
+        }
+        28 => {
+            w.john.thomas_witness = true;
+        }
         _ => {}
     });
 }

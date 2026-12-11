@@ -2,6 +2,7 @@
 //! This crate never depends on a testament or on an execution order.
 
 pub mod literary;
+pub mod passion;
 pub mod world;
 pub use literary::{PassageKind, PassageSpan};
 pub use world::{ArkStage, Heir, Life, Person, Structure, TabletState, Tree, World};

@@ -1,8 +1,19 @@
 use crate::{Trace, World};
 
+use bible_core::passion::{Gospel::Mark, PassionEvent::*, Witness, WitnessKind::*};
+
 pub fn run(w: &mut World, t: &mut Trace) {
     crate::literary::trace_passages(PASSAGES, t, |v| match v {
-        37 => w.mark.crucifixion_recount = w.matthew.crucifixion_recorded,
+        15 => {
+            w.attest_passion(BarabbasReleased, Witness::new(Mark, 15, 15, Narrated));
+        }
+        37 => {
+            w.attest_passion(JesusDied, Witness::new(Mark, 15, 37, Narrated));
+            w.mark.crucifixion_recount = true;
+        }
+        46 => {
+            w.attest_passion(JesusBuried, Witness::new(Mark, 15, 46, Narrated));
+        }
         _ => {}
     });
 }

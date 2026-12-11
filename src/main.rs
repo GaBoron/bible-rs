@@ -1,5 +1,66 @@
-use bible_rs::{CHAPTERS, chapter};
+use bible_rs::{CHAPTERS, Chapter, World, chapter, passion::PassionEvent};
 use std::{env, process::ExitCode};
+
+fn lookup(book: &str, number: &str) -> Option<Chapter> {
+    number.parse().ok().and_then(|number| chapter(book, number))
+}
+
+fn at_chapter(book: &str, number: &str, query: impl FnOnce(Chapter) -> ExitCode) -> ExitCode {
+    if let Some(chapter) = lookup(book, number) {
+        query(chapter)
+    } else {
+        eprintln!("Chapter not implemented; use --list.");
+        ExitCode::FAILURE
+    }
+}
+
+fn person(world: &World, name: &str) -> ExitCode {
+    let mut found = false;
+    for (id, person) in world.people() {
+        if id.eq_ignore_ascii_case(name) || person.name.eq_ignore_ascii_case(name) {
+            found = true;
+            println!("{id}: {person:#?}");
+        }
+    }
+    if found {
+        ExitCode::SUCCESS
+    } else {
+        eprintln!("No matching person at this point in the canon.");
+        ExitCode::FAILURE
+    }
+}
+
+fn event(world: &World, name: &str) -> ExitCode {
+    let key = match name {
+        "barabbas-released" => PassionEvent::BarabbasReleased,
+        "jesus-died" => PassionEvent::JesusDied,
+        "jesus-buried" => PassionEvent::JesusBuried,
+        "jesus-rose" => PassionEvent::JesusRose,
+        _ => {
+            eprintln!("Choose: barabbas-released, jesus-died, jesus-buried, jesus-rose.");
+            return ExitCode::from(2);
+        }
+    };
+    let Some(record) = world.passion.event(key) else {
+        eprintln!("No attestation recorded by this chapter.");
+        return ExitCode::FAILURE;
+    };
+    if let Some(w) = record.applied_at {
+        println!("Applied in {} {}:{}", w.gospel.book(), w.chapter, w.verse);
+    } else {
+        println!("Not applied at this point in the canon.");
+    }
+    for witness in &record.witnesses {
+        println!(
+            "{} {}:{} {:?}",
+            witness.gospel.book(),
+            witness.chapter,
+            witness.verse,
+            witness.kind
+        );
+    }
+    ExitCode::SUCCESS
+}
 
 fn main() -> ExitCode {
     let args: Vec<_> = env::args().skip(1).collect();
@@ -10,17 +71,35 @@ fn main() -> ExitCode {
             }
             ExitCode::SUCCESS
         }
-        [book, number] => {
-            if let Some(chapter) = number.parse().ok().and_then(|number| chapter(book, number)) {
-                print!("{}", chapter.render());
-                ExitCode::SUCCESS
-            } else {
-                eprintln!("Chapter not implemented; use --list.");
-                ExitCode::FAILURE
+        [flag, book, number] if flag == "--world" => at_chapter(book, number, |c| {
+            println!("{c}\n{:#?}", c.execute().world);
+            ExitCode::SUCCESS
+        }),
+        [flag, book, number] if flag == "--passages" => at_chapter(book, number, |c| {
+            let execution = c.execute();
+            println!("{c}");
+            if execution.trace.passages().is_empty() {
+                println!("No structured passage ranges recorded for this chapter.");
             }
+            for span in execution.trace.passages() {
+                println!("{}–{} {:?}", span.first_verse, span.last_verse, span.kind);
+            }
+            ExitCode::SUCCESS
+        }),
+        [flag, book, number, name] if flag == "--person" => {
+            at_chapter(book, number, |c| person(&c.execute().world, name))
         }
+        [flag, book, number, name] if flag == "--event" => {
+            at_chapter(book, number, |c| event(&c.execute().world, name))
+        }
+        [book, number] => at_chapter(book, number, |c| {
+            print!("{}", c.render());
+            ExitCode::SUCCESS
+        }),
         _ => {
             eprintln!("Usage: bible-rs --list | bible-rs <book> <chapter>");
+            eprintln!("       bible-rs --world|--passages <book> <chapter>");
+            eprintln!("       bible-rs --person|--event <book> <chapter> <name>");
             ExitCode::from(2)
         }
     }

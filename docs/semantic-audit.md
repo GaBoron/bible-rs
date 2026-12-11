@@ -1,0 +1,32 @@
+# Semantic audit
+
+The initial 66-book edition is the baseline for chapter coverage, not for
+semantic completeness. A preserved trace verifies continuity of presentation;
+it does not by itself verify the event, rule, or literary structure it presents.
+
+## Verified slices
+
+| Slice | Evidence and behavior | Still open |
+| --- | --- | --- |
+| Workspace migration | Original and migrated CLI bytes match for every chapter. Per-chapter World/Trace fingerprints match the initial revision before semantic changes. | This validates preservation, not the quality of inherited models. |
+| Canon replay | A borrowed forward cursor runs the same transitions as one-off access and retains no per-chapter world snapshots. Rewinding replays from an empty world; unrecognized references leave the cursor alone. | Benchmark cold builds and mixed random access separately. |
+| Passion (selected events) | Matthew 27:26,50,60 and 28:6,9; Mark 15:15,37,46 and 16:6; Luke 23:25,46,53 and 24:6,31; John 19:30,42 and 20:16. Death, burial, resurrection and release each have one canonical transition and preserved source citations. Announcements alone do not enact the events. | Remaining shared Gospel events, locally distinct details, dialogue and legal proceedings; do not force timings or witnesses into a single harmonization. |
+
+## Reproducible checks
+
+Run `cargo test --locked --workspace`. The core comparison tests each chapter
+against standalone replay, including its resulting state and trace. The Action
+also executes every chapter through the public CLI.
+
+```sh
+cargo run --locked -- --event John 20 jesus-died
+cargo run --locked -- --person Genesis 50 Joseph
+cargo run --locked -- --passages John 20
+cargo run --locked -- --world Genesis 2
+```
+
+The event query lists the first applied citation and all witnesses **through
+the requested chapter**. The person query returns all exact, case-insensitive
+matches by canonical ID or current display name and does not guess when two
+people share a name. Passage boundaries, when present, are presentation
+metadata; the domain models and event records carry executable semantics.

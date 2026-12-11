@@ -1,9 +1,16 @@
 use crate::{Trace, World};
 
+use bible_core::passion::{Gospel::Mark, PassionEvent::*, Witness, WitnessKind::*};
+
 pub fn run(w: &mut World, t: &mut Trace) {
     crate::literary::trace_passages(PASSAGES, t, |v| match v {
-        6 => w.mark.tomb_announcement = w.matthew.tomb_empty,
-        19 => w.mark.ascension_report = true,
+        6 => {
+            w.attest_passion(JesusRose, Witness::new(Mark, 16, 6, Announcement));
+            w.mark.tomb_announcement = true;
+        }
+        19 => {
+            w.mark.ascension_report = true;
+        }
         _ => {}
     });
 }

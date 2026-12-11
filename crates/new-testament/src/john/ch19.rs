@@ -1,8 +1,17 @@
 use crate::{Trace, World};
 
-pub fn run(_: &mut World, t: &mut Trace) {
-    // This passage describes or recounts events without modifying the current ledger.
-    crate::literary::trace_passages(PASSAGES, t, |_| {});
+use bible_core::passion::{Gospel::John, PassionEvent::*, Witness, WitnessKind::*};
+
+pub fn run(w: &mut World, t: &mut Trace) {
+    crate::literary::trace_passages(PASSAGES, t, |v| match v {
+        30 => {
+            w.attest_passion(JesusDied, Witness::new(John, 19, 30, Narrated));
+        }
+        42 => {
+            w.attest_passion(JesusBuried, Witness::new(John, 19, 42, Narrated));
+        }
+        _ => {}
+    });
 }
 
 use crate::literary::{Passage, PassageKind};

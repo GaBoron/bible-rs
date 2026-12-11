@@ -1,16 +1,26 @@
 use crate::{Trace, World};
 
+use bible_core::passion::{Gospel::Matthew, PassionEvent::*, Witness, WitnessKind::*};
+
 pub fn run(w: &mut World, t: &mut Trace) {
     crate::literary::trace_passages(PASSAGES, t, |v| match v {
-        5 => w.die("Judas Iscariot"),
+        5 => {
+            w.die("Judas Iscariot");
+        }
+        16 => {
+            w.record("Barabbas", "Barabbas").life = crate::Life::Alive;
+            w.passion.barabbas_in_custody = Some(true);
+        }
+        26 => {
+            w.attest_passion(BarabbasReleased, Witness::new(Matthew, 27, 26, Narrated));
+        }
         50 => {
-            w.move_to("Jesus", "Golgotha");
-            w.die("Jesus");
+            w.attest_passion(JesusDied, Witness::new(Matthew, 27, 50, Narrated));
             w.matthew.crucifixion_recorded = true;
         }
         60 => {
+            w.attest_passion(JesusBuried, Witness::new(Matthew, 27, 60, Narrated));
             w.matthew.burial_place = Some("tomb of Joseph of Arimathea");
-            w.move_to("Jesus", "tomb of Joseph of Arimathea");
         }
         _ => {}
     });

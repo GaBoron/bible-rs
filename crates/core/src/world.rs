@@ -376,6 +376,7 @@ pub struct World {
     pub jonah: crate::jonah_state::JonahState,
     pub haggai: crate::haggai_state::HaggaiState,
     pub zechariah: crate::zechariah_state::ZechariahState,
+    pub passion: crate::passion::PassionHistory,
     pub matthew: crate::matthew_state::MatthewState,
     pub mark: crate::mark_state::MarkState,
     pub luke: crate::luke_state::LukeState,

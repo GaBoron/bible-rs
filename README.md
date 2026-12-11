@@ -16,6 +16,7 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
   - [The Whole Undertaking](#the-whole-undertaking)
   - [Book by Book](#book-by-book)
 - [Let There Be Cargo](#let-there-be-cargo)
+- [The Council of Crates](#the-council-of-crates)
 - [The World Shall Remember](#the-world-shall-remember)
 - [The Text Beneath the Code](#the-text-beneath-the-code)
 - [License](#license)
@@ -204,6 +205,9 @@ A genealogy does not advance every person's age. A flashback does not erase anyo
 Leviticus keeps the law distinct from its execution. A Jubilee proclaimed is not a field already returned. The death of a priest, on the other hand, changes who can serve in the next chapter. Ritual categories belong to the text's historical setting and are not medical diagnoses.
 
 Deuteronomy remembers the victories and grants east of the Jordan without executing them a second time. The covenant in Moab is recorded beside, not in place of, Sinai. Joshua inherits the people’s allegiance, not a completed crossing.
+
+The canon can also be interrogated: see the [semantic audit](docs/semantic-audit.md)
+for `--world`, `--person`, `--passages`, and source-linked event queries.
 
 ## The Text Beneath the Code
 
