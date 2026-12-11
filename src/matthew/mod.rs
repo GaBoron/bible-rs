@@ -11,6 +11,7 @@ mod ch08;
 mod ch09;
 mod ch10;
 mod ch11;
+mod ch12;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -90,5 +91,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "When Jesus had finished directing his twelve disciples, he departed from…",
         verses: 30,
         run: ch11::run,
+    },
+    Chapter {
+        book: "Matthew",
+        number: 12,
+        title: "At that time, Jesus went on the Sabbath day through the…",
+        verses: 50,
+        run: ch12::run,
     },
 ];
