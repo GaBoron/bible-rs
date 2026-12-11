@@ -12,6 +12,7 @@ mod ch08;
 mod ch09;
 mod ch10;
 mod ch11;
+mod ch12;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -91,5 +92,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The vision returns to the exiles",
         verses: 25,
         run: ch11::run,
+    },
+    Chapter {
+        book: "Ezekiel",
+        number: 12,
+        title: "The sign of the exile's baggage",
+        verses: 28,
+        run: ch12::run,
     },
 ];
