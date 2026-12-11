@@ -1,5 +1,10 @@
 [workspace]
-members = ["crates/core", "crates/old-testament", "crates/new-testament"]
+members = [
+    "crates/core",
+    "crates/old-testament",
+    "crates/new-testament",
+    "tools/audit-web",
+]
 resolver = "3"
 
 [workspace.package]

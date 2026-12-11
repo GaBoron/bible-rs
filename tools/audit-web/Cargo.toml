@@ -1,0 +1,15 @@
+[package]
+name = "bible-audit-web"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+# Only stored and DEFLATE entries are needed for the pinned WEB archive.
+# Explicitly select the pure-Rust DEFLATE backend.
+flate2 = { version = "1.1", default-features = false, features = ["rust_backend"] }
+regex = "1.11"
+sha2 = "0.10"
+zip = { version = "4.6", default-features = false, features = ["deflate-flate2"] }

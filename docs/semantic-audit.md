@@ -75,9 +75,14 @@ metadata; the domain models and event records carry executable semantics.
 
 ### Full-edition source check
 
-With the pinned WEB USFM archive, run
-`python3 tools/audit_web.py /path/to/engwebp_usfm.zip --details`.
-The script checks the exact registry order and verse references, then reports
+With the pinned WEB USFM archive, build the CLI and run the Rust audit tool:
+
+```sh
+cargo build --locked --bin bible-rs
+cargo run --locked -p bible-audit-web -- /path/to/engwebp_usfm.zip --details
+```
+
+Use `--binary` to select another built CLI. The audit tool checks the exact registry order and verse references, then reports
 which literals differ after removing markup and normalizing whitespace.
 Do not equate a difference with an error: Genesis and Exodus deliberately
 render an adaptation. Use `--strict-text` when validating an exact edition.

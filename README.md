@@ -45,72 +45,72 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 
 | Book | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **[Genesis](src/genesis/)** | 50 | 50 | 100.00% |
-| **[Exodus](src/exodus/)** | 40 | 40 | 100.00% |
-| **[Leviticus](src/leviticus/)** | 27 | 27 | 100.00% |
-| **[Numbers](src/numbers/)** | 36 | 36 | 100.00% |
-| **[Deuteronomy](src/deuteronomy/)** | 34 | 34 | 100.00% |
-| **[Joshua](src/joshua/)** | 24 | 24 | 100.00% |
-| **[Judges](src/judges/)** | 21 | 21 | 100.00% |
-| **[Ruth](src/ruth/)** | 4 | 4 | 100.00% |
-| **[1 Samuel](src/samuel1/)** | 31 | 31 | 100.00% |
-| **[2 Samuel](src/samuel2/)** | 24 | 24 | 100.00% |
-| **[1 Kings](src/kings1/)** | 22 | 22 | 100.00% |
-| **[2 Kings](src/kings2/)** | 25 | 25 | 100.00% |
-| **[1 Chronicles](src/chronicles1/)** | 29 | 29 | 100.00% |
-| **[2 Chronicles](src/chronicles2/)** | 36 | 36 | 100.00% |
-| **[Ezra](src/ezra/)** | 10 | 10 | 100.00% |
-| **[Nehemiah](src/nehemiah/)** | 13 | 13 | 100.00% |
-| **[Esther](src/esther/)** | 10 | 10 | 100.00% |
-| **[Job](src/job/)** | 42 | 42 | 100.00% |
-| **[Psalms](src/psalms/)** | 150 | 150 | 100.00% |
-| **[Proverbs](src/proverbs/)** | 31 | 31 | 100.00% |
-| **[Ecclesiastes](src/ecclesiastes/)** | 12 | 12 | 100.00% |
-| **[Song of Solomon](src/song/)** | 8 | 8 | 100.00% |
-| **[Isaiah](src/isaiah/)** | 66 | 66 | 100.00% |
-| **[Jeremiah](src/jeremiah/)** | 52 | 52 | 100.00% |
-| **[Lamentations](src/lamentations/)** | 5 | 5 | 100.00% |
-| **[Ezekiel](src/ezekiel/)** | 48 | 48 | 100.00% |
-| **[Daniel](src/daniel/)** | 12 | 12 | 100.00% |
-| **[Hosea](src/hosea/)** | 14 | 14 | 100.00% |
-| **[Joel](src/joel/)** | 3 | 3 | 100.00% |
-| **[Amos](src/amos/)** | 9 | 9 | 100.00% |
-| **[Obadiah](src/obadiah/)** | 1 | 1 | 100.00% |
-| **[Jonah](src/jonah/)** | 4 | 4 | 100.00% |
-| **[Micah](src/micah/)** | 7 | 7 | 100.00% |
-| **[Nahum](src/nahum/)** | 3 | 3 | 100.00% |
-| **[Habakkuk](src/habakkuk/)** | 3 | 3 | 100.00% |
-| **[Zephaniah](src/zephaniah/)** | 3 | 3 | 100.00% |
-| **[Haggai](src/haggai/)** | 2 | 2 | 100.00% |
-| **[Zechariah](src/zechariah/)** | 14 | 14 | 100.00% |
-| **[Malachi](src/malachi/)** | 4 | 4 | 100.00% |
-| **[Matthew](src/matthew/)** | 28 | 28 | 100.00% |
-| **[Mark](src/mark/)** | 16 | 16 | 100.00% |
-| **[Luke](src/luke/)** | 24 | 24 | 100.00% |
-| **[John](src/john/)** | 21 | 21 | 100.00% |
-| **[Acts](src/acts/)** | 28 | 28 | 100.00% |
-| **[Romans](src/romans/)** | 16 | 16 | 100.00% |
-| **[1 Corinthians](src/corinthians1/)** | 16 | 16 | 100.00% |
-| **[2 Corinthians](src/corinthians2/)** | 13 | 13 | 100.00% |
-| **[Galatians](src/galatians/)** | 6 | 6 | 100.00% |
-| **[Ephesians](src/ephesians/)** | 6 | 6 | 100.00% |
-| **[Philippians](src/philippians/)** | 4 | 4 | 100.00% |
-| **[Colossians](src/colossians/)** | 4 | 4 | 100.00% |
-| **[1 Thessalonians](src/thessalonians1/)** | 5 | 5 | 100.00% |
-| **[2 Thessalonians](src/thessalonians2/)** | 3 | 3 | 100.00% |
-| **[1 Timothy](src/timothy1/)** | 6 | 6 | 100.00% |
-| **[2 Timothy](src/timothy2/)** | 4 | 4 | 100.00% |
-| **[Titus](src/titus/)** | 3 | 3 | 100.00% |
-| **[Philemon](src/philemon/)** | 1 | 1 | 100.00% |
-| **[Hebrews](src/hebrews/)** | 13 | 13 | 100.00% |
-| **[James](src/james/)** | 5 | 5 | 100.00% |
-| **[1 Peter](src/peter1/)** | 5 | 5 | 100.00% |
-| **[2 Peter](src/peter2/)** | 3 | 3 | 100.00% |
-| **[1 John](src/john1/)** | 5 | 5 | 100.00% |
-| **[2 John](src/john2/)** | 1 | 1 | 100.00% |
-| **[3 John](src/john3/)** | 1 | 1 | 100.00% |
-| **[Jude](src/jude/)** | 1 | 1 | 100.00% |
-| **[Revelation](src/revelation/)** | 22 | 22 | 100.00% |
+| **[Genesis](crates/old-testament/src/genesis/)** | 50 | 50 | 100.00% |
+| **[Exodus](crates/old-testament/src/exodus/)** | 40 | 40 | 100.00% |
+| **[Leviticus](crates/old-testament/src/leviticus/)** | 27 | 27 | 100.00% |
+| **[Numbers](crates/old-testament/src/numbers/)** | 36 | 36 | 100.00% |
+| **[Deuteronomy](crates/old-testament/src/deuteronomy/)** | 34 | 34 | 100.00% |
+| **[Joshua](crates/old-testament/src/joshua/)** | 24 | 24 | 100.00% |
+| **[Judges](crates/old-testament/src/judges/)** | 21 | 21 | 100.00% |
+| **[Ruth](crates/old-testament/src/ruth/)** | 4 | 4 | 100.00% |
+| **[1 Samuel](crates/old-testament/src/samuel1/)** | 31 | 31 | 100.00% |
+| **[2 Samuel](crates/old-testament/src/samuel2/)** | 24 | 24 | 100.00% |
+| **[1 Kings](crates/old-testament/src/kings1/)** | 22 | 22 | 100.00% |
+| **[2 Kings](crates/old-testament/src/kings2/)** | 25 | 25 | 100.00% |
+| **[1 Chronicles](crates/old-testament/src/chronicles1/)** | 29 | 29 | 100.00% |
+| **[2 Chronicles](crates/old-testament/src/chronicles2/)** | 36 | 36 | 100.00% |
+| **[Ezra](crates/old-testament/src/ezra/)** | 10 | 10 | 100.00% |
+| **[Nehemiah](crates/old-testament/src/nehemiah/)** | 13 | 13 | 100.00% |
+| **[Esther](crates/old-testament/src/esther/)** | 10 | 10 | 100.00% |
+| **[Job](crates/old-testament/src/job/)** | 42 | 42 | 100.00% |
+| **[Psalms](crates/old-testament/src/psalms/)** | 150 | 150 | 100.00% |
+| **[Proverbs](crates/old-testament/src/proverbs/)** | 31 | 31 | 100.00% |
+| **[Ecclesiastes](crates/old-testament/src/ecclesiastes/)** | 12 | 12 | 100.00% |
+| **[Song of Solomon](crates/old-testament/src/song/)** | 8 | 8 | 100.00% |
+| **[Isaiah](crates/old-testament/src/isaiah/)** | 66 | 66 | 100.00% |
+| **[Jeremiah](crates/old-testament/src/jeremiah/)** | 52 | 52 | 100.00% |
+| **[Lamentations](crates/old-testament/src/lamentations/)** | 5 | 5 | 100.00% |
+| **[Ezekiel](crates/old-testament/src/ezekiel/)** | 48 | 48 | 100.00% |
+| **[Daniel](crates/old-testament/src/daniel/)** | 12 | 12 | 100.00% |
+| **[Hosea](crates/old-testament/src/hosea/)** | 14 | 14 | 100.00% |
+| **[Joel](crates/old-testament/src/joel/)** | 3 | 3 | 100.00% |
+| **[Amos](crates/old-testament/src/amos/)** | 9 | 9 | 100.00% |
+| **[Obadiah](crates/old-testament/src/obadiah/)** | 1 | 1 | 100.00% |
+| **[Jonah](crates/old-testament/src/jonah/)** | 4 | 4 | 100.00% |
+| **[Micah](crates/old-testament/src/micah/)** | 7 | 7 | 100.00% |
+| **[Nahum](crates/old-testament/src/nahum/)** | 3 | 3 | 100.00% |
+| **[Habakkuk](crates/old-testament/src/habakkuk/)** | 3 | 3 | 100.00% |
+| **[Zephaniah](crates/old-testament/src/zephaniah/)** | 3 | 3 | 100.00% |
+| **[Haggai](crates/old-testament/src/haggai/)** | 2 | 2 | 100.00% |
+| **[Zechariah](crates/old-testament/src/zechariah/)** | 14 | 14 | 100.00% |
+| **[Malachi](crates/old-testament/src/malachi/)** | 4 | 4 | 100.00% |
+| **[Matthew](crates/new-testament/src/matthew/)** | 28 | 28 | 100.00% |
+| **[Mark](crates/new-testament/src/mark/)** | 16 | 16 | 100.00% |
+| **[Luke](crates/new-testament/src/luke/)** | 24 | 24 | 100.00% |
+| **[John](crates/new-testament/src/john/)** | 21 | 21 | 100.00% |
+| **[Acts](crates/new-testament/src/acts/)** | 28 | 28 | 100.00% |
+| **[Romans](crates/new-testament/src/romans/)** | 16 | 16 | 100.00% |
+| **[1 Corinthians](crates/new-testament/src/corinthians1/)** | 16 | 16 | 100.00% |
+| **[2 Corinthians](crates/new-testament/src/corinthians2/)** | 13 | 13 | 100.00% |
+| **[Galatians](crates/new-testament/src/galatians/)** | 6 | 6 | 100.00% |
+| **[Ephesians](crates/new-testament/src/ephesians/)** | 6 | 6 | 100.00% |
+| **[Philippians](crates/new-testament/src/philippians/)** | 4 | 4 | 100.00% |
+| **[Colossians](crates/new-testament/src/colossians/)** | 4 | 4 | 100.00% |
+| **[1 Thessalonians](crates/new-testament/src/thessalonians1/)** | 5 | 5 | 100.00% |
+| **[2 Thessalonians](crates/new-testament/src/thessalonians2/)** | 3 | 3 | 100.00% |
+| **[1 Timothy](crates/new-testament/src/timothy1/)** | 6 | 6 | 100.00% |
+| **[2 Timothy](crates/new-testament/src/timothy2/)** | 4 | 4 | 100.00% |
+| **[Titus](crates/new-testament/src/titus/)** | 3 | 3 | 100.00% |
+| **[Philemon](crates/new-testament/src/philemon/)** | 1 | 1 | 100.00% |
+| **[Hebrews](crates/new-testament/src/hebrews/)** | 13 | 13 | 100.00% |
+| **[James](crates/new-testament/src/james/)** | 5 | 5 | 100.00% |
+| **[1 Peter](crates/new-testament/src/peter1/)** | 5 | 5 | 100.00% |
+| **[2 Peter](crates/new-testament/src/peter2/)** | 3 | 3 | 100.00% |
+| **[1 John](crates/new-testament/src/john1/)** | 5 | 5 | 100.00% |
+| **[2 John](crates/new-testament/src/john2/)** | 1 | 1 | 100.00% |
+| **[3 John](crates/new-testament/src/john3/)** | 1 | 1 | 100.00% |
+| **[Jude](crates/new-testament/src/jude/)** | 1 | 1 | 100.00% |
+| **[Revelation](crates/new-testament/src/revelation/)** | 22 | 22 | 100.00% |
 
 ## Let There Be Cargo
 
@@ -213,7 +213,7 @@ Leviticus keeps the law distinct from its execution. A Jubilee proclaimed is not
 Deuteronomy remembers the victories and grants east of the Jordan without executing them a second time. The covenant in Moab is recorded beside, not in place of, Sinai. Joshua inherits the people’s allegiance, not a completed crossing.
 
 The canon can also be interrogated: see the [semantic audit](docs/semantic-audit.md)
-for the query CLI, or the [performance notes](docs/performance.md) for replay benchmarks.
+for the query CLI and the Rust-based source audit, or the [performance notes](docs/performance.md) for replay benchmarks.
 
 ## The Text Beneath the Code
 
