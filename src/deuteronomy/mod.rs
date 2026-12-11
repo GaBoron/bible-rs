@@ -19,6 +19,7 @@ mod ch15;
 mod ch16;
 mod ch17;
 mod ch18;
+mod ch19;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -147,5 +148,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The portion of Levi and the test of a prophet",
         verses: 22,
         run: ch18::run,
+    },
+    Chapter {
+        book: "Deuteronomy",
+        number: 19,
+        title: "Refuge west of the Jordan and the rule of witnesses",
+        verses: 21,
+        run: ch19::run,
     },
 ];
