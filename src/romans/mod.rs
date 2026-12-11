@@ -12,6 +12,7 @@ mod ch09;
 mod ch10;
 mod ch11;
 mod ch12;
+mod ch13;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -97,5 +98,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The living sacrifice and mutual service",
         verses: 21,
         run: ch12::run,
+    },
+    Chapter {
+        book: "Romans",
+        number: 13,
+        title: "Let every soul be in subjection to the higher authorities, for…",
+        verses: 14,
+        run: ch13::run,
     },
 ];
