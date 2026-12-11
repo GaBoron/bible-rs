@@ -12,6 +12,7 @@ mod ch08;
 mod ch09;
 mod ch10;
 mod ch11;
+mod ch12;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -91,5 +92,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Israel called out of Egypt",
         verses: 12,
         run: ch11::run,
+    },
+    Chapter {
+        book: "Hosea",
+        number: 12,
+        title: "Ephraim feeds on wind, and chases the east wind. He continually…",
+        verses: 14,
+        run: ch12::run,
     },
 ];
