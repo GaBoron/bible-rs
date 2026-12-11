@@ -39,6 +39,7 @@ mod ch35;
 mod ch36;
 mod ch37;
 mod ch38;
+mod ch39;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -307,5 +308,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Jeremiah is lifted out of the cistern",
         verses: 28,
         run: ch38::run,
+    },
+    Chapter {
+        book: "Jeremiah",
+        number: 39,
+        title: "The fall and Jeremiah's release",
+        verses: 18,
+        run: ch39::run,
     },
 ];
