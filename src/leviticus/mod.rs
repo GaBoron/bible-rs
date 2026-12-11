@@ -16,6 +16,7 @@ mod ch13;
 mod ch14;
 mod ch15;
 mod ch16;
+mod ch17;
 pub mod state;
 
 /// Preserve the speech of the lawgiver while running distinct state transitions.
@@ -140,5 +141,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "After the deaths, atonement and limits on entry within the veil",
         verses: 34,
         run: ch16::run,
+    },
+    Chapter {
+        book: "Leviticus",
+        number: 17,
+        title: "Sacrificial access at the Tent and the prohibition on blood",
+        verses: 16,
+        run: ch17::run,
     },
 ];
