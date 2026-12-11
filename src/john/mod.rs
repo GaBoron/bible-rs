@@ -8,6 +8,7 @@ mod ch05;
 mod ch06;
 mod ch07;
 mod ch08;
+mod ch09;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -66,5 +67,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "but Jesus went to the Mount of Olives.",
         verses: 59,
         run: ch08::run,
+    },
+    Chapter {
+        book: "John",
+        number: 9,
+        title: "The man born blind",
+        verses: 41,
+        run: ch09::run,
     },
 ];
