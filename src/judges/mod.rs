@@ -17,6 +17,7 @@ mod ch13;
 mod ch14;
 mod ch15;
 mod ch16;
+mod ch17;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -131,5 +132,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Samson is imprisoned and dies at Gaza",
         verses: 31,
         run: ch16::run,
+    },
+    Chapter {
+        book: "Judges",
+        number: 17,
+        title: "Micah sets up a household shrine",
+        verses: 13,
+        run: ch17::run,
     },
 ];
