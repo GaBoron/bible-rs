@@ -24,6 +24,7 @@ mod ch20;
 mod ch21;
 mod ch22;
 mod ch23;
+mod ch24;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -187,5 +188,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Keilah and the flight into the wilderness",
         verses: 29,
         run: ch23::run,
+    },
+    Chapter {
+        book: "1 Samuel",
+        number: 24,
+        title: "David spares Saul in the cave",
+        verses: 22,
+        run: ch24::run,
     },
 ];
