@@ -29,6 +29,7 @@ mod ch25;
 mod ch26;
 mod ch27;
 mod ch28;
+mod ch29;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -227,5 +228,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Saul seeks an answer at Endor",
         verses: 25,
         run: ch28::run,
+    },
+    Chapter {
+        book: "1 Samuel",
+        number: 29,
+        title: "The Philistine lords send David away",
+        verses: 11,
+        run: ch29::run,
     },
 ];
