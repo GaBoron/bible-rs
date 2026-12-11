@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 1124 | 94.53% |
+| **The entire Bible (66 books)** | 1,189 | 1125 | 94.62% |
 | Old Testament (39 books) | 929 | 929 | 100.00% |
-| New Testament (27 books) | 260 | 195 | 75.00% |
+| New Testament (27 books) | 260 | 196 | 75.38% |
 
-The chronicle has reached 1 Timothy 5.
+The chronicle has reached 1 Timothy 6. The letter preserves its claims, counsel, and greetings without executing them as later events.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -91,7 +91,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Colossians](src/colossians/)** | 4 | 4 | 100.00% |
 | **[1 Thessalonians](src/thessalonians1/)** | 5 | 5 | 100.00% |
 | **[2 Thessalonians](src/thessalonians2/)** | 3 | 3 | 100.00% |
-| **[1 Timothy](src/timothy1/)** | 6 | 5 | 83.33% |
+| **[1 Timothy](src/timothy1/)** | 6 | 6 | 100.00% |
 
 <details>
 <summary>The remaining 12 books of the New Testament</summary>
@@ -172,6 +172,7 @@ cargo run -- "Philippians" 4
 cargo run -- "Colossians" 4
 cargo run -- "1 Thessalonians" 5
 cargo run -- "2 Thessalonians" 3
+cargo run -- "1 Timothy" 6
 cargo test --locked
 ~~~
 
