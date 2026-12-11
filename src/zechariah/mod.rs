@@ -11,6 +11,7 @@ mod ch07;
 mod ch08;
 mod ch09;
 mod ch10;
+mod ch11;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -83,5 +84,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Ask of the LORD rain in the spring time, the LORD…",
         verses: 12,
         run: ch10::run,
+    },
+    Chapter {
+        book: "Zechariah",
+        number: 11,
+        title: "Open your doors, Lebanon, that the fire may devour your cedars.",
+        verses: 17,
+        run: ch11::run,
     },
 ];
