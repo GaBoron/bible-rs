@@ -8,6 +8,7 @@ mod ch04;
 mod ch05;
 mod ch06;
 mod ch07;
+mod ch08;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -59,5 +60,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Dedication recalls the erected Tabernacle and supplies transport",
         verses: 89,
         run: ch07::run,
+    },
+    Chapter {
+        book: "Numbers",
+        number: 8,
+        title: "The Levites are cleansed and take up service",
+        verses: 26,
+        run: ch08::run,
     },
 ];
