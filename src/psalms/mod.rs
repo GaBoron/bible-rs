@@ -58,6 +58,7 @@ mod ch14;
 mod ch140;
 mod ch141;
 mod ch142;
+mod ch143;
 mod ch15;
 mod ch16;
 mod ch17;
@@ -1138,5 +1139,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "A contemplation by David, when he was in the cave. A Prayer.",
         verses: 7,
         run: ch142::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 143,
+        title: "A Psalm by David.",
+        verses: 12,
+        run: ch143::run,
     },
 ];
