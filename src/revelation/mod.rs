@@ -5,6 +5,7 @@ mod ch02;
 mod ch03;
 mod ch04;
 mod ch05;
+mod ch06;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -42,5 +43,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The scroll and the Lamb",
         verses: 14,
         run: ch05::run,
+    },
+    Chapter {
+        book: "Revelation",
+        number: 6,
+        title: "The seals begin to open",
+        verses: 17,
+        run: ch06::run,
     },
 ];
