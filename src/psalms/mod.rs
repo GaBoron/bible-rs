@@ -59,6 +59,7 @@ mod ch55;
 mod ch56;
 mod ch57;
 mod ch58;
+mod ch59;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -466,5 +467,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "For the Chief Musician. To the tune of “Do Not Destroy.” A poem by David.",
         verses: 11,
         run: ch58::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 59,
+        title: "For the Chief Musician. To the tune of “Do Not Destroy.” A poem by David, when Saul sent, and they watched the house to kill him.",
+        verses: 17,
+        run: ch59::run,
     },
 ];
