@@ -29,6 +29,7 @@ mod ch25;
 mod ch26;
 mod ch27;
 mod ch28;
+mod ch29;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -226,5 +227,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The wicked flee when no one pursues; but the…",
         verses: 28,
         run: ch28::run,
+    },
+    Chapter {
+        book: "Proverbs",
+        number: 29,
+        title: "He who is often rebuked and stiffens his neck…",
+        verses: 27,
+        run: ch29::run,
     },
 ];
