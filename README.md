@@ -1,134 +1,157 @@
 # bible-rs
 
-一部可执行的 Rust《圣经》改编。叙事用状态与事件表达，对话和诗歌保留文字表现力。不是译本，也不是会按现代规律演化的物理模拟。
+> **In the beginning, there was `World::default()`.**
+>
+> And the earth was without form, and the chapter registry was empty. And the compiler said: let there be light.
 
-章号与节号沿用底本。每章一个模块和一个 Git 提交。
+**Sixty-six books. 1,189 chapters. One world that remembers.**
 
-## 目录
+Here begins the undertaking to make the Bible executable in Rust, from the first light of Genesis to the last verse of Revelation. Empires will rise and fall in the same `World`. Generations will pass down names, land, and promises. The sea will part, but its crossing will not be replayed simply because someone sings about it in the next chapter.
 
-- [重构进度](#重构进度)
-  - [整体进度](#整体进度)
-  - [单卷进度](#单卷进度)
-- [运行](#运行)
-- [跨章执行](#跨章执行)
-- [底本](#底本)
+We proceed as every enterprise of truly unreasonable ambition must proceed: **one chapter, one module, one commit at a time.** The end of days is on the roadmap.
 
-## 重构进度
+## Contents
 
-### 整体进度
+- [The Census of the Canon](#the-census-of-the-canon)
+  - [The Whole Undertaking](#the-whole-undertaking)
+  - [Book by Book](#book-by-book)
+- [Let There Be Cargo](#let-there-be-cargo)
+- [The World Shall Remember](#the-world-shall-remember)
+- [The Text Beneath the Code](#the-text-beneath-the-code)
 
-| 范围 | 总章数 | 已完成 | 进度 |
+## The Census of the Canon
+
+### The Whole Undertaking
+
+| Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **全书（66 卷）** | 1,189 | 117 | 9.84% |
-| 旧约（39 卷） | 929 | 117 | 12.59% |
-| 新约（27 卷） | 260 | 0 | 0.00% |
+| **The entire Bible (66 books)** | 1,189 | 117 | 9.84% |
+| Old Testament (39 books) | 929 | 117 | 12.59% |
+| New Testament (27 books) | 260 | 0 | 0.00% |
 
-总章数按 [WEB 底本](#底本)的 USFM 章节标记统计；进度 = 已完成章数 ÷ 总章数。只统计仓库里已实现且可运行的章节。仓库已完成《创世记》《出埃及记》和《利未记》；其余经卷仅列为全书对照。
+Genesis, Exodus, and Leviticus are complete. We have reached the end of Leviticus. The wilderness beyond still awaits.
 
-### 单卷进度
+The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
-| 经卷 | 总章数 | 已完成 | 进度 |
+### Book by Book
+
+| Book | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **[创世记](src/genesis/)** | 50 | 50 | 100.00% |
-| **[出埃及记](src/exodus/)** | 40 | 40 | 100.00% |
-| **[利未记](src/leviticus/)** | 27 | 27 | 100.00% |
+| **[Genesis](src/genesis/)** | 50 | 50 | 100.00% |
+| **[Exodus](src/exodus/)** | 40 | 40 | 100.00% |
+| **[Leviticus](src/leviticus/)** | 27 | 27 | 100.00% |
 
 <details>
-<summary>旧约其余 36 卷</summary>
+<summary>The remaining 36 books of the Old Testament</summary>
 
-| 经卷 | 总章数 | 已完成 | 进度 |
+| Book | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| 民数记 | 36 | 0 | 0.00% |
-| 申命记 | 34 | 0 | 0.00% |
-| 约书亚记 | 24 | 0 | 0.00% |
-| 士师记 | 21 | 0 | 0.00% |
-| 路得记 | 4 | 0 | 0.00% |
-| 撒母耳记上 | 31 | 0 | 0.00% |
-| 撒母耳记下 | 24 | 0 | 0.00% |
-| 列王纪上 | 22 | 0 | 0.00% |
-| 列王纪下 | 25 | 0 | 0.00% |
-| 历代志上 | 29 | 0 | 0.00% |
-| 历代志下 | 36 | 0 | 0.00% |
-| 以斯拉记 | 10 | 0 | 0.00% |
-| 尼希米记 | 13 | 0 | 0.00% |
-| 以斯帖记 | 10 | 0 | 0.00% |
-| 约伯记 | 42 | 0 | 0.00% |
-| 诗篇 | 150 | 0 | 0.00% |
-| 箴言 | 31 | 0 | 0.00% |
-| 传道书 | 12 | 0 | 0.00% |
-| 雅歌 | 8 | 0 | 0.00% |
-| 以赛亚书 | 66 | 0 | 0.00% |
-| 耶利米书 | 52 | 0 | 0.00% |
-| 耶利米哀歌 | 5 | 0 | 0.00% |
-| 以西结书 | 48 | 0 | 0.00% |
-| 但以理书 | 12 | 0 | 0.00% |
-| 何西阿书 | 14 | 0 | 0.00% |
-| 约珥书 | 3 | 0 | 0.00% |
-| 阿摩司书 | 9 | 0 | 0.00% |
-| 俄巴底亚书 | 1 | 0 | 0.00% |
-| 约拿书 | 4 | 0 | 0.00% |
-| 弥迦书 | 7 | 0 | 0.00% |
-| 那鸿书 | 3 | 0 | 0.00% |
-| 哈巴谷书 | 3 | 0 | 0.00% |
-| 西番雅书 | 3 | 0 | 0.00% |
-| 哈该书 | 2 | 0 | 0.00% |
-| 撒迦利亚书 | 14 | 0 | 0.00% |
-| 玛拉基书 | 4 | 0 | 0.00% |
+| Numbers | 36 | 0 | 0.00% |
+| Deuteronomy | 34 | 0 | 0.00% |
+| Joshua | 24 | 0 | 0.00% |
+| Judges | 21 | 0 | 0.00% |
+| Ruth | 4 | 0 | 0.00% |
+| 1 Samuel | 31 | 0 | 0.00% |
+| 2 Samuel | 24 | 0 | 0.00% |
+| 1 Kings | 22 | 0 | 0.00% |
+| 2 Kings | 25 | 0 | 0.00% |
+| 1 Chronicles | 29 | 0 | 0.00% |
+| 2 Chronicles | 36 | 0 | 0.00% |
+| Ezra | 10 | 0 | 0.00% |
+| Nehemiah | 13 | 0 | 0.00% |
+| Esther | 10 | 0 | 0.00% |
+| Job | 42 | 0 | 0.00% |
+| Psalms | 150 | 0 | 0.00% |
+| Proverbs | 31 | 0 | 0.00% |
+| Ecclesiastes | 12 | 0 | 0.00% |
+| Song of Solomon | 8 | 0 | 0.00% |
+| Isaiah | 66 | 0 | 0.00% |
+| Jeremiah | 52 | 0 | 0.00% |
+| Lamentations | 5 | 0 | 0.00% |
+| Ezekiel | 48 | 0 | 0.00% |
+| Daniel | 12 | 0 | 0.00% |
+| Hosea | 14 | 0 | 0.00% |
+| Joel | 3 | 0 | 0.00% |
+| Amos | 9 | 0 | 0.00% |
+| Obadiah | 1 | 0 | 0.00% |
+| Jonah | 4 | 0 | 0.00% |
+| Micah | 7 | 0 | 0.00% |
+| Nahum | 3 | 0 | 0.00% |
+| Habakkuk | 3 | 0 | 0.00% |
+| Zephaniah | 3 | 0 | 0.00% |
+| Haggai | 2 | 0 | 0.00% |
+| Zechariah | 14 | 0 | 0.00% |
+| Malachi | 4 | 0 | 0.00% |
 
 </details>
 
 <details>
-<summary>新约 27 卷</summary>
+<summary>The 27 books of the New Testament</summary>
 
-| 经卷 | 总章数 | 已完成 | 进度 |
+| Book | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| 马太福音 | 28 | 0 | 0.00% |
-| 马可福音 | 16 | 0 | 0.00% |
-| 路加福音 | 24 | 0 | 0.00% |
-| 约翰福音 | 21 | 0 | 0.00% |
-| 使徒行传 | 28 | 0 | 0.00% |
-| 罗马书 | 16 | 0 | 0.00% |
-| 哥林多前书 | 16 | 0 | 0.00% |
-| 哥林多后书 | 13 | 0 | 0.00% |
-| 加拉太书 | 6 | 0 | 0.00% |
-| 以弗所书 | 6 | 0 | 0.00% |
-| 腓立比书 | 4 | 0 | 0.00% |
-| 歌罗西书 | 4 | 0 | 0.00% |
-| 帖撒罗尼迦前书 | 5 | 0 | 0.00% |
-| 帖撒罗尼迦后书 | 3 | 0 | 0.00% |
-| 提摩太前书 | 6 | 0 | 0.00% |
-| 提摩太后书 | 4 | 0 | 0.00% |
-| 提多书 | 3 | 0 | 0.00% |
-| 腓利门书 | 1 | 0 | 0.00% |
-| 希伯来书 | 13 | 0 | 0.00% |
-| 雅各书 | 5 | 0 | 0.00% |
-| 彼得前书 | 5 | 0 | 0.00% |
-| 彼得后书 | 3 | 0 | 0.00% |
-| 约翰一书 | 5 | 0 | 0.00% |
-| 约翰二书 | 1 | 0 | 0.00% |
-| 约翰三书 | 1 | 0 | 0.00% |
-| 犹大书 | 1 | 0 | 0.00% |
-| 启示录 | 22 | 0 | 0.00% |
+| Matthew | 28 | 0 | 0.00% |
+| Mark | 16 | 0 | 0.00% |
+| Luke | 24 | 0 | 0.00% |
+| John | 21 | 0 | 0.00% |
+| Acts | 28 | 0 | 0.00% |
+| Romans | 16 | 0 | 0.00% |
+| 1 Corinthians | 16 | 0 | 0.00% |
+| 2 Corinthians | 13 | 0 | 0.00% |
+| Galatians | 6 | 0 | 0.00% |
+| Ephesians | 6 | 0 | 0.00% |
+| Philippians | 4 | 0 | 0.00% |
+| Colossians | 4 | 0 | 0.00% |
+| 1 Thessalonians | 5 | 0 | 0.00% |
+| 2 Thessalonians | 3 | 0 | 0.00% |
+| 1 Timothy | 6 | 0 | 0.00% |
+| 2 Timothy | 4 | 0 | 0.00% |
+| Titus | 3 | 0 | 0.00% |
+| Philemon | 1 | 0 | 0.00% |
+| Hebrews | 13 | 0 | 0.00% |
+| James | 5 | 0 | 0.00% |
+| 1 Peter | 5 | 0 | 0.00% |
+| 2 Peter | 3 | 0 | 0.00% |
+| 1 John | 5 | 0 | 0.00% |
+| 2 John | 1 | 0 | 0.00% |
+| 3 John | 1 | 0 | 0.00% |
+| Jude | 1 | 0 | 0.00% |
+| Revelation | 22 | 0 | 0.00% |
 
 </details>
 
-## 运行
+## Let There Be Cargo
 
-```sh
+Requires Rust 1.85 or newer. From the repository root:
+
+~~~sh
 cargo run -- --list
 cargo run -- Genesis 1
-cargo run -- Leviticus 1
+cargo run -- Exodus 14
+cargo run -- Leviticus 27
 cargo test --locked
-```
+~~~
 
-## 跨章执行
+The CLI prints the requested chapter as a verse-numbered trace. No need to read ninety chapters of terminal output before reaching Leviticus; the runtime bears that burden in silence.
 
-章节按 `fn(&mut World, &mut Trace)` 执行。人物用稳定键标识，改名不会换掉原来的对象；资产、血缘、地点、建筑和盟约保存在同一个 World。单独运行第 N 章会静默执行前 N–1 章，只显示第 N 章，库调用可同时取得章末 World 和节号轨迹。
+## The World Shall Remember
 
-家谱、倒叙和重述不会把全体人物的时钟向前推，也不会重新初始化已存在的状态。例如第 10 章列出的族谱不因第 11 章回叙巴别而清空；以撒在第 17 章是应许中的人物，不在出生前创建人物记录。未明说的财产数量和年龄不补造。
+Each chapter receives `fn(&mut World, &mut Trace)`. The `Trace` tells the story; the `World` carries the consequences. A name may change while the person keeps the same identity. Land, kinship, buildings, and covenants survive chapter and book boundaries. When the Tabernacle is erected in Exodus, Leviticus inherits it. It does not build another one.
 
-《利未记》把律例登记和叙事事件分开：法律进入 World，不凭空生成案件或把未来的赦免、放逐和禧年当成已发生的事。礼仪分类是原文语境里的规则，不是医学诊断。
+To open any chapter, the runtime replays the preceding chapters in canonical order without emitting their traces. The library returns both the chosen chapter's verse-indexed trace and the world it leaves behind. Tests compare that reconstructed world with a continuous run and check that earlier events have real consequences later.
 
-## 底本
+A genealogy does not advance every person's age. A flashback does not erase anyone already recorded. The promise of Isaac does not put him in the registry before his birth. When the text leaves ages or quantities unstated, the program does too.
 
-[eBible.org 的 World English Bible（engwebp）](https://www.ebible.org/find/show.php?id=engwebp)，公有领域英文文本。使用 [USFM 下载包](https://ebible.org/Scriptures/engwebp_usfm.zip)，SHA-256：`97241a139e4ef0f0e8e544b28eb56e2cf2f3ccfdb7f40856851eb333e5065c1a`。代码和运行输出是改编，不用原译本名称冒充原文，也不引入底本中的脚注作为叙事。《利未记》节号文本主要直接保留公有领域 WEB 的律例措辞，部分叙事节为改写；程序执行的状态和规则始终独立于这些文本。
+Leviticus keeps the law distinct from its execution. A Jubilee proclaimed is not a field already returned. The death of a priest, on the other hand, changes who can serve in the next chapter. Ritual categories belong to the text's historical setting and are not medical diagnoses.
+
+## The Text Beneath the Code
+
+The source is the public-domain English [World English Bible (`engwebp`)](https://www.ebible.org/find/show.php?id=engwebp). Chapter and verse numbers follow the [USFM archive](https://ebible.org/Scriptures/engwebp_usfm.zip), pinned by SHA-256:
+
+~~~text
+97241a139e4ef0f0e8e544b28eb56e2cf2f3ccfdb7f40856851eb333e5065c1a
+~~~
+
+This is a software adaptation, not a new translation or a physical simulation. The trace preserves the verse numbers and leaves source footnotes out of the narrative. Leviticus retains much of the original English wording of the laws and recasts selected narrative verses; state transitions run independently of that prose.
+
+And there was evening, and there was morning. And then came the next commit.
