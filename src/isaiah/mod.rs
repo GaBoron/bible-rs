@@ -7,6 +7,7 @@ mod ch03;
 mod ch04;
 mod ch05;
 mod ch06;
+mod ch07;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -51,5 +52,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The throne vision and Isaiah's commission",
         verses: 13,
         run: ch06::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 7,
+        title: "Ahaz and the sign",
+        verses: 25,
+        run: ch07::run,
     },
 ];
