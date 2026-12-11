@@ -23,6 +23,7 @@ mod ch19;
 mod ch20;
 mod ch21;
 mod ch22;
+mod ch23;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -179,5 +180,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "David prepares for the house he will not build",
         verses: 19,
         run: ch22::run,
+    },
+    Chapter {
+        book: "1 Chronicles",
+        number: 23,
+        title: "The Levites and the accession of Solomon",
+        verses: 32,
+        run: ch23::run,
     },
 ];
