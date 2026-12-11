@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 1158 | 97.39% |
+| **The entire Bible (66 books)** | 1,189 | 1159 | 97.48% |
 | Old Testament (39 books) | 929 | 929 | 100.00% |
-| New Testament (27 books) | 260 | 229 | 88.08% |
+| New Testament (27 books) | 260 | 230 | 88.46% |
 
-The chronicle has reached 2 Peter 2.
+The chronicle has reached 2 Peter 3. The letter preserves its claims, counsel, and greetings without executing them as later events.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -98,7 +98,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Hebrews](src/hebrews/)** | 13 | 13 | 100.00% |
 | **[James](src/james/)** | 5 | 5 | 100.00% |
 | **[1 Peter](src/peter1/)** | 5 | 5 | 100.00% |
-| **[2 Peter](src/peter2/)** | 3 | 2 | 66.67% |
+| **[2 Peter](src/peter2/)** | 3 | 3 | 100.00% |
 
 <details>
 <summary>The remaining 5 books of the New Testament</summary>
@@ -179,6 +179,7 @@ cargo run -- "Philemon" 1
 cargo run -- "Hebrews" 13
 cargo run -- "James" 5
 cargo run -- "1 Peter" 5
+cargo run -- "2 Peter" 3
 cargo test --locked
 ~~~
 
