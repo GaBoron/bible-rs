@@ -13,6 +13,7 @@ mod ch09;
 mod ch10;
 mod ch11;
 mod ch12;
+mod ch13;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -99,5 +100,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "You are righteous, LORD, when I contend with you; yet I…",
         verses: 17,
         run: ch12::run,
+    },
+    Chapter {
+        book: "Jeremiah",
+        number: 13,
+        title: "The linen belt as a sign",
+        verses: 27,
+        run: ch13::run,
     },
 ];
