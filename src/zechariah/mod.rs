@@ -13,6 +13,7 @@ mod ch09;
 mod ch10;
 mod ch11;
 mod ch12;
+mod ch13;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -99,5 +100,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "A revelation of the LORD’s word concerning Israel: The LORD, who…",
         verses: 14,
         run: ch12::run,
+    },
+    Chapter {
+        book: "Zechariah",
+        number: 13,
+        title: "“In that day there will be a fountain opened to David’s…",
+        verses: 9,
+        run: ch13::run,
     },
 ];
