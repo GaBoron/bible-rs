@@ -4,6 +4,7 @@ mod ch01;
 mod ch02;
 mod ch03;
 mod ch04;
+mod ch05;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -33,5 +34,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "But I say that so long as the heir is a…",
         verses: 31,
         run: ch04::run,
+    },
+    Chapter {
+        book: "Galatians",
+        number: 5,
+        title: "Freedom and the fruit of the Spirit",
+        verses: 26,
+        run: ch05::run,
     },
 ];
