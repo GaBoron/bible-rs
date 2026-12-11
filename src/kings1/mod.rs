@@ -16,6 +16,7 @@ mod ch12;
 mod ch13;
 mod ch14;
 mod ch15;
+mod ch16;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -123,5 +124,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Judah and Israel follow separate successors",
         verses: 34,
         run: ch15::run,
+    },
+    Chapter {
+        book: "1 Kings",
+        number: 16,
+        title: "Tirzah yields to Samaria and Ahab reigns",
+        verses: 34,
+        run: ch16::run,
     },
 ];
