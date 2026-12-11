@@ -14,6 +14,7 @@ mod ch11;
 mod ch12;
 mod ch13;
 mod ch14;
+mod ch15;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -114,5 +115,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The death of John and the feeding of the crowd",
         verses: 36,
         run: ch14::run,
+    },
+    Chapter {
+        book: "Matthew",
+        number: 15,
+        title: "Then Pharisees and scribes came to Jesus from Jerusalem, saying",
+        verses: 39,
+        run: ch15::run,
     },
 ];
