@@ -6,6 +6,7 @@ mod ch03;
 mod ch04;
 mod ch05;
 mod ch06;
+mod ch07;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -49,5 +50,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Therefore leaving the teaching of the first principles of Christ, let’s…",
         verses: 20,
         run: ch06::run,
+    },
+    Chapter {
+        book: "Hebrews",
+        number: 7,
+        title: "The priesthood and Melchizedek",
+        verses: 28,
+        run: ch07::run,
     },
 ];
