@@ -1,4 +1,4 @@
-use bible_rs::CHAPTERS;
+use bible_rs::{CHAPTERS, chapter};
 use std::{env, process::ExitCode};
 
 fn main() -> ExitCode {
@@ -11,11 +11,7 @@ fn main() -> ExitCode {
             ExitCode::SUCCESS
         }
         [book, number] => {
-            let number = number.parse::<u16>().ok();
-            if let Some(chapter) = CHAPTERS
-                .iter()
-                .find(|c| c.book.eq_ignore_ascii_case(book) && Some(c.number) == number)
-            {
+            if let Some(chapter) = number.parse().ok().and_then(|number| chapter(book, number)) {
                 print!("{}", chapter.render());
                 ExitCode::SUCCESS
             } else {

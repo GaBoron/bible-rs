@@ -98,20 +98,80 @@ pub static CHAPTERS: &[Chapter] = &{
     chapters
 };
 
+/// Locate a chapter by its canonical book name, ignoring ASCII case.
+pub fn chapter(book: &str, number: u16) -> Option<Chapter> {
+    chapter_index(book, number).map(|index| CHAPTERS[index])
+}
+
+fn chapter_index(book: &str, number: u16) -> Option<usize> {
+    let within_book = usize::from(number.checked_sub(1)?);
+    let mut offset = 0;
+    for chapters in TESTAMENTS.into_iter().flatten() {
+        if chapters[0].book.eq_ignore_ascii_case(book) {
+            return (within_book < chapters.len()).then_some(offset + within_book);
+        }
+        offset += chapters.len();
+    }
+    None
+}
+
+/// A single canonical timeline. Forward access reuses the existing world;
+/// backward access starts from the same empty world as standalone execution.
+/// Earlier chapters still apply their transitions, but do not render a trace.
+#[derive(Default)]
+pub struct Replay {
+    world: World,
+    next: usize,
+}
+
+impl Replay {
+    pub fn world(&self) -> &World {
+        &self.world
+    }
+
+    /// Return the next chapter and its trace, leaving the world at its end.
+    pub fn advance(&mut self) -> Option<(Chapter, Trace)> {
+        let chapter = *CHAPTERS.get(self.next)?;
+        let mut trace = Trace::default();
+        self.step(&mut trace);
+        Some((chapter, trace))
+    }
+
+    /// Return the requested trace. An unknown reference does not change state.
+    pub fn seek(&mut self, book: &str, number: u16) -> Option<Trace> {
+        Some(self.seek_index(chapter_index(book, number)?))
+    }
+
+    fn step(&mut self, trace: &mut Trace) {
+        (CHAPTERS[self.next].run)(&mut self.world, trace);
+        self.next += 1;
+    }
+
+    fn seek_index(&mut self, index: usize) -> Trace {
+        if index < self.next {
+            *self = Self::default();
+        }
+        let mut sink = Trace::silent();
+        while self.next < index {
+            self.step(&mut sink);
+        }
+        let mut trace = Trace::default();
+        self.step(&mut trace);
+        trace
+    }
+}
+
 impl Chapter {
     /// Execute the same transitions in canonical order, discarding earlier traces.
     pub fn execute(self) -> Execution {
-        let mut world = World::default();
-        let mut sink = Trace::silent();
-        for chapter in CHAPTERS {
-            if chapter.book == self.book && chapter.number == self.number {
-                let mut trace = Trace::default();
-                (chapter.run)(&mut world, &mut trace);
-                return Execution { world, trace };
-            }
-            (chapter.run)(&mut world, &mut sink);
+        let mut replay = Replay::default();
+        let trace = replay
+            .seek(self.book, self.number)
+            .expect("chapters originate in the canonical registry");
+        Execution {
+            world: replay.world,
+            trace,
         }
-        unreachable!("chapters originate in the canonical registry")
     }
 
     pub fn render(self) -> String {
@@ -145,15 +205,14 @@ impl fmt::Display for Chapter {
 
 #[test]
 fn all_implemented_chapters_execute_and_cover_their_verse_numbers() {
-    for chapter in CHAPTERS {
-        let trace = chapter.execute().trace;
-        assert_eq!(
+    let mut replay = Replay::default();
+    while let Some((chapter, trace)) = replay.advance() {
+        assert!(
             trace
                 .entries()
                 .iter()
                 .map(|line| line.verse)
-                .collect::<Vec<_>>(),
-            (1..=chapter.verses).collect::<Vec<_>>(),
+                .eq(1..=chapter.verses),
             "{chapter}"
         );
         assert!(
@@ -168,12 +227,43 @@ fn all_implemented_chapters_execute_and_cover_their_verse_numbers() {
 
 #[test]
 fn sequential_execution_and_random_access_reach_the_same_world() {
-    let mut world = World::default();
-    for chapter in CHAPTERS {
-        let mut trace = Trace::default();
-        (chapter.run)(&mut world, &mut trace);
+    let mut sequential = Replay::default();
+    let mut random = Replay::default();
+    let mut index = 0;
+    while let Some((chapter, trace)) = sequential.advance() {
         let replayed = chapter.execute();
-        assert_eq!(replayed.world, world, "state differs at {chapter}");
+        assert_eq!(
+            replayed.world,
+            *sequential.world(),
+            "state differs at {chapter}"
+        );
         assert_eq!(replayed.trace, trace, "trace differs at {chapter}");
+        assert_eq!(chapter_index(chapter.book, chapter.number), Some(index));
+        if chapter.number == 1 || index % 113 == 0 {
+            assert_eq!(random.seek(chapter.book, chapter.number), Some(trace));
+            assert_eq!(random.world(), sequential.world());
+        }
+        index += 1;
+    }
+    assert_eq!(index, 1189);
+    assert_eq!(TESTAMENTS[0].len(), 39);
+    assert_eq!(TESTAMENTS[1].len(), 27);
+}
+
+#[test]
+fn rewinding_and_invalid_refs_keep_replay_deterministic() {
+    let mut replay = Replay::default();
+    for (book, number) in [
+        ("Revelation", 22),
+        ("Genesis", 46),
+        ("Matthew", 1),
+        ("Matthew", 1),
+    ] {
+        let once = chapter(book, number).unwrap().execute();
+        assert_eq!(replay.seek(book, number), Some(once.trace));
+        assert_eq!(*replay.world(), once.world);
+        assert_eq!(replay.seek(book, 0), None);
+        assert_eq!(replay.seek("not a book", 1), None);
+        assert_eq!(*replay.world(), once.world);
     }
 }
