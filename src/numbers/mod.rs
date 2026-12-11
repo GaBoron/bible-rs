@@ -33,6 +33,7 @@ mod ch29;
 mod ch30;
 mod ch31;
 mod ch32;
+mod ch33;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -259,5 +260,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "East-Jordan land is granted with an unfinished obligation",
         verses: 42,
         run: ch32::run,
+    },
+    Chapter {
+        book: "Numbers",
+        number: 33,
+        title: "The itinerary remembers the journeys without replaying them",
+        verses: 56,
+        run: ch33::run,
     },
 ];
