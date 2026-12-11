@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 1119 | 94.11% |
+| **The entire Bible (66 books)** | 1,189 | 1120 | 94.20% |
 | Old Testament (39 books) | 929 | 929 | 100.00% |
-| New Testament (27 books) | 260 | 190 | 73.08% |
+| New Testament (27 books) | 260 | 191 | 73.46% |
 
-The chronicle has reached 2 Thessalonians 3. The letter preserves its claims, counsel, and greetings without executing them as later events.
+The chronicle has reached 1 Timothy 1.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -91,13 +91,13 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Colossians](src/colossians/)** | 4 | 4 | 100.00% |
 | **[1 Thessalonians](src/thessalonians1/)** | 5 | 5 | 100.00% |
 | **[2 Thessalonians](src/thessalonians2/)** | 3 | 3 | 100.00% |
+| **[1 Timothy](src/timothy1/)** | 6 | 1 | 16.67% |
 
 <details>
-<summary>The remaining 13 books of the New Testament</summary>
+<summary>The remaining 12 books of the New Testament</summary>
 
 | Book | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| 1 Timothy | 6 | 0 | 0.00% |
 | 2 Timothy | 4 | 0 | 0.00% |
 | Titus | 3 | 0 | 0.00% |
 | Philemon | 1 | 0 | 0.00% |
