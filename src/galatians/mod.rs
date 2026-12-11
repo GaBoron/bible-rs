@@ -5,6 +5,7 @@ mod ch02;
 mod ch03;
 mod ch04;
 mod ch05;
+mod ch06;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -41,5 +42,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Freedom and the fruit of the Spirit",
         verses: 26,
         run: ch05::run,
+    },
+    Chapter {
+        book: "Galatians",
+        number: 6,
+        title: "Bear one another's burdens",
+        verses: 18,
+        run: ch06::run,
     },
 ];
