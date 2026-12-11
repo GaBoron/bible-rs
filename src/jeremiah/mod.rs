@@ -42,6 +42,7 @@ mod ch38;
 mod ch39;
 mod ch40;
 mod ch41;
+mod ch42;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -331,5 +332,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Now in the seventh month, Ishmael the son of Nethaniah, the…",
         verses: 18,
         run: ch41::run,
+    },
+    Chapter {
+        book: "Jeremiah",
+        number: 42,
+        title: "Then all the captains of the forces, and Johanan the son…",
+        verses: 22,
+        run: ch42::run,
     },
 ];
