@@ -6,6 +6,7 @@ mod ch02;
 mod ch03;
 mod ch04;
 mod ch05;
+mod ch06;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -43,5 +44,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Belshazzar's feast and the writing",
         verses: 31,
         run: ch05::run,
+    },
+    Chapter {
+        book: "Daniel",
+        number: 6,
+        title: "Daniel survives the lions' den",
+        verses: 28,
+        run: ch06::run,
     },
 ];
