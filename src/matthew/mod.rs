@@ -19,6 +19,7 @@ mod ch16;
 mod ch17;
 mod ch18;
 mod ch19;
+mod ch20;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -154,5 +155,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "When Jesus had finished these words, he departed from Galilee and…",
         verses: 30,
         run: ch19::run,
+    },
+    Chapter {
+        book: "Matthew",
+        number: 20,
+        title: "“For the Kingdom of Heaven is like a man who was…",
+        verses: 34,
+        run: ch20::run,
     },
 ];
