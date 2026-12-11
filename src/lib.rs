@@ -47,6 +47,8 @@ mod jonah;
 pub use jonah::state as jonah_state;
 mod haggai;
 pub use haggai::state as haggai_state;
+mod zechariah;
+pub use zechariah::state as zechariah_state;
 mod exodus;
 mod genesis;
 mod habakkuk;
@@ -143,7 +145,8 @@ const CHAPTER_COUNT: usize = genesis::CHAPTERS.len()
     + nahum::CHAPTERS.len()
     + habakkuk::CHAPTERS.len()
     + zephaniah::CHAPTERS.len()
-    + haggai::CHAPTERS.len();
+    + haggai::CHAPTERS.len()
+    + zechariah::CHAPTERS.len();
 pub static CHAPTERS: &[Chapter] = &{
     let mut chapters = [genesis::CHAPTERS[0]; CHAPTER_COUNT];
     let mut i = 0;
@@ -962,6 +965,48 @@ pub static CHAPTERS: &[Chapter] = &{
             + count_zephaniah
             + count_haggai] = haggai::CHAPTERS[count_haggai];
         count_haggai += 1;
+    }
+    let mut count_zechariah = 0;
+    while count_zechariah < zechariah::CHAPTERS.len() {
+        chapters[i
+            + j
+            + k
+            + l
+            + m
+            + count_joshua
+            + count_judges
+            + count_ruth
+            + count_samuel1
+            + count_samuel2
+            + count_kings1
+            + count_kings2
+            + count_chronicles1
+            + count_chronicles2
+            + count_ezra
+            + count_nehemiah
+            + count_esther
+            + count_job
+            + count_psalms
+            + count_proverbs
+            + count_ecclesiastes
+            + count_song
+            + count_isaiah
+            + count_jeremiah
+            + count_lamentations
+            + count_ezekiel
+            + count_daniel
+            + count_hosea
+            + count_joel
+            + count_amos
+            + count_obadiah
+            + count_jonah
+            + count_micah
+            + count_nahum
+            + count_habakkuk
+            + count_zephaniah
+            + count_haggai
+            + count_zechariah] = zechariah::CHAPTERS[count_zechariah];
+        count_zechariah += 1;
     }
     chapters
 };

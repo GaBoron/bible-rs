@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 911 | 76.62% |
-| Old Testament (39 books) | 929 | 911 | 98.06% |
+| **The entire Bible (66 books)** | 1,189 | 912 | 76.70% |
+| Old Testament (39 books) | 929 | 912 | 98.17% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Haggai 2. The work remembered here is the same rebuilding already recorded in Ezra.
+The chronicle has reached Zechariah 1.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -75,13 +75,13 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Habakkuk](src/habakkuk/)** | 3 | 3 | 100.00% |
 | **[Zephaniah](src/zephaniah/)** | 3 | 3 | 100.00% |
 | **[Haggai](src/haggai/)** | 2 | 2 | 100.00% |
+| **[Zechariah](src/zechariah/)** | 14 | 1 | 7.14% |
 
 <details>
-<summary>The remaining 2 books of the Old Testament</summary>
+<summary>The remaining 1 books of the Old Testament</summary>
 
 | Book | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| Zechariah | 14 | 0 | 0.00% |
 | Malachi | 4 | 0 | 0.00% |
 
 </details>
