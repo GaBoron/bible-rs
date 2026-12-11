@@ -37,6 +37,7 @@ mod ch33;
 mod ch34;
 mod ch35;
 mod ch36;
+mod ch37;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -291,5 +292,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Elihu speaks of power and instruction",
         verses: 33,
         run: ch36::run,
+    },
+    Chapter {
+        book: "Job",
+        number: 37,
+        title: "Elihu speaks of weather and wonder",
+        verses: 24,
+        run: ch37::run,
     },
 ];
