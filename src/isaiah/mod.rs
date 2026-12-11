@@ -55,6 +55,7 @@ mod ch51;
 mod ch52;
 mod ch53;
 mod ch54;
+mod ch55;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -435,5 +436,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "“Sing, barren, you who didn’t give birth! Break out into singing…",
         verses: 17,
         run: ch54::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 55,
+        title: "“Hey! Come, everyone who thirsts, to the waters! Come, he who…",
+        verses: 13,
+        run: ch55::run,
     },
 ];
