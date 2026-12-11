@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 436 | 36.67% |
-| Old Testament (39 books) | 929 | 436 | 46.93% |
+| **The entire Bible (66 books)** | 1,189 | 437 | 36.75% |
+| Old Testament (39 books) | 929 | 437 | 47.04% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Esther 10. Purim is established in the court account, without undoing the rebuilding of Jerusalem.
+The chronicle has reached Job 1.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -55,13 +55,13 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Ezra](src/ezra/)** | 10 | 10 | 100.00% |
 | **[Nehemiah](src/nehemiah/)** | 13 | 13 | 100.00% |
 | **[Esther](src/esther/)** | 10 | 10 | 100.00% |
+| **[Job](src/job/)** | 42 | 1 | 2.38% |
 
 <details>
-<summary>The remaining 22 books of the Old Testament</summary>
+<summary>The remaining 21 books of the Old Testament</summary>
 
 | Book | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| Job | 42 | 0 | 0.00% |
 | Psalms | 150 | 0 | 0.00% |
 | Proverbs | 31 | 0 | 0.00% |
 | Ecclesiastes | 12 | 0 | 0.00% |

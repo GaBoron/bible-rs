@@ -28,6 +28,8 @@ mod nehemiah;
 pub use nehemiah::state as nehemiah_state;
 mod esther;
 pub use esther::state as esther_state;
+mod job;
+pub use job::state as job_state;
 mod exodus;
 mod genesis;
 mod leviticus;
@@ -94,7 +96,8 @@ const CHAPTER_COUNT: usize = genesis::CHAPTERS.len()
     + chronicles2::CHAPTERS.len()
     + ezra::CHAPTERS.len()
     + nehemiah::CHAPTERS.len()
-    + esther::CHAPTERS.len();
+    + esther::CHAPTERS.len()
+    + job::CHAPTERS.len();
 pub static CHAPTERS: &[Chapter] = &{
     let mut chapters = [genesis::CHAPTERS[0]; CHAPTER_COUNT];
     let mut i = 0;
@@ -283,6 +286,28 @@ pub static CHAPTERS: &[Chapter] = &{
             + count_nehemiah
             + count_esther] = esther::CHAPTERS[count_esther];
         count_esther += 1;
+    }
+    let mut count_job = 0;
+    while count_job < job::CHAPTERS.len() {
+        chapters[i
+            + j
+            + k
+            + l
+            + m
+            + count_joshua
+            + count_judges
+            + count_ruth
+            + count_samuel1
+            + count_samuel2
+            + count_kings1
+            + count_kings2
+            + count_chronicles1
+            + count_chronicles2
+            + count_ezra
+            + count_nehemiah
+            + count_esther
+            + count_job] = job::CHAPTERS[count_job];
+        count_job += 1;
     }
     chapters
 };
