@@ -29,6 +29,7 @@ mod ch25;
 mod ch26;
 mod ch27;
 mod ch28;
+mod ch29;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -227,5 +228,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "David entrusts the temple plans to Solomon",
         verses: 21,
         run: ch28::run,
+    },
+    Chapter {
+        book: "1 Chronicles",
+        number: 29,
+        title: "The gifts, the second anointing, and David's death",
+        verses: 30,
+        run: ch29::run,
     },
 ];

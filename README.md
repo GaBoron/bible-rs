@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 366 | 30.78% |
-| Old Testament (39 books) | 929 | 366 | 39.40% |
+| **The entire Bible (66 books)** | 1,189 | 367 | 30.87% |
+| Old Testament (39 books) | 929 | 367 | 39.50% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached 1 Chronicles 28.
+The chronicle has reached 1 Chronicles 29. The Chronicler has placed David's preparations in the record without rebuilding the lost temple.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -50,7 +50,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[2 Samuel](src/samuel2/)** | 24 | 24 | 100.00% |
 | **[1 Kings](src/kings1/)** | 22 | 22 | 100.00% |
 | **[2 Kings](src/kings2/)** | 25 | 25 | 100.00% |
-| **[1 Chronicles](src/chronicles1/)** | 29 | 28 | 96.55% |
+| **[1 Chronicles](src/chronicles1/)** | 29 | 29 | 100.00% |
 
 <details>
 <summary>The remaining 26 books of the Old Testament</summary>
@@ -139,6 +139,7 @@ cargo run -- "1 Samuel" 31
 cargo run -- "2 Samuel" 24
 cargo run -- "1 Kings" 22
 cargo run -- "2 Kings" 25
+cargo run -- "1 Chronicles" 29
 cargo test --locked
 ~~~
 
