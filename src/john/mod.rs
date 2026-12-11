@@ -4,6 +4,7 @@ mod ch01;
 mod ch02;
 mod ch03;
 mod ch04;
+mod ch05;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -34,5 +35,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The woman of Samaria",
         verses: 54,
         run: ch04::run,
+    },
+    Chapter {
+        book: "John",
+        number: 5,
+        title: "After these things, there was a feast of the Jews, and…",
+        verses: 47,
+        run: ch05::run,
     },
 ];
