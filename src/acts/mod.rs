@@ -13,6 +13,7 @@ mod ch10;
 mod ch11;
 mod ch12;
 mod ch13;
+mod ch14;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -106,5 +107,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Barnabas and Saul are sent",
         verses: 52,
         run: ch13::run,
+    },
+    Chapter {
+        book: "Acts",
+        number: 14,
+        title: "In Iconium, they entered together into the synagogue of the Jews…",
+        verses: 28,
+        run: ch14::run,
     },
 ];
