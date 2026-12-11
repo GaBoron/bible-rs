@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 1142 | 96.05% |
+| **The entire Bible (66 books)** | 1,189 | 1143 | 96.13% |
 | Old Testament (39 books) | 929 | 929 | 100.00% |
-| New Testament (27 books) | 260 | 213 | 81.92% |
+| New Testament (27 books) | 260 | 214 | 82.31% |
 
-The chronicle has reached Hebrews 9.
+The chronicle has reached Hebrews 10.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -95,7 +95,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[2 Timothy](src/timothy2/)** | 4 | 4 | 100.00% |
 | **[Titus](src/titus/)** | 3 | 3 | 100.00% |
 | **[Philemon](src/philemon/)** | 1 | 1 | 100.00% |
-| **[Hebrews](src/hebrews/)** | 13 | 9 | 69.23% |
+| **[Hebrews](src/hebrews/)** | 13 | 10 | 76.92% |
 
 <details>
 <summary>The remaining 8 books of the New Testament</summary>
