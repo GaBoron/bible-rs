@@ -29,6 +29,7 @@ mod ch25;
 mod ch26;
 mod ch27;
 mod ch28;
+mod ch29;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -227,5 +228,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Ahaz and the captives returned to Judah",
         verses: 27,
         run: ch28::run,
+    },
+    Chapter {
+        book: "2 Chronicles",
+        number: 29,
+        title: "Hezekiah opens the Temple doors",
+        verses: 36,
+        run: ch29::run,
     },
 ];
