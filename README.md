@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 1152 | 96.89% |
+| **The entire Bible (66 books)** | 1,189 | 1153 | 96.97% |
 | Old Testament (39 books) | 929 | 929 | 100.00% |
-| New Testament (27 books) | 260 | 223 | 85.77% |
+| New Testament (27 books) | 260 | 224 | 86.15% |
 
-The chronicle has reached 1 Peter 1.
+The chronicle has reached 1 Peter 2.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -97,7 +97,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Philemon](src/philemon/)** | 1 | 1 | 100.00% |
 | **[Hebrews](src/hebrews/)** | 13 | 13 | 100.00% |
 | **[James](src/james/)** | 5 | 5 | 100.00% |
-| **[1 Peter](src/peter1/)** | 5 | 1 | 20.00% |
+| **[1 Peter](src/peter1/)** | 5 | 2 | 40.00% |
 
 <details>
 <summary>The remaining 6 books of the New Testament</summary>
