@@ -1,3 +1,4 @@
+use bible_core::abraham::SodomAppeal;
 use crate::world::{ABRAHAM, SARAH};
 use crate::{Heir, Trace, World};
 
@@ -105,6 +106,7 @@ pub fn run(world: &mut World, t: &mut Trace) {
         "He appeals to the Judge of all the earth not to treat the righteous like the wicked.",
     );
     world.sodom_threshold = Some(50);
+    world.sodom_appeal = Some(SodomAppeal { mediator: ABRAHAM, agreed_counts: vec![50] });
     t.note(
         26,
         format!(
@@ -126,6 +128,7 @@ pub fn run(world: &mut World, t: &mut Trace) {
         // This is an agreed threshold, not a count of Sodom's residents.
         assert!(threshold < world.sodom_threshold.unwrap());
         world.sodom_threshold = Some(threshold);
+        if let Some(plea) = &mut world.sodom_appeal { plea.agreed_counts.push(threshold); }
         t.note(verse,format!("Abraham pleads {appeal}; the LORD agrees not to destroy the city if {threshold} are found."));
     }
     t.note(

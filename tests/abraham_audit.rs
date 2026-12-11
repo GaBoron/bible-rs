@@ -106,3 +106,46 @@ fn promises_and_calculated_eligibility_do_not_execute_their_subject() {
     );
     assert_eq!(rules.abraham_household_sign_attested.len(), 2);
 }
+
+#[test]
+fn agreed_thresholds_do_not_report_a_headcount_and_refuge_is_not_the_city() {
+    let agreed = at(18);
+    let plea = agreed.sodom_appeal.unwrap();
+    assert_eq!(plea.agreed_counts, [50, 45, 40, 30, 20, 10]);
+    assert_eq!(plea.condition_met(10), Some(true));
+    assert_eq!(plea.condition_met(9), Some(false));
+    assert!(agreed.destroyed_places.is_empty());
+    let fled = at(19);
+    assert_eq!(fled.sodom_departure.led_out.len(), 4);
+    assert_eq!(fled.sodom_departure.arrival_named_at_refuge, Some("Lot"));
+    assert_eq!(fled.sodom_departure.later_companions_in_cave.len(), 2);
+    assert_eq!(fled.sodom_departure.granted_refuge, Some("Zoar"));
+    assert!(fled.spared_locations.contains("Zoar"));
+    assert!(fled.destroyed_places.contains("Sodom"));
+}
+
+#[test]
+fn gerar_is_not_egypt_and_the_well_lambs_are_testimony_not_a_price() {
+    use bible_rs::abraham::WaterProvision::*;
+    let gerar = at(20);
+    let episode = gerar.sarah_in_gerar.as_ref().unwrap();
+    assert_eq!(episode.ruler, "Abimelech");
+    assert_ne!(gerar.sarai_in_egypt.as_ref().unwrap().ruler, episode.ruler);
+    assert_eq!(episode.restored_to, Some("Abram"));
+    assert_eq!(episode.silver_pieces_reported, Some(1000));
+    assert!(gerar.beersheba_well_witness.is_none());
+    let recovered = at(21);
+    let witness = recovered.beersheba_well_witness.as_ref().unwrap();
+    assert_eq!(witness.ewe_lambs_set_apart, 7);
+    assert_eq!(witness.counterpart, episode.ruler);
+    assert!(witness.designated_as_testimony);
+    assert_eq!(
+        recovered.hagar_wilderness_provision.as_ref().unwrap().water,
+        [TakenOnDeparture, Spent, RefilledAndShared]
+    );
+    let later = at(26);
+    assert_eq!(
+        later.beersheba_well_witness,
+        recovered.beersheba_well_witness
+    );
+}

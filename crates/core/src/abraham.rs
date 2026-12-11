@@ -92,3 +92,64 @@ impl Covenants {
         Some(male && age_days >= minimum && origin != HouseholdOrigin::OutsideHouse)
     }
 }
+
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct SodomAppeal {
+    pub mediator: Id,
+    pub agreed_counts: Vec<u8>,
+}
+
+impl SodomAppeal {
+    /// True means the stated condition would be met; false is not a verdict.
+    /// The number of people actually found is not given by this dialogue.
+    pub fn condition_met(&self, righteous_for_evaluation: u32) -> Option<bool> {
+        self.agreed_counts
+            .last()
+            .map(|&minimum| righteous_for_evaluation >= u32::from(minimum))
+    }
+}
+
+#[derive(Clone, Debug, Default, PartialEq, Eq)]
+pub struct SodomDeparture {
+    pub led_out: Vec<Id>,
+    pub offered_refuge: Option<Place>,
+    pub granted_refuge: Option<Place>,
+    pub arrival_named_at_refuge: Option<Id>,
+    pub later_companions_in_cave: Vec<Id>,
+    pub later_hiding_place: Option<Place>,
+}
+
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct GerarHandover {
+    pub ruler: Id,
+    pub woman: Id,
+    pub sent_to_restore_her: bool,
+    pub restored_to: Option<Id>,
+    pub silver_pieces_reported: Option<u16>,
+    pub healed_household_members: Option<[&'static str; 3]>,
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum WaterProvision {
+    TakenOnDeparture,
+    Spent,
+    RefilledAndShared,
+}
+
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct WildernessProvision {
+    pub parent: Id,
+    pub child: Id,
+    pub region: Place,
+    pub water: Vec<WaterProvision>,
+}
+
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct WellWitness {
+    pub claimant: Id,
+    pub counterpart: Id,
+    pub place: Place,
+    pub ewe_lambs_set_apart: u8,
+    /// The lambs are evidence of the claimant digging the well, not a price.
+    pub designated_as_testimony: bool,
+}

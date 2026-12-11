@@ -1,3 +1,4 @@
+use bible_core::abraham::GerarHandover;
 use crate::world::{ABRAHAM, SARAH};
 use crate::{Trace, World};
 
@@ -11,6 +12,10 @@ pub fn run(world: &mut World, t: &mut Trace) {
         "Abraham goes toward the Negev, between Kadesh and Shur, and sojourns in Gerar.",
     );
     world.move_to(SARAH, "Abimelech’s house");
+    world.sarah_in_gerar = Some(GerarHandover {
+        ruler: "Abimelech", woman: SARAH, sent_to_restore_her: false, restored_to: None,
+        silver_pieces_reported: None, healed_household_members: None,
+    });
     t.note(
         2,
         "Abraham calls Sarah his sister; Abimelech king of Gerar takes her.",
@@ -31,6 +36,7 @@ pub fn run(world: &mut World, t: &mut Trace) {
         6,
         "God acknowledges his innocence of intent and says he prevented him from touching her.",
     );
+    if let Some(hearing) = &mut world.sarah_in_gerar { hearing.sent_to_restore_her = true; }
     t.note(7,"The king must return Sarah; Abraham is a prophet and will pray for him. Refusal will mean death for the king and his people.");
     t.note(
         8,
@@ -59,12 +65,14 @@ pub fn run(world: &mut World, t: &mut Trace) {
     );
     world.move_to(SARAH, world.person(ABRAHAM).unwrap().place.unwrap());
     world.possessions(ABRAHAM, &["sheep", "cattle", "servants"]);
+    if let Some(hearing) = &mut world.sarah_in_gerar { hearing.restored_to = Some(ABRAHAM); }
     t.note(
         14,
         "Abimelech gives Abraham livestock and servants and returns Sarah to him.",
     );
     t.note(15, "Abimelech tells him to settle anywhere in his land.");
     world.possessions(ABRAHAM, &["Abimelech’s thousand pieces of silver"]);
+    if let Some(hearing) = &mut world.sarah_in_gerar { hearing.silver_pieces_reported = Some(1000); }
     t.note(
         16,
         "He tells Sarah that a thousand pieces of silver are given as a public vindication.",
@@ -74,6 +82,7 @@ pub fn run(world: &mut World, t: &mut Trace) {
         world.person(ABRAHAM).unwrap().place
     );
     world.gerar_household_healed = true;
+    if let Some(hearing) = &mut world.sarah_in_gerar { hearing.healed_household_members = Some(["Abimelech", "his wife", "his female servants"]); }
     t.note(17,"Abraham prays, and God heals Abimelech, his wife, and his servants so they can bear children.");
     t.note(
         18,

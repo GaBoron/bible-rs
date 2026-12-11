@@ -65,11 +65,13 @@ pub fn run(world: &mut World, t: &mut Trace) {
         "At dawn the angels urge Lot to take his wife and two daughters and leave.",
     );
     world.relocate(&family, "Outside Sodom");
+    world.sodom_departure.led_out.extend(family);
     t.note(16,"Lot hesitates. In the LORD's mercy, the visitors take the four by the hands and lead them outside.");
     t.note(
         17,
         "They are told to flee, not to look back, and not to stop in the plain.",
     );
+    world.sodom_departure.offered_refuge = Some("mountains");
     t.note(18, "Lot asks not to be sent to the mountains.");
     t.note(
         19,
@@ -77,6 +79,7 @@ pub fn run(world: &mut World, t: &mut Trace) {
     );
     t.note(20, "He asks instead to flee to a small town nearby.");
     world.spared_locations.insert("Zoar");
+    world.sodom_departure.granted_refuge = Some("Zoar");
     t.note(
         21,
         "The request is granted; the town will not be overthrown.",
@@ -90,6 +93,7 @@ pub fn run(world: &mut World, t: &mut Trace) {
         &["Lot", "Lot’s elder daughter", "Lot’s younger daughter"],
         "Zoar",
     );
+    world.sodom_departure.arrival_named_at_refuge = Some("Lot");
     t.note(23, "The sun has risen when Lot reaches Zoar.");
     // The judgment waits for Lot to reach the granted refuge (19:21–24).
     assert_eq!(world.person("Lot").unwrap().place, Some("Zoar"));
@@ -121,6 +125,8 @@ pub fn run(world: &mut World, t: &mut Trace) {
         &["Lot", "Lot’s elder daughter", "Lot’s younger daughter"],
         "Mountain cave",
     );
+    world.sodom_departure.later_hiding_place = Some("cave in the mountains");
+    world.sodom_departure.later_companions_in_cave.extend(["Lot’s elder daughter", "Lot’s younger daughter"]);
     t.note(
         30,
         "Afraid to stay in Zoar, Lot settles in a mountain cave with his daughters.",

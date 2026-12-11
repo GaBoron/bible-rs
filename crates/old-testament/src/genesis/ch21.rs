@@ -1,3 +1,4 @@
+use bible_core::abraham::{WaterProvision, WellWitness, WildernessProvision};
 use crate::world::{ABRAHAM, SARAH};
 use crate::{Heir, Life, Structure, Trace, World};
 
@@ -57,9 +58,14 @@ pub fn run(world: &mut World, t: &mut Trace) {
         "God also promises to make Hagar's son a nation because he is Abraham's child.",
     );
     world.possessions("Hagar", &["bread", "water in a skin"]);
+    world.hagar_wilderness_provision = Some(WildernessProvision {
+        parent: "Hagar", child: ishmael, region: "Wilderness of Beersheba",
+        water: vec![WaterProvision::TakenOnDeparture],
+    });
     world.relocate(&["Hagar", ishmael], "Wilderness of Beersheba");
     t.note(14,"Abraham gives Hagar bread and a skin of water and sends her away with the boy. They wander in the wilderness of Beersheba.");
     assert!(world.person_mut("Hagar").assets.remove("water in a skin"));
+    if let Some(provision) = &mut world.hagar_wilderness_provision { provision.water.push(WaterProvision::Spent); }
     t.note(
         15,
         "The water runs out and Hagar places the boy beneath a shrub.",
@@ -84,6 +90,7 @@ pub fn run(world: &mut World, t: &mut Trace) {
             .contains("water in a skin")
     );
     world.possessions("Hagar", &["water in a skin"]);
+    if let Some(provision) = &mut world.hagar_wilderness_provision { provision.water.push(WaterProvision::RefilledAndShared); }
     t.note(
         19,
         "God opens her eyes to a well. Hagar refills the skin and gives the boy a drink.",
@@ -124,10 +131,15 @@ pub fn run(world: &mut World, t: &mut Trace) {
         "Abraham gives sheep and cattle to Abimelech, and they make a covenant.",
     );
     let witnesses = 7;
+    world.beersheba_well_witness = Some(WellWitness {
+        claimant: ABRAHAM, counterpart: "Abimelech", place: "Beersheba",
+        ewe_lambs_set_apart: witnesses, designated_as_testimony: false,
+    });
     t.note(28, format!("Abraham sets apart {witnesses} ewe lambs."));
     t.note(29, "Abimelech asks why they have been set apart.");
     world.build("Beersheba", "Abraham’s well", Structure::Well);
     world.well_claims.insert("Beersheba", ABRAHAM);
+    if let Some(pledge) = &mut world.beersheba_well_witness { pledge.designated_as_testimony = true; }
     t.note(
         30,
         format!("Abraham says the {witnesses} ewe lambs will witness that he dug the well."),
