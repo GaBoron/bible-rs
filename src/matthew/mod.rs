@@ -22,6 +22,7 @@ mod ch19;
 mod ch20;
 mod ch21;
 mod ch22;
+mod ch23;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -178,5 +179,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Jesus answered and spoke to them again in parables, saying",
         verses: 46,
         run: ch22::run,
+    },
+    Chapter {
+        book: "Matthew",
+        number: 23,
+        title: "Then Jesus spoke to the multitudes and to his disciples",
+        verses: 39,
+        run: ch23::run,
     },
 ];
