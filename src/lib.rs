@@ -51,6 +51,8 @@ mod zechariah;
 pub use zechariah::state as zechariah_state;
 mod matthew;
 pub use matthew::state as matthew_state;
+mod mark;
+pub use mark::state as mark_state;
 mod exodus;
 mod genesis;
 mod habakkuk;
@@ -158,7 +160,8 @@ const CHAPTER_COUNT: usize = genesis::CHAPTERS.len()
     + haggai::CHAPTERS.len()
     + zechariah::CHAPTERS.len()
     + malachi::CHAPTERS.len()
-    + matthew::CHAPTERS.len();
+    + matthew::CHAPTERS.len()
+    + mark::CHAPTERS.len();
 pub static CHAPTERS: &[Chapter] = &{
     let mut chapters = [genesis::CHAPTERS[0]; CHAPTER_COUNT];
     let mut i = 0;
@@ -1106,6 +1109,51 @@ pub static CHAPTERS: &[Chapter] = &{
             + count_malachi
             + count_matthew] = matthew::CHAPTERS[count_matthew];
         count_matthew += 1;
+    }
+    let mut count_mark = 0;
+    while count_mark < mark::CHAPTERS.len() {
+        chapters[i
+            + j
+            + k
+            + l
+            + m
+            + count_joshua
+            + count_judges
+            + count_ruth
+            + count_samuel1
+            + count_samuel2
+            + count_kings1
+            + count_kings2
+            + count_chronicles1
+            + count_chronicles2
+            + count_ezra
+            + count_nehemiah
+            + count_esther
+            + count_job
+            + count_psalms
+            + count_proverbs
+            + count_ecclesiastes
+            + count_song
+            + count_isaiah
+            + count_jeremiah
+            + count_lamentations
+            + count_ezekiel
+            + count_daniel
+            + count_hosea
+            + count_joel
+            + count_amos
+            + count_obadiah
+            + count_jonah
+            + count_micah
+            + count_nahum
+            + count_habakkuk
+            + count_zephaniah
+            + count_haggai
+            + count_zechariah
+            + count_malachi
+            + count_matthew
+            + count_mark] = mark::CHAPTERS[count_mark];
+        count_mark += 1;
     }
     chapters
 };
