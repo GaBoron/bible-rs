@@ -9,6 +9,7 @@ mod ch06;
 mod ch07;
 mod ch08;
 mod ch09;
+mod ch10;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -73,5 +74,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "It is indeed unnecessary for me to write to you concerning…",
         verses: 15,
         run: ch09::run,
+    },
+    Chapter {
+        book: "2 Corinthians",
+        number: 10,
+        title: "Now I Paul, myself, entreat you by the humility and gentleness…",
+        verses: 18,
+        run: ch10::run,
     },
 ];
