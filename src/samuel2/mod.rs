@@ -9,6 +9,7 @@ mod ch05;
 mod ch06;
 mod ch07;
 mod ch08;
+mod ch09;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -67,5 +68,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "David's victories and the offices of his court",
         verses: 18,
         run: ch08::run,
+    },
+    Chapter {
+        book: "2 Samuel",
+        number: 9,
+        title: "David restores Saul's estate to Jonathan's son",
+        verses: 13,
+        run: ch09::run,
     },
 ];
