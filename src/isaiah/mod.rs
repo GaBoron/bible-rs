@@ -22,6 +22,7 @@ mod ch18;
 mod ch19;
 mod ch20;
 mod ch21;
+mod ch22;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -171,5 +172,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The burden of the wilderness of the sea. As whirlwinds in…",
         verses: 17,
         run: ch21::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 22,
+        title: "The burden of the valley of vision. What ails you now…",
+        verses: 25,
+        run: ch22::run,
     },
 ];
