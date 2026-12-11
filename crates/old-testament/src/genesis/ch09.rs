@@ -1,10 +1,6 @@
 use super::ch06::NOAH_SONS;
 use crate::{ArkStage, Structure, Trace, World};
 
-fn permitted_food(moving_life: bool, blood_present: bool) -> bool {
-    moving_life && !blood_present
-}
-
 pub fn run(world: &mut World, t: &mut Trace) {
     assert_eq!(world.ark.stage, ArkStage::Emptied);
     t.note(
@@ -16,7 +12,7 @@ pub fn run(world: &mut World, t: &mut Trace) {
         3,
         "Every moving living thing is now given for food, as green plants were before.",
     );
-    assert!(permitted_food(true, false) && !permitted_food(true, true));
+    world.covenants.noah_food_rule_given = true;
     t.note(
         4,
         "The permission has an exception: do not eat flesh with its life, its blood, still in it.",

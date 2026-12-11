@@ -1,19 +1,7 @@
 use super::ch06::{FLOOD_DAYS, NOAH_SONS};
 use crate::{ArkStage, Trace, World};
 
-#[derive(Clone, Copy)]
-enum Kind {
-    Clean,
-    NotClean,
-    Bird,
-}
-
-fn pairs(kind: Kind) -> u8 {
-    match kind {
-        Kind::Clean | Kind::Bird => 7,
-        Kind::NotClean => 1,
-    }
-}
+use bible_core::flood::{ArkAnimal, BoardingRules, FloodDate};
 
 pub(super) const RAIN_DAYS: u8 = 40;
 
@@ -25,20 +13,22 @@ pub fn run(world: &mut World, t: &mut Trace) {
         1,
         "The LORD calls the household aboard because he sees Noah as righteous in that generation.",
     );
+    let boarding = BoardingRules { clean_pairs: 7, not_clean_pairs: 1, bird_pairs: 7 };
+    world.ark.animal_boarding_rules = Some(boarding);
     // 7:2–3 gives the boarding counts in pairs; do not conflate this with 6:19's general command.
     t.note(
         2,
         format!(
             "Take {} pairs of each clean kind and {} pair of each unclean kind.",
-            pairs(Kind::Clean),
-            pairs(Kind::NotClean)
+            boarding.pairs(ArkAnimal::Clean),
+            boarding.pairs(ArkAnimal::NotClean)
         ),
     );
     t.note(
         3,
         format!(
             "Take {} pairs of the birds to preserve their seed on earth.",
-            pairs(Kind::Bird)
+            boarding.pairs(ArkAnimal::Bird)
         ),
     );
     t.note(4, format!("In seven days the LORD will send rain for {RAIN_DAYS} days and nights and wipe living things from the ground."));
@@ -68,7 +58,9 @@ pub fn run(world: &mut World, t: &mut Trace) {
         "The animals come by pairs, male and female, as commanded.",
     );
     t.note(10, "After seven days the floodwaters arrive.");
+    world.ark.flood.began = Some(FloodDate::new(600, 2, 17));
     t.note(11, "Year 600, month 2, day 17: the fountains of the deep break open and the windows of the sky open.");
+    world.ark.flood.rain_days_and_nights = Some(RAIN_DAYS);
     t.note(12, format!("Rain falls for {RAIN_DAYS} days and nights."));
     t.note(
         13,

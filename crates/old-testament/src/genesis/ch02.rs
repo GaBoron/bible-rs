@@ -56,6 +56,7 @@ pub fn run(world: &mut World, trace: &mut Trace) {
             rivers[2], rivers[3]
         ),
     );
+    world.eden.gardener = Some("Adam");
     trace.note(
         15,
         "The man's work in Eden is to cultivate and keep the garden.",

@@ -76,6 +76,7 @@ pub fn run(world: &mut World, trace: &mut Trace) {
     assert!(world.eden.allows(Tree::Life));
     trace.note(22, "God says the man now knows good and evil like one of them, and must not take from the tree of life and live forever.");
     world.relocate(&["Adam", "Eve"], "Outside Eden");
+    world.eden.gardener = None;
     trace.note(
         23,
         "The LORD God sends the man out of Eden to cultivate the ground from which he was taken.",

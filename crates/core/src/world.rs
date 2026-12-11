@@ -89,6 +89,7 @@ pub enum Structure {
     Pillar,
     House,
     LivestockShelter,
+    Tower,
 }
 
 #[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
@@ -109,6 +110,11 @@ pub struct Ark {
     pub dimensions_cubits: [u16; 3],
     pub decks: u8,
     pub pitch_inside_and_out: bool,
+    pub construction_material: Option<&'static str>,
+    pub roof_finish_cubits: Option<u8>,
+    pub door_in_side: bool,
+    pub animal_boarding_rules: Option<crate::flood::BoardingRules>,
+    pub flood: crate::flood::FloodChronicle,
     pub passengers: BTreeSet<Id>,
     pub provisions: bool,
     pub place: Option<Place>,
@@ -129,6 +135,7 @@ pub struct Eden {
     pub prohibition_given: bool,
     pub east_guard: bool,
     pub rivers: Vec<&'static str>,
+    pub gardener: Option<Id>,
 }
 impl Eden {
     pub fn allows(&self, tree: Tree) -> bool {
@@ -151,6 +158,7 @@ pub enum Heir {
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
 pub struct Covenants {
     pub noah_promised: bool,
+    pub noah_food_rule_given: bool,
     pub noah_established: bool,
     pub noah_includes_creatures: bool,
     pub no_world_destroying_flood: bool,
@@ -162,9 +170,30 @@ pub struct Covenants {
     pub isaac_birth_promised: bool,
 }
 
+impl Covenants {
+    /// What Genesis 9:3–4 permits, not a judgment that a meal took place.
+    pub fn noah_food_rule(&self, food: crate::flood::Food) -> Option<bool> {
+        use crate::flood::Food;
+        self.noah_food_rule_given.then_some(match food {
+            Food::GreenPlant => true,
+            Food::AnimalFlesh { blood_present } => !blood_present,
+        })
+    }
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub struct BabelProject {
+    pub site: Place,
+    pub masonry: &'static str,
+    pub binder: &'static str,
+    pub intended_works: [Structure; 2],
+    pub halted: bool,
+}
+
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
 pub struct Babel {
     pub shared_speech: bool,
+    pub project: Option<BabelProject>,
     pub building: bool,
     pub scattered: bool,
 }
@@ -390,6 +419,7 @@ pub struct World {
     pub covenants: Covenants,
     pub babel: Babel,
     people: BTreeMap<Id, Person>,
+    pub kingdom_seats: BTreeMap<Id, BTreeSet<Place>>,
     pub clan_children: BTreeMap<&'static str, Vec<&'static str>>,
     pub places: BTreeSet<Place>,
     pub buildings: BTreeMap<Place, BTreeSet<(&'static str, Structure)>>,

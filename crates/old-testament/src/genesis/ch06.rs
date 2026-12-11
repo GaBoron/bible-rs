@@ -45,6 +45,9 @@ pub fn run(world: &mut World, t: &mut Trace) {
     world.ark.dimensions_cubits = [300, 50, 30];
     world.ark.decks = 3;
     world.ark.pitch_inside_and_out = true;
+    world.ark.construction_material = Some("gopher wood");
+    world.ark.roof_finish_cubits = Some(1);
+    world.ark.door_in_side = true;
     t.note(
         14,
         "Build a ship of gopher wood with rooms and pitch on the inside and outside.",

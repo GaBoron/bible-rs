@@ -1,4 +1,4 @@
-use crate::world::{ABRAHAM, SARAH};
+use crate::world::{ABRAHAM, BabelProject, SARAH};
 use crate::{Structure, Trace, World};
 
 pub fn run(world: &mut World, t: &mut Trace) {
@@ -12,6 +12,10 @@ pub fn run(world: &mut World, t: &mut Trace) {
         "They fire bricks to stand for stone and use tar instead of mortar.",
     );
     world.babel.building = world.babel.shared_speech;
+    world.babel.project = Some(BabelProject {
+        site: "Shinar", masonry: "fired brick", binder: "tar",
+        intended_works: [Structure::City, Structure::Tower], halted: false,
+    });
     t.note(4, "They begin a city and a tower reaching skyward to make themselves a name and avoid scattering.");
     t.note(5, "The LORD comes down to see what they build.");
     assert!(world.babel.shared_speech && world.babel.building);
@@ -23,6 +27,7 @@ pub fn run(world: &mut World, t: &mut Trace) {
     world.babel.shared_speech = false;
     world.babel.building = false;
     world.babel.scattered = true;
+    if let Some(project) = &mut world.babel.project { project.halted = true; }
     if world.babel.scattered && !world.babel.building {
         t.note(
             8,

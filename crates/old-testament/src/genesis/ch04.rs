@@ -61,7 +61,10 @@ pub fn run(world: &mut World, t: &mut Trace) {
         16,
         "Cain leaves the LORD's presence and settles in Nod, east of Eden.",
     );
-    world.born(ENOCH_CAIN, "Enoch", &["Cain"]);
+    // The account names neither her nor her parents; her role is explicit.
+    world.record("Cain's wife", "Unnamed wife of Cain");
+    world.marry("Cain", "Cain's wife");
+    world.born(ENOCH_CAIN, "Enoch", &["Cain", "Cain's wife"]);
     world.build("Nod", "Enoch", Structure::City);
     t.note(
         17,

@@ -1,5 +1,5 @@
 use super::ch06::NOAH_SONS;
-use crate::{Trace, World};
+use crate::{Structure, Trace, World};
 fn add(world: &mut World, parent: &'static str, children: &[&'static str]) -> String {
     // The Table of Nations also calls peoples descendants. Keep that catalogue
     // separate from the household identities advanced in the story.
@@ -77,6 +77,10 @@ pub fn run(world: &mut World, t: &mut Trace) {
             add(world, "Raamah", &["Sheba", "Dedan"])
         ),
     );
+    // Only attach named people where the text also narrates personal actions.
+    world.record("Cush (Ham)", "Cush");
+    world.parentage(ham, "Cush (Ham)", "Cush");
+    world.parentage("Cush (Ham)", "Nimrod", "Nimrod");
     t.note(
         8,
         format!(
@@ -88,13 +92,18 @@ pub fn run(world: &mut World, t: &mut Trace) {
         9,
         "Nimrod is a hunter before the LORD and becomes proverbial for it.",
     );
-    world
-        .places
-        .extend(["Babel", "Erech", "Accad", "Calneh", "Shinar"]);
+    let seats = ["Babel", "Erech", "Accad", "Calneh"];
+    world.places.extend(seats.into_iter().chain(["Shinar"]));
+    world.kingdom_seats.entry("Nimrod").or_default().extend(seats);
     t.note(
         10,
         "His kingdom begins in Shinar: Babel, Erech, Accad, and Calneh.",
     );
+    // WEB 10:11–12 names the cities; no claim that each was a seat of his kingdom.
+    for city in ["Nineveh", "Rehoboth Ir", "Calah", "Resen"] {
+        world.build("Assyria", city, Structure::City);
+        world.places.insert(city);
+    }
     t.note(
         11,
         "From Shinar he goes into Assyria and builds Nineveh, Rehoboth Ir, and Calah.",
