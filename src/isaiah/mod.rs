@@ -41,6 +41,7 @@ mod ch37;
 mod ch38;
 mod ch39;
 mod ch40;
+mod ch41;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -323,5 +324,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Comfort and the voice in the wilderness",
         verses: 31,
         run: ch40::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 41,
+        title: "“Keep silent before me, islands, and let the peoples renew their…",
+        verses: 29,
+        run: ch41::run,
     },
 ];
