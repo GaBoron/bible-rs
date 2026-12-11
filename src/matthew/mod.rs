@@ -15,6 +15,7 @@ mod ch12;
 mod ch13;
 mod ch14;
 mod ch15;
+mod ch16;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -122,5 +123,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Then Pharisees and scribes came to Jesus from Jerusalem, saying",
         verses: 39,
         run: ch15::run,
+    },
+    Chapter {
+        book: "Matthew",
+        number: 16,
+        title: "Peter's confession",
+        verses: 28,
+        run: ch16::run,
     },
 ];
