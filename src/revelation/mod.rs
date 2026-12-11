@@ -16,6 +16,7 @@ mod ch13;
 mod ch14;
 mod ch15;
 mod ch16;
+mod ch17;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -130,5 +131,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The bowls poured out in the vision",
         verses: 21,
         run: ch16::run,
+    },
+    Chapter {
+        book: "Revelation",
+        number: 17,
+        title: "The vision of Babylon",
+        verses: 18,
+        run: ch17::run,
     },
 ];
