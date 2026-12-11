@@ -16,6 +16,7 @@ mod ch13;
 mod ch14;
 mod ch15;
 mod ch16;
+mod ch17;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -130,5 +131,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Lydia and the Philippian jailer",
         verses: 40,
         run: ch16::run,
+    },
+    Chapter {
+        book: "Acts",
+        number: 17,
+        title: "Thessalonica, Berea, and Athens",
+        verses: 34,
+        run: ch17::run,
     },
 ];
