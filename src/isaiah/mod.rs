@@ -30,6 +30,7 @@ mod ch26;
 mod ch27;
 mod ch28;
 mod ch29;
+mod ch30;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -235,5 +236,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Woe to Ariel! Ariel, the city where David encamped! Add year…",
         verses: 24,
         run: ch29::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 30,
+        title: "“Woe to the rebellious children”, says the LORD, “who take counsel…",
+        verses: 33,
+        run: ch30::run,
     },
 ];
