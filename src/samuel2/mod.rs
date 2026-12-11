@@ -5,6 +5,7 @@ mod ch01;
 mod ch02;
 mod ch03;
 mod ch04;
+mod ch05;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -35,5 +36,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Ishbosheth dies; Jonathan's son is remembered",
         verses: 12,
         run: ch04::run,
+    },
+    Chapter {
+        book: "2 Samuel",
+        number: 5,
+        title: "Israel anoints David and Jerusalem becomes his city",
+        verses: 25,
+        run: ch05::run,
     },
 ];
