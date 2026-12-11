@@ -20,6 +20,7 @@ mod ch16;
 mod ch17;
 mod ch18;
 mod ch19;
+mod ch20;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -155,5 +156,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Ammon and Aram array against David",
         verses: 19,
         run: ch19::run,
+    },
+    Chapter {
+        book: "1 Chronicles",
+        number: 20,
+        title: "Rabbah and the wars with the Philistines",
+        verses: 8,
+        run: ch20::run,
     },
 ];
