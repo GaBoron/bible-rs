@@ -18,6 +18,7 @@ mod ch14;
 mod ch15;
 mod ch16;
 mod ch17;
+mod ch18;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -139,5 +140,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Elijah and the widow of Zarephath",
         verses: 24,
         run: ch17::run,
+    },
+    Chapter {
+        book: "1 Kings",
+        number: 18,
+        title: "The altar at Carmel is restored and the rain returns",
+        verses: 46,
+        run: ch18::run,
     },
 ];
