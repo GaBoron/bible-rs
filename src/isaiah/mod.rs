@@ -63,6 +63,7 @@ mod ch59;
 mod ch60;
 mod ch61;
 mod ch62;
+mod ch63;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -499,5 +500,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "For Zion’s sake I will not hold my peace, and for…",
         verses: 12,
         run: ch62::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 63,
+        title: "Who is this who comes from Edom, with dyed garments from…",
+        verses: 19,
+        run: ch63::run,
     },
 ];
