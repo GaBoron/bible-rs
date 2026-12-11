@@ -34,6 +34,7 @@ mod ch30;
 mod ch31;
 mod ch32;
 mod ch33;
+mod ch34;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -267,5 +268,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Manasseh humbles himself and Amon succeeds",
         verses: 25,
         run: ch33::run,
+    },
+    Chapter {
+        book: "2 Chronicles",
+        number: 34,
+        title: "Hilkiah's discovery and Josiah's covenant",
+        verses: 33,
+        run: ch34::run,
     },
 ];
