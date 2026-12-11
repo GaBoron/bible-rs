@@ -5,6 +5,7 @@ mod ch01;
 mod ch02;
 mod ch03;
 mod ch04;
+mod ch05;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -35,5 +36,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The Ark is taken and Eli's house falls",
         verses: 22,
         run: ch04::run,
+    },
+    Chapter {
+        book: "1 Samuel",
+        number: 5,
+        title: "The captured Ark moves among Philistine cities",
+        verses: 12,
+        run: ch05::run,
     },
 ];
