@@ -19,6 +19,7 @@ mod ch15;
 mod ch16;
 mod ch17;
 mod ch18;
+mod ch19;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -147,5 +148,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Service, priestly portions, and the tithe of the tithe",
         verses: 32,
         run: ch18::run,
+    },
+    Chapter {
+        book: "Numbers",
+        number: 19,
+        title: "Purification marks the third and seventh days",
+        verses: 22,
+        run: ch19::run,
     },
 ];
