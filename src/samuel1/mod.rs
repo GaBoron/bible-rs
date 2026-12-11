@@ -12,6 +12,7 @@ mod ch08;
 mod ch09;
 mod ch10;
 mod ch11;
+mod ch12;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -91,5 +92,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Jabesh is delivered and Saul is confirmed at Gilgal",
         verses: 15,
         run: ch11::run,
+    },
+    Chapter {
+        book: "1 Samuel",
+        number: 12,
+        title: "Samuel gives his public account",
+        verses: 25,
+        run: ch12::run,
     },
 ];
