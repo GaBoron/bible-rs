@@ -10,6 +10,7 @@ mod ch07;
 mod ch08;
 mod ch09;
 mod ch10;
+mod ch11;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -82,5 +83,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The mission and the good Samaritan",
         verses: 42,
         run: ch10::run,
+    },
+    Chapter {
+        book: "Luke",
+        number: 11,
+        title: "When he finished praying in a certain place, one of his…",
+        verses: 54,
+        run: ch11::run,
     },
 ];
