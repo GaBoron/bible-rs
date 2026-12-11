@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 827 | 69.55% |
-| Old Testament (39 books) | 929 | 827 | 89.02% |
+| **The entire Bible (66 books)** | 1,189 | 828 | 69.64% |
+| Old Testament (39 books) | 929 | 828 | 89.13% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Ezekiel 25.
+The chronicle has reached Ezekiel 26.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -63,7 +63,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Isaiah](src/isaiah/)** | 66 | 66 | 100.00% |
 | **[Jeremiah](src/jeremiah/)** | 52 | 52 | 100.00% |
 | **[Lamentations](src/lamentations/)** | 5 | 5 | 100.00% |
-| **[Ezekiel](src/ezekiel/)** | 48 | 25 | 52.08% |
+| **[Ezekiel](src/ezekiel/)** | 48 | 26 | 54.17% |
 
 <details>
 <summary>The remaining 13 books of the Old Testament</summary>
