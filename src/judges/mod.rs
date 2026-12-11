@@ -20,6 +20,7 @@ mod ch16;
 mod ch17;
 mod ch18;
 mod ch19;
+mod ch20;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -155,5 +156,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The outrage at Gibeah",
         verses: 30,
         run: ch19::run,
+    },
+    Chapter {
+        book: "Judges",
+        number: 20,
+        title: "Benjamin withdraws to the rock of Rimmon",
+        verses: 48,
+        run: ch20::run,
     },
 ];
