@@ -34,6 +34,7 @@ mod exodus;
 mod genesis;
 mod leviticus;
 mod numbers;
+mod psalms;
 pub use leviticus::state as levitical;
 pub use numbers::state as wilderness;
 mod world;
@@ -97,7 +98,8 @@ const CHAPTER_COUNT: usize = genesis::CHAPTERS.len()
     + ezra::CHAPTERS.len()
     + nehemiah::CHAPTERS.len()
     + esther::CHAPTERS.len()
-    + job::CHAPTERS.len();
+    + job::CHAPTERS.len()
+    + psalms::CHAPTERS.len();
 pub static CHAPTERS: &[Chapter] = &{
     let mut chapters = [genesis::CHAPTERS[0]; CHAPTER_COUNT];
     let mut i = 0;
@@ -308,6 +310,29 @@ pub static CHAPTERS: &[Chapter] = &{
             + count_esther
             + count_job] = job::CHAPTERS[count_job];
         count_job += 1;
+    }
+    let mut count_psalms = 0;
+    while count_psalms < psalms::CHAPTERS.len() {
+        chapters[i
+            + j
+            + k
+            + l
+            + m
+            + count_joshua
+            + count_judges
+            + count_ruth
+            + count_samuel1
+            + count_samuel2
+            + count_kings1
+            + count_kings2
+            + count_chronicles1
+            + count_chronicles2
+            + count_ezra
+            + count_nehemiah
+            + count_esther
+            + count_job
+            + count_psalms] = psalms::CHAPTERS[count_psalms];
+        count_psalms += 1;
     }
     chapters
 };
