@@ -8,6 +8,7 @@ mod ch04;
 mod ch05;
 mod ch06;
 mod ch07;
+mod ch08;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -59,5 +60,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Jerusalem's officers and the register of the return",
         verses: 73,
         run: ch07::run,
+    },
+    Chapter {
+        book: "Nehemiah",
+        number: 8,
+        title: "Ezra reads the law in the public square",
+        verses: 18,
+        run: ch08::run,
     },
 ];
