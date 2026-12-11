@@ -4,6 +4,7 @@ use crate::leviticus::trace_verses;
 mod ch01;
 mod ch02;
 mod ch03;
+mod ch04;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -27,5 +28,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "For, behold, the Lord, GOD of Armies, takes away from Jerusalem…",
         verses: 26,
         run: ch03::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 4,
+        title: "Seven women shall take hold of one man in that day…",
+        verses: 6,
+        run: ch04::run,
     },
 ];
