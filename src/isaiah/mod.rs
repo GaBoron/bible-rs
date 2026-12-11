@@ -15,6 +15,7 @@ mod ch11;
 mod ch12;
 mod ch13;
 mod ch14;
+mod ch15;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -115,5 +116,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "For the LORD will have compassion on Jacob, and will yet…",
         verses: 32,
         run: ch14::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 15,
+        title: "The burden of Moab. For in a night, Ar of Moab…",
+        verses: 9,
+        run: ch15::run,
     },
 ];
