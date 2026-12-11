@@ -1,0 +1,84 @@
+use super::trace_verses;
+use bible_core::levitical::{BloodDestination, Offering};
+use crate::{Trace, World};
+
+pub fn run(w: &mut World, t: &mut Trace) {
+    trace_verses(VERSES, t, |verse| match verse {
+        1 => {
+            if let Some(ordination) = &mut w.leviticus.ordination {
+                if ordination.completed_days == ordination.required_days {
+                    ordination.first_service_day = ordination.completed_days.checked_add(1);
+                    w.leviticus
+                        .priests_in_service
+                        .clone_from(&w.leviticus.ordination_candidates);
+                    if w.leviticus.priests_in_service.contains("Aaron") {
+                        w.leviticus.high_priest_in_service = Some("Aaron");
+                    }
+                }
+            }
+        }
+        8 => {
+            if w.leviticus.high_priest_in_service == Some("Aaron") {
+                w.leviticus.inaugural_offerings.insert(Offering::Sin);
+            }
+        }
+        12 => {
+            if w.leviticus.high_priest_in_service == Some("Aaron") {
+                w.leviticus.inaugural_offerings.insert(Offering::Burnt);
+            }
+        }
+        15 => {
+            // The congregation's goat follows the outer-altar procedure just enacted (vv. 8–11).
+            if w.leviticus.inaugural_offerings.contains(&Offering::Sin)
+                && w.exodus.sanctuary_placements.contains_key("bronze altar")
+            {
+                w.leviticus.congregation_goat_blood = Some(BloodDestination::OuterAltar);
+            }
+        }
+        17 => {
+            if w.leviticus.high_priest_in_service == Some("Aaron") {
+                w.leviticus.inaugural_offerings.insert(Offering::Grain);
+            }
+        }
+        18 => {
+            if w.leviticus.high_priest_in_service == Some("Aaron") {
+                w.leviticus.inaugural_offerings.insert(Offering::Peace);
+            }
+        }
+        23 => {
+            if w.leviticus.high_priest_in_service == Some("Aaron") {
+                w.relocate(&["Moses", "Aaron"], "Tent of Meeting entrance");
+                w.leviticus.glory_seen_at_first_service = true;
+            }
+        }
+        _ => {}
+    });
+}
+
+// Source verse order; state transitions remain indexed in run().
+const VERSES: &[&str] = &[
+    "On the eighth day, Moses summons Aaron, his sons and Israel's elders.",
+    "and he said to Aaron, “Take a calf from the herd for a sin offering, and a ram for a burnt offering, without defect, and offer them before the LORD.",
+    "You shall speak to the children of Israel, saying, ‘Take a male goat for a sin offering; and a calf and a lamb, both a year old, without defect, for a burnt offering;",
+    "and a bull and a ram for peace offerings, to sacrifice before the LORD; and a meal offering mixed with oil: for today the LORD appears to you.’”",
+    "They brought what Moses commanded before the Tent of Meeting. All the congregation came near and stood before the LORD.",
+    "Moses said, “This is the thing which the LORD commanded that you should do; and the LORD’s glory shall appear to you.”",
+    "Moses said to Aaron, “Draw near to the altar, and offer your sin offering, and your burnt offering, and make atonement for yourself, and for the people; and offer the offering of the people, and make atonement for them, as the LORD commanded.”",
+    "So Aaron came near to the altar, and killed the calf of the sin offering, which was for himself.",
+    "The sons of Aaron presented the blood to him; and he dipped his finger in the blood, and put it on the horns of the altar, and poured out the blood at the base of the altar;",
+    "but the fat, and the kidneys, and the cover from the liver of the sin offering, he burned upon the altar, as the LORD commanded Moses.",
+    "The meat and the skin he burned with fire outside the camp.",
+    "He killed the burnt offering; and Aaron’s sons delivered the blood to him, and he sprinkled it around on the altar.",
+    "They delivered the burnt offering to him, piece by piece, and the head. He burned them upon the altar.",
+    "He washed the innards and the legs, and burned them on the burnt offering on the altar.",
+    "He presented the people’s offering, and took the goat of the sin offering which was for the people, and killed it, and offered it for sin, like the first.",
+    "He presented the burnt offering, and offered it according to the ordinance.",
+    "He presented the meal offering, and filled his hand from there, and burned it upon the altar, in addition to the burnt offering of the morning.",
+    "He also killed the bull and the ram, the sacrifice of peace offerings, which was for the people. Aaron’s sons delivered to him the blood, which he sprinkled around on the altar;",
+    "and the fat of the bull and of the ram, the fat tail, and that which covers the innards, and the kidneys, and the cover of the liver;",
+    "and they put the fat upon the breasts, and he burned the fat on the altar.",
+    "Aaron waved the breasts and the right thigh for a wave offering before the LORD, as Moses commanded.",
+    "Aaron lifted up his hands toward the people, and blessed them; and he came down from offering the sin offering, and the burnt offering, and the peace offerings.",
+    "Moses and Aaron enter and leave the Tent. They bless the people together, and the LORD's glory appears to the whole assembly.",
+    "Fire from before the LORD consumes the offering and fat on the altar. The people see it, shout and fall on their faces.",
+];

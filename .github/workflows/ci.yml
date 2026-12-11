@@ -13,8 +13,8 @@ jobs:
       - name: Build and test
         run: |
           cargo fmt --all --check
-          cargo test --locked
-          cargo build --locked
+          cargo test --locked --workspace
+          cargo build --locked --workspace
       - name: Execute each published chapter through the CLI
         shell: bash
         run: |

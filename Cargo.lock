@@ -3,5 +3,28 @@
 version = 4
 
 [[package]]
+name = "bible-core"
+version = "0.1.0"
+
+[[package]]
+name = "bible-new-testament"
+version = "0.1.0"
+dependencies = [
+ "bible-core",
+]
+
+[[package]]
+name = "bible-old-testament"
+version = "0.1.0"
+dependencies = [
+ "bible-core",
+]
+
+[[package]]
 name = "bible-rs"
 version = "0.1.0"
+dependencies = [
+ "bible-core",
+ "bible-new-testament",
+ "bible-old-testament",
+]

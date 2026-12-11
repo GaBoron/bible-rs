@@ -182,6 +182,17 @@ cargo test --locked
 
 The CLI prints the requested chapter as a verse-numbered trace. No need to read 186 chapters of terminal output before reaching Nebo; the runtime bears that burden in silence.
 
+## The Council of Crates
+
+`bible-core` owns the shared `World`, trace, and domain types. The 39 books
+of the Old Testament and the 27 of the New each assemble their chapters in
+their own crate and depend only on that core. Neither imports chapters
+from the other. The root `bible-rs` crate joins both ordered registries,
+runs them against **one** world, and keeps the library and CLI entry points.
+A testament boundary is a change of book, not the end of the universe.
+
+Run `cargo test --locked --workspace` to test the whole council.
+
 ## The World Shall Remember
 
 Each chapter receives `fn(&mut World, &mut Trace)`. The `Trace` tells the story; the `World` carries the consequences. A name may change while the person keeps the same identity. Land, kinship, buildings, and covenants survive chapter and book boundaries. When the Tabernacle is erected in Exodus, Leviticus inherits it. It does not build another one.
