@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 267 | 22.46% |
-| Old Testament (39 books) | 929 | 267 | 28.74% |
+| **The entire Bible (66 books)** | 1,189 | 268 | 22.54% |
+| Old Testament (39 books) | 929 | 268 | 28.85% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached 1 Samuel 31. The throne is vacant; David's anointing has not been mistaken for a coronation.
+The chronicle has reached 2 Samuel 1.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -47,13 +47,13 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Judges](src/judges/)** | 21 | 21 | 100.00% |
 | **[Ruth](src/ruth/)** | 4 | 4 | 100.00% |
 | **[1 Samuel](src/samuel1/)** | 31 | 31 | 100.00% |
+| **[2 Samuel](src/samuel2/)** | 24 | 1 | 4.17% |
 
 <details>
-<summary>The remaining 30 books of the Old Testament</summary>
+<summary>The remaining 29 books of the Old Testament</summary>
 
 | Book | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| 2 Samuel | 24 | 0 | 0.00% |
 | 1 Kings | 22 | 0 | 0.00% |
 | 2 Kings | 25 | 0 | 0.00% |
 | 1 Chronicles | 29 | 0 | 0.00% |

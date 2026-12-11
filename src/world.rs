@@ -358,6 +358,7 @@ pub struct World {
     pub judges: crate::judges_state::JudgesState,
     pub ruth: crate::ruth_state::RuthState,
     pub samuel1: crate::samuel1_state::SamuelOneState,
+    pub samuel2: crate::samuel2_state::SamuelTwoState,
     pub eden: Eden,
     pub ark: Ark,
     pub covenants: Covenants,
