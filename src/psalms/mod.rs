@@ -31,6 +31,7 @@ mod ch115;
 mod ch116;
 mod ch117;
 mod ch118;
+mod ch119;
 mod ch12;
 mod ch13;
 mod ch14;
@@ -946,5 +947,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Give thanks to the LORD, for he is good, for…",
         verses: 29,
         run: ch118::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 119,
+        title: "ALEPH BETH GIMEL DALETH HE VAV ZAYIN HETH TETH YODH KAPH LAMEDH MEM NUN SAMEKH AYIN PE TZADHE QOPH RESH SIN AND SHIN TAV",
+        verses: 176,
+        run: ch119::run,
     },
 ];
