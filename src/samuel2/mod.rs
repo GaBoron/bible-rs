@@ -7,6 +7,7 @@ mod ch03;
 mod ch04;
 mod ch05;
 mod ch06;
+mod ch07;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -51,5 +52,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The Ark reaches David's city by way of Obed-Edom",
         verses: 23,
         run: ch06::run,
+    },
+    Chapter {
+        book: "2 Samuel",
+        number: 7,
+        title: "Nathan delivers the promise concerning David's house",
+        verses: 29,
+        run: ch07::run,
     },
 ];
