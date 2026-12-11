@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 1188 | 99.92% |
+| **The entire Bible (66 books)** | 1,189 | 1189 | 100.00% |
 | Old Testament (39 books) | 929 | 929 | 100.00% |
-| New Testament (27 books) | 260 | 259 | 99.62% |
+| New Testament (27 books) | 260 | 260 | 100.00% |
 
-The chronicle has reached Revelation 21.
+The work is complete: all 66 books, all 1,189 chapters, from Genesis 1 to Revelation 22. The invitation closes the canon. Every implemented chapter can be opened without replaying earlier traces.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -103,7 +103,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[2 John](src/john2/)** | 1 | 1 | 100.00% |
 | **[3 John](src/john3/)** | 1 | 1 | 100.00% |
 | **[Jude](src/jude/)** | 1 | 1 | 100.00% |
-| **[Revelation](src/revelation/)** | 22 | 21 | 95.45% |
+| **[Revelation](src/revelation/)** | 22 | 22 | 100.00% |
 
 ## Let There Be Cargo
 
@@ -176,6 +176,7 @@ cargo run -- "1 John" 5
 cargo run -- "2 John" 1
 cargo run -- "3 John" 1
 cargo run -- "Jude" 1
+cargo run -- "Revelation" 22
 cargo test --locked
 ~~~
 
@@ -201,7 +202,7 @@ The source is the public-domain English [World English Bible (`engwebp`)](https:
 97241a139e4ef0f0e8e544b28eb56e2cf2f3ccfdb7f40856851eb333e5065c1a
 ~~~
 
-This is a software adaptation, not a new translation or a physical simulation. The trace preserves the verse numbers and leaves source footnotes out of the narrative. Leviticus and Numbers retain much of the original English wording of the laws and recast selected narrative verses. Deuteronomy uses the English source wording for its addresses, laws, song, and final narrative. Every verse lives in Rust source, including the verses whose only duty is to be read. The compiler shall have the whole text. State transitions run independently of the wording.
+This is a software adaptation, not a new translation or a physical simulation. The trace preserves the verse numbers and leaves source footnotes out of the narrative. Leviticus and Numbers retain much of the original English wording of the laws and recast selected narrative verses. Deuteronomy uses the English source wording for its addresses, laws, song, and final narrative. Every verse lives in Rust source, including the verses whose only duty is to be read. The compiler shall have the whole text. State transitions run independently of the wording. Psalm headings and the dialogue labels in the Song are retained where the source provides them. A small number of numbered New Testament positions contain only a manuscript note in this edition; the trace marks the absence instead of inventing verse text.
 
 And there was evening, and there was morning. And then came the next commit.
 
