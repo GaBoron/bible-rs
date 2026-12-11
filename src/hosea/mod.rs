@@ -9,6 +9,7 @@ mod ch05;
 mod ch06;
 mod ch07;
 mod ch08;
+mod ch09;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -67,5 +68,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "“Put the trumpet to your lips! Something like an eagle is…",
         verses: 14,
         run: ch08::run,
+    },
+    Chapter {
+        book: "Hosea",
+        number: 9,
+        title: "Don’t rejoice, Israel, to jubilation like the nations; for you were…",
+        verses: 17,
+        run: ch09::run,
     },
 ];
