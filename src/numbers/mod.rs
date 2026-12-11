@@ -34,6 +34,7 @@ mod ch30;
 mod ch31;
 mod ch32;
 mod ch33;
+mod ch34;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -267,5 +268,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The itinerary remembers the journeys without replaying them",
         verses: 56,
         run: ch33::run,
+    },
+    Chapter {
+        book: "Numbers",
+        number: 34,
+        title: "The borders and future allotment officers are named",
+        verses: 29,
+        run: ch34::run,
     },
 ];
