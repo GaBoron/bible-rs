@@ -20,6 +20,7 @@ mod ch16;
 mod ch17;
 mod ch18;
 mod ch19;
+mod ch20;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -154,5 +155,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Better is the poor who walks in his integrity…",
         verses: 29,
         run: ch19::run,
+    },
+    Chapter {
+        book: "Proverbs",
+        number: 20,
+        title: "Wine is a mocker and beer is a brawler.…",
+        verses: 30,
+        run: ch20::run,
     },
 ];
