@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 671 | 56.43% |
-| Old Testament (39 books) | 929 | 671 | 72.23% |
+| **The entire Bible (66 books)** | 1,189 | 672 | 56.52% |
+| Old Testament (39 books) | 929 | 672 | 72.34% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Ecclesiastes 12. The Preacher's observations keep their own voice without altering the historical ledger.
+The chronicle has reached Song of Solomon 1.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -59,13 +59,13 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Psalms](src/psalms/)** | 150 | 150 | 100.00% |
 | **[Proverbs](src/proverbs/)** | 31 | 31 | 100.00% |
 | **[Ecclesiastes](src/ecclesiastes/)** | 12 | 12 | 100.00% |
+| **[Song of Solomon](src/song/)** | 8 | 1 | 12.50% |
 
 <details>
-<summary>The remaining 18 books of the Old Testament</summary>
+<summary>The remaining 17 books of the Old Testament</summary>
 
 | Book | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| Song of Solomon | 8 | 0 | 0.00% |
 | Isaiah | 66 | 0 | 0.00% |
 | Jeremiah | 52 | 0 | 0.00% |
 | Lamentations | 5 | 0 | 0.00% |

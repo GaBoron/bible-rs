@@ -37,6 +37,7 @@ mod leviticus;
 mod numbers;
 mod proverbs;
 mod psalms;
+mod song;
 pub use leviticus::state as levitical;
 pub use numbers::state as wilderness;
 mod world;
@@ -103,7 +104,8 @@ const CHAPTER_COUNT: usize = genesis::CHAPTERS.len()
     + job::CHAPTERS.len()
     + psalms::CHAPTERS.len()
     + proverbs::CHAPTERS.len()
-    + ecclesiastes::CHAPTERS.len();
+    + ecclesiastes::CHAPTERS.len()
+    + song::CHAPTERS.len();
 pub static CHAPTERS: &[Chapter] = &{
     let mut chapters = [genesis::CHAPTERS[0]; CHAPTER_COUNT];
     let mut i = 0;
@@ -386,6 +388,32 @@ pub static CHAPTERS: &[Chapter] = &{
             + count_proverbs
             + count_ecclesiastes] = ecclesiastes::CHAPTERS[count_ecclesiastes];
         count_ecclesiastes += 1;
+    }
+    let mut count_song = 0;
+    while count_song < song::CHAPTERS.len() {
+        chapters[i
+            + j
+            + k
+            + l
+            + m
+            + count_joshua
+            + count_judges
+            + count_ruth
+            + count_samuel1
+            + count_samuel2
+            + count_kings1
+            + count_kings2
+            + count_chronicles1
+            + count_chronicles2
+            + count_ezra
+            + count_nehemiah
+            + count_esther
+            + count_job
+            + count_psalms
+            + count_proverbs
+            + count_ecclesiastes
+            + count_song] = song::CHAPTERS[count_song];
+        count_song += 1;
     }
     chapters
 };
