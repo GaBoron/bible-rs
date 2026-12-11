@@ -17,6 +17,7 @@ mod ch14;
 mod ch15;
 mod ch16;
 mod ch17;
+mod ch18;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -138,5 +139,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Thessalonica, Berea, and Athens",
         verses: 34,
         run: ch17::run,
+    },
+    Chapter {
+        book: "Acts",
+        number: 18,
+        title: "Corinth and the household of Aquila",
+        verses: 28,
+        run: ch18::run,
     },
 ];
