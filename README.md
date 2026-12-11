@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 925 | 77.80% |
-| Old Testament (39 books) | 929 | 925 | 99.57% |
+| **The entire Bible (66 books)** | 1,189 | 926 | 77.88% |
+| Old Testament (39 books) | 929 | 926 | 99.68% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Zechariah 14. The priest and builder are the people in Ezra; the visions do not construct another house.
+The chronicle has reached Malachi 1.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -76,15 +76,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Zephaniah](src/zephaniah/)** | 3 | 3 | 100.00% |
 | **[Haggai](src/haggai/)** | 2 | 2 | 100.00% |
 | **[Zechariah](src/zechariah/)** | 14 | 14 | 100.00% |
-
-<details>
-<summary>The remaining 1 books of the Old Testament</summary>
-
-| Book | Chapters | Executable | Progress |
-| --- | ---: | ---: | ---: |
-| Malachi | 4 | 0 | 0.00% |
-
-</details>
+| **[Malachi](src/malachi/)** | 4 | 1 | 25.00% |
 
 <details>
 <summary>The 27 books of the New Testament</summary>
