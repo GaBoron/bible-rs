@@ -14,6 +14,7 @@ mod ch10;
 mod ch11;
 mod ch12;
 mod ch13;
+mod ch14;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -107,5 +108,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "“In that day there will be a fountain opened to David’s…",
         verses: 9,
         run: ch13::run,
+    },
+    Chapter {
+        book: "Zechariah",
+        number: 14,
+        title: "The closing vision of the day of the LORD",
+        verses: 21,
+        run: ch14::run,
     },
 ];

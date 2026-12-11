@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 924 | 77.71% |
-| Old Testament (39 books) | 929 | 924 | 99.46% |
+| **The entire Bible (66 books)** | 1,189 | 925 | 77.80% |
+| Old Testament (39 books) | 929 | 925 | 99.57% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Zechariah 13.
+The chronicle has reached Zechariah 14. The priest and builder are the people in Ezra; the visions do not construct another house.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -75,7 +75,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Habakkuk](src/habakkuk/)** | 3 | 3 | 100.00% |
 | **[Zephaniah](src/zephaniah/)** | 3 | 3 | 100.00% |
 | **[Haggai](src/haggai/)** | 2 | 2 | 100.00% |
-| **[Zechariah](src/zechariah/)** | 14 | 13 | 92.86% |
+| **[Zechariah](src/zechariah/)** | 14 | 14 | 100.00% |
 
 <details>
 <summary>The remaining 1 books of the Old Testament</summary>
@@ -164,6 +164,7 @@ cargo run -- "Nahum" 3
 cargo run -- "Habakkuk" 3
 cargo run -- "Zephaniah" 3
 cargo run -- "Haggai" 2
+cargo run -- "Zechariah" 14
 cargo test --locked
 ~~~
 
