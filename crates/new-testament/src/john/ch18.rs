@@ -1,8 +1,12 @@
 use crate::{Trace, World};
+use bible_core::passion::{ArrestDetail, ArrestEvidence, Gospel, Witness, WitnessKind};
 
 pub fn run(w: &mut World, t: &mut Trace) {
     crate::literary::trace_passages(PASSAGES, t, |v| match v {
         27 => w.john.peter_denials_reported = Some(3),
+        12 => w.attest_arrest(Witness::new(Gospel::John, 18, 12, WitnessKind::Narrated), &[ArrestEvidence { verse: 1, detail: ArrestDetail::GardenAcrossKidron }]),
+        13 => w.attest_arrest(Witness::new(Gospel::John, 18, 12, WitnessKind::Narrated), &[ArrestEvidence { verse: 13, detail: ArrestDetail::TakenToAnnasFirst }]),
+        24 => w.attest_arrest(Witness::new(Gospel::John, 18, 12, WitnessKind::Narrated), &[ArrestEvidence { verse: 24, detail: ArrestDetail::SentFromAnnasToCaiaphas }]),
         _ => {}
     });
 }

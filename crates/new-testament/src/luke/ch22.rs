@@ -1,8 +1,11 @@
 use crate::{Trace, World};
+use bible_core::passion::{ArrestDetail, ArrestEvidence, Gospel, Witness, WitnessKind};
 
-pub fn run(_: &mut World, t: &mut Trace) {
-    // This passage describes or recounts events without modifying the current ledger.
-    crate::literary::trace_passages(PASSAGES, t, |_| {});
+pub fn run(w: &mut World, t: &mut Trace) {
+    crate::literary::trace_passages(PASSAGES, t, |v| match v {
+        54 => w.attest_arrest(Witness::new(Gospel::Luke, 22, 54, WitnessKind::Narrated), &[ArrestEvidence { verse: 39, detail: ArrestDetail::MountOfOlivesNamed },ArrestEvidence { verse: 51, detail: ArrestDetail::ServantHealed }]),
+        _ => {}
+    });
 }
 
 use crate::literary::{Passage, PassageKind};

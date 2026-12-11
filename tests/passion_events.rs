@@ -137,3 +137,37 @@ fn three_books_add_ascension_evidence_to_one_event_without_inventing_a_date() {
         }));
     }
 }
+
+#[test]
+fn four_arrest_accounts_preserve_details_without_reopening_custody() {
+    use bible_rs::{
+        chapter,
+        passion::{ArrestDetail, JesusCustody},
+    };
+    let first = chapter("Matthew", 26).unwrap().execute().world;
+    assert_eq!(first.passion.jesus_custody, Some(JesusCustody::UnderArrest));
+    let first_citation = first
+        .passion
+        .event(PassionEvent::JesusArrested)
+        .unwrap()
+        .applied_at;
+    let john = chapter("John", 18).unwrap().execute().world;
+    let event = john.passion.event(PassionEvent::JesusArrested).unwrap();
+    assert_eq!(event.applied_at, first_citation);
+    assert_eq!(event.witnesses.len(), 4);
+    assert_eq!(john.passion.jesus_custody, Some(JesusCustody::EndedAtDeath));
+    assert_eq!(john.person("Jesus").unwrap().life, Life::Alive);
+    let john_witness = event
+        .witnesses
+        .iter()
+        .find(|w| w.book == WitnessBook::Gospel(Gospel::John))
+        .unwrap();
+    assert!(
+        event.arrest_details[john_witness].iter().any(|detail| {
+            detail.verse == 13 && detail.detail == ArrestDetail::TakenToAnnasFirst
+        })
+    );
+    assert!(event.arrest_details[john_witness].iter().any(|detail| {
+        detail.verse == 24 && detail.detail == ArrestDetail::SentFromAnnasToCaiaphas
+    }));
+}

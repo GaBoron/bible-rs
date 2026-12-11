@@ -5,6 +5,7 @@ use std::collections::{BTreeMap, BTreeSet};
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord)]
 pub enum PassionEvent {
+    JesusArrested,
     BarabbasReleased,
     JesusDied,
     JesusBuried,
@@ -63,6 +64,29 @@ pub struct DetailEvidence {
 }
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord)]
+pub enum ArrestDetail {
+    GethsemaneNamed,
+    MountOfOlivesNamed,
+    GardenAcrossKidron,
+    TakenToCaiaphas,
+    TakenToAnnasFirst,
+    SentFromAnnasToCaiaphas,
+    ServantHealed,
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord)]
+pub struct ArrestEvidence {
+    pub verse: u16,
+    pub detail: ArrestDetail,
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum JesusCustody {
+    UnderArrest,
+    EndedAtDeath,
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord)]
 pub enum WitnessKind {
     Narrated,
     Announcement,
@@ -101,12 +125,14 @@ impl Witness {
 pub struct EventRecord {
     pub applied_at: Option<Witness>,
     pub witnesses: BTreeSet<Witness>,
+    pub arrest_details: BTreeMap<Witness, BTreeSet<ArrestEvidence>>,
     pub ascension_details: BTreeMap<Witness, BTreeSet<DetailEvidence>>,
 }
 
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
 pub struct PassionHistory {
     events: BTreeMap<PassionEvent, EventRecord>,
+    pub jesus_custody: Option<JesusCustody>,
     pub barabbas_in_custody: Option<bool>,
 }
 
@@ -121,6 +147,17 @@ impl PassionHistory {
 }
 
 impl World {
+    pub fn attest_arrest(&mut self, witness: Witness, details: &[ArrestEvidence]) {
+        self.attest_passion(PassionEvent::JesusArrested, witness);
+        if let Some(record) = self.passion.events.get_mut(&PassionEvent::JesusArrested) {
+            record
+                .arrest_details
+                .entry(witness)
+                .or_default()
+                .extend(details.iter().copied());
+        }
+    }
+
     pub fn attest_ascension(&mut self, witness: Witness, details: &[DetailEvidence]) {
         self.attest_passion(PassionEvent::JesusAscended, witness);
         if let Some(record) = self.passion.events.get_mut(&PassionEvent::JesusAscended) {
@@ -144,10 +181,12 @@ impl World {
         if matches!(event, PassionEvent::JesusBuried | PassionEvent::JesusRose) && !known_dead {
             return;
         }
-        if event == PassionEvent::JesusAscended
-            && !self
-                .person("Jesus")
-                .is_some_and(|person| person.life == Life::Alive)
+        if matches!(
+            event,
+            PassionEvent::JesusArrested | PassionEvent::JesusAscended
+        ) && !self
+            .person("Jesus")
+            .is_some_and(|person| person.life == Life::Alive)
         {
             return;
         }
@@ -155,11 +194,17 @@ impl World {
             record.applied_at = Some(witness);
         }
         match event {
+            PassionEvent::JesusArrested => {
+                self.passion.jesus_custody = Some(JesusCustody::UnderArrest)
+            }
             PassionEvent::BarabbasReleased => self.passion.barabbas_in_custody = Some(false),
             PassionEvent::JesusDied => {
                 self.record("Jesus", "Jesus");
                 self.move_to("Jesus", "Golgotha");
                 self.die("Jesus");
+                if self.passion.jesus_custody == Some(JesusCustody::UnderArrest) {
+                    self.passion.jesus_custody = Some(JesusCustody::EndedAtDeath);
+                }
             }
             PassionEvent::JesusBuried => {
                 self.move_to("Jesus", "tomb of Joseph of Arimathea");

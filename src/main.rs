@@ -51,6 +51,7 @@ fn event(world: &World, name: &str) -> ExitCode {
         return ExitCode::FAILURE;
     }
     let key = match name {
+        "jesus-arrested" => PassionEvent::JesusArrested,
         "barabbas-released" => PassionEvent::BarabbasReleased,
         "jesus-died" => PassionEvent::JesusDied,
         "jesus-buried" => PassionEvent::JesusBuried,
@@ -58,7 +59,7 @@ fn event(world: &World, name: &str) -> ExitCode {
         "jesus-ascended" => PassionEvent::JesusAscended,
         _ => {
             eprintln!(
-                "Choose: lot-rescued, barabbas-released, jesus-died, jesus-buried, jesus-rose, jesus-ascended."
+                "Choose: lot-rescued, jesus-arrested, barabbas-released, jesus-died, jesus-buried, jesus-rose, jesus-ascended."
             );
             return ExitCode::from(2);
         }
@@ -80,6 +81,17 @@ fn event(world: &World, name: &str) -> ExitCode {
             witness.verse,
             witness.kind
         );
+        if let Some(details) = record.arrest_details.get(witness) {
+            for evidence in details {
+                println!(
+                    "  {} {}:{} {:?}",
+                    witness.book.name(),
+                    witness.chapter,
+                    evidence.verse,
+                    evidence.detail
+                );
+            }
+        }
         if let Some(details) = record.ascension_details.get(witness) {
             for evidence in details {
                 println!(
