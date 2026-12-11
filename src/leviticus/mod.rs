@@ -13,6 +13,7 @@ mod ch10;
 mod ch11;
 mod ch12;
 mod ch13;
+mod ch14;
 pub mod state;
 
 /// Preserve the speech of the lawgiver while running distinct state transitions.
@@ -116,5 +117,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Priestly inspection and time-limited re-examination",
         verses: 59,
         run: ch13::run,
+    },
+    Chapter {
+        book: "Leviticus",
+        number: 14,
+        title: "Return to camp and the procedure for affected houses in Canaan",
+        verses: 57,
+        run: ch14::run,
     },
 ];
