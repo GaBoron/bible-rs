@@ -8,6 +8,7 @@ mod ch04;
 mod ch05;
 mod ch06;
 mod ch07;
+mod ch08;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -59,5 +60,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The concealed goods are recovered at Achor",
         verses: 26,
         run: ch07::run,
+    },
+    Chapter {
+        book: "Joshua",
+        number: 8,
+        title: "Ai falls and the law is read at Ebal",
+        verses: 35,
+        run: ch08::run,
     },
 ];
