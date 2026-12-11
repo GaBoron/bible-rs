@@ -12,6 +12,7 @@ mod ch09;
 mod ch10;
 mod ch11;
 mod ch12;
+mod ch13;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -98,5 +99,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "James dies and Peter leaves prison",
         verses: 25,
         run: ch12::run,
+    },
+    Chapter {
+        book: "Acts",
+        number: 13,
+        title: "Barnabas and Saul are sent",
+        verses: 52,
+        run: ch13::run,
     },
 ];
