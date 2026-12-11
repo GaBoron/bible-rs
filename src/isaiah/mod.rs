@@ -36,6 +36,7 @@ mod ch32;
 mod ch33;
 mod ch34;
 mod ch35;
+mod ch36;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -283,5 +284,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The wilderness and the dry land will be glad. The desert…",
         verses: 10,
         run: ch35::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 36,
+        title: "The Assyrian demand to Jerusalem",
+        verses: 22,
+        run: ch36::run,
     },
 ];
