@@ -21,6 +21,7 @@ mod ch18;
 mod ch19;
 mod ch20;
 mod ch21;
+mod ch22;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -170,5 +171,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The entry into Jerusalem",
         verses: 46,
         run: ch21::run,
+    },
+    Chapter {
+        book: "Matthew",
+        number: 22,
+        title: "Jesus answered and spoke to them again in parables, saying",
+        verses: 46,
+        run: ch22::run,
     },
 ];
