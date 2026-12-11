@@ -4,6 +4,7 @@ use crate::leviticus::trace_verses;
 mod ch01;
 mod ch02;
 mod ch03;
+mod ch04;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -27,5 +28,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "David's family and the descendants of the kings",
         verses: 24,
         run: ch03::run,
+    },
+    Chapter {
+        book: "1 Chronicles",
+        number: 4,
+        title: "The families and settlements of Judah and Simeon",
+        verses: 43,
+        run: ch04::run,
     },
 ];
