@@ -60,6 +60,7 @@ mod ch56;
 mod ch57;
 mod ch58;
 mod ch59;
+mod ch60;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -474,5 +475,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "For the Chief Musician. To the tune of “Do Not Destroy.” A poem by David, when Saul sent, and they watched the house to kill him.",
         verses: 17,
         run: ch59::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 60,
+        title: "For the Chief Musician. To the tune of “The Lily of the Covenant.” A teaching poem by David, when he fought with Aram Naharaim and with Aram Zobah, and Joab returned, and killed twelve thousand of Edom in the Valley of Salt.",
+        verses: 12,
+        run: ch60::run,
     },
 ];
