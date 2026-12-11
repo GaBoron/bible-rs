@@ -33,6 +33,7 @@ mod ch29;
 mod ch30;
 mod ch31;
 mod ch32;
+mod ch33;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -259,5 +260,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "In the twelfth year, in the twelfth month, in the first…",
         verses: 32,
         run: ch32::run,
+    },
+    Chapter {
+        book: "Ezekiel",
+        number: 33,
+        title: "The watchman and the report from Jerusalem",
+        verses: 33,
+        run: ch33::run,
     },
 ];
