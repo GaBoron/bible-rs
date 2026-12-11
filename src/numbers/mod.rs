@@ -32,6 +32,7 @@ mod ch28;
 mod ch29;
 mod ch30;
 mod ch31;
+mod ch32;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -251,5 +252,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The Midian campaign and the reckoning of its shares",
         verses: 54,
         run: ch31::run,
+    },
+    Chapter {
+        book: "Numbers",
+        number: 32,
+        title: "East-Jordan land is granted with an unfinished obligation",
+        verses: 42,
+        run: ch32::run,
     },
 ];
