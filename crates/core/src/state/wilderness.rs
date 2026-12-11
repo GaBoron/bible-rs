@@ -240,7 +240,7 @@ impl NumbersState {
 
     pub fn levite_tithe_share(&self, received: u32) -> Option<(u32, u32)> {
         let denom = u32::from(self.levite_tithe_denominator?);
-        Some((received / denom, received % denom))
+        Some((received.checked_div(denom)?, received.checked_rem(denom)?))
     }
 
     /// The rule starts below the son in the ordering; callers supply observed heirs.

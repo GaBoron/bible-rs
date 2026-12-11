@@ -376,7 +376,8 @@ impl LeviticusState {
     /// Select successive tenths of a real sequence, without ranking or exchanging animals.
     pub fn livestock_tithe<T>(&self, herd: impl IntoIterator<Item = T>) -> Option<Vec<T>> {
         let every = usize::from(self.livestock_tithe_interval?);
-        Some(herd.into_iter().skip(every - 1).step_by(every).collect())
+        let skip = every.checked_sub(1)?;
+        Some(herd.into_iter().skip(skip).step_by(every).collect())
     }
 
     pub fn redemption_gerahs(&self, valuation_shekels: u32) -> Option<u64> {

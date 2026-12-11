@@ -59,7 +59,7 @@ impl DeuteronomyState {
     /// Year 1 starts the cycle; callers provide the actual year and journey condition.
     pub fn tithe_route(&self, year: u32, too_far_to_carry: bool) -> Option<TitheRoute> {
         let cycle = u32::from(self.local_tithe_interval?);
-        if year == 0 {
+        if year == 0 || cycle == 0 {
             return None;
         }
         Some(if year % cycle == 0 {
@@ -75,7 +75,7 @@ impl DeuteronomyState {
     /// This evaluates a claim supplied by the caller; the address itself cancels no debt.
     pub fn remits_claim(&self, year: u32, countryman: bool) -> Option<bool> {
         let cycle = u32::from(self.debt_release_interval?);
-        (year > 0).then_some(countryman && year % cycle == 0)
+        (year > 0 && cycle > 0).then(|| countryman && year % cycle == 0)
     }
 
     pub fn enough_witnesses(&self, capital: bool, independent_witnesses: u8) -> Option<bool> {
@@ -95,6 +95,6 @@ impl DeuteronomyState {
     /// The year must be the year of release, and the assembly the Feast of Booths.
     pub fn law_reading_due(&self, year: u32, feast: &str) -> Option<bool> {
         let cycle = u32::from(self.public_reading_interval?);
-        (year > 0).then_some(year % cycle == 0 && feast == "Booths")
+        (year > 0 && cycle > 0).then(|| year % cycle == 0 && feast == "Booths")
     }
 }
