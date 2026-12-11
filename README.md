@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 956 | 80.40% |
+| **The entire Bible (66 books)** | 1,189 | 957 | 80.49% |
 | Old Testament (39 books) | 929 | 929 | 100.00% |
-| New Testament (27 books) | 260 | 27 | 10.38% |
+| New Testament (27 books) | 260 | 28 | 10.77% |
 
-The chronicle has reached Matthew 27.
+The chronicle has reached Matthew 28. The tomb is empty and the commission is given. The parallel accounts will add witnesses, not repeat the death.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -77,7 +77,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Haggai](src/haggai/)** | 2 | 2 | 100.00% |
 | **[Zechariah](src/zechariah/)** | 14 | 14 | 100.00% |
 | **[Malachi](src/malachi/)** | 4 | 4 | 100.00% |
-| **[Matthew](src/matthew/)** | 28 | 27 | 96.43% |
+| **[Matthew](src/matthew/)** | 28 | 28 | 100.00% |
 
 <details>
 <summary>The remaining 26 books of the New Testament</summary>
@@ -158,6 +158,7 @@ cargo run -- "Zephaniah" 3
 cargo run -- "Haggai" 2
 cargo run -- "Zechariah" 14
 cargo run -- "Malachi" 4
+cargo run -- "Matthew" 28
 cargo test --locked
 ~~~
 
