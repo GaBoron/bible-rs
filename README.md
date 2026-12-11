@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 1107 | 93.10% |
+| **The entire Bible (66 books)** | 1,189 | 1108 | 93.19% |
 | Old Testament (39 books) | 929 | 929 | 100.00% |
-| New Testament (27 books) | 260 | 178 | 68.46% |
+| New Testament (27 books) | 260 | 179 | 68.85% |
 
-The chronicle has reached Philippians 4. The letter preserves its claims, counsel, and greetings without executing them as later events.
+The chronicle has reached Colossians 1.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -88,13 +88,13 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Galatians](src/galatians/)** | 6 | 6 | 100.00% |
 | **[Ephesians](src/ephesians/)** | 6 | 6 | 100.00% |
 | **[Philippians](src/philippians/)** | 4 | 4 | 100.00% |
+| **[Colossians](src/colossians/)** | 4 | 1 | 25.00% |
 
 <details>
-<summary>The remaining 16 books of the New Testament</summary>
+<summary>The remaining 15 books of the New Testament</summary>
 
 | Book | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| Colossians | 4 | 0 | 0.00% |
 | 1 Thessalonians | 5 | 0 | 0.00% |
 | 2 Thessalonians | 3 | 0 | 0.00% |
 | 1 Timothy | 6 | 0 | 0.00% |

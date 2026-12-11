@@ -59,6 +59,7 @@ mod john;
 pub use john::state as john_state;
 mod acts;
 pub use acts::state as acts_state;
+mod colossians;
 mod corinthians1;
 mod corinthians2;
 mod ephesians;
@@ -182,7 +183,8 @@ const CHAPTER_COUNT: usize = genesis::CHAPTERS.len()
     + corinthians2::CHAPTERS.len()
     + galatians::CHAPTERS.len()
     + ephesians::CHAPTERS.len()
-    + philippians::CHAPTERS.len();
+    + philippians::CHAPTERS.len()
+    + colossians::CHAPTERS.len();
 pub static CHAPTERS: &[Chapter] = &{
     let mut chapters = [genesis::CHAPTERS[0]; CHAPTER_COUNT];
     let mut i = 0;
@@ -1625,6 +1627,61 @@ pub static CHAPTERS: &[Chapter] = &{
             + count_ephesians
             + count_philippians] = philippians::CHAPTERS[count_philippians];
         count_philippians += 1;
+    }
+    let mut count_colossians = 0;
+    while count_colossians < colossians::CHAPTERS.len() {
+        chapters[i
+            + j
+            + k
+            + l
+            + m
+            + count_joshua
+            + count_judges
+            + count_ruth
+            + count_samuel1
+            + count_samuel2
+            + count_kings1
+            + count_kings2
+            + count_chronicles1
+            + count_chronicles2
+            + count_ezra
+            + count_nehemiah
+            + count_esther
+            + count_job
+            + count_psalms
+            + count_proverbs
+            + count_ecclesiastes
+            + count_song
+            + count_isaiah
+            + count_jeremiah
+            + count_lamentations
+            + count_ezekiel
+            + count_daniel
+            + count_hosea
+            + count_joel
+            + count_amos
+            + count_obadiah
+            + count_jonah
+            + count_micah
+            + count_nahum
+            + count_habakkuk
+            + count_zephaniah
+            + count_haggai
+            + count_zechariah
+            + count_malachi
+            + count_matthew
+            + count_mark
+            + count_luke
+            + count_john
+            + count_acts
+            + count_romans
+            + count_corinthians1
+            + count_corinthians2
+            + count_galatians
+            + count_ephesians
+            + count_philippians
+            + count_colossians] = colossians::CHAPTERS[count_colossians];
+        count_colossians += 1;
     }
     chapters
 };
