@@ -33,6 +33,7 @@ mod ch117;
 mod ch118;
 mod ch119;
 mod ch12;
+mod ch120;
 mod ch13;
 mod ch14;
 mod ch15;
@@ -954,5 +955,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "ALEPH BETH GIMEL DALETH HE VAV ZAYIN HETH TETH YODH KAPH LAMEDH MEM NUN SAMEKH AYIN PE TZADHE QOPH RESH SIN AND SHIN TAV",
         verses: 176,
         run: ch119::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 120,
+        title: "A Song of Ascents.",
+        verses: 7,
+        run: ch120::run,
     },
 ];
