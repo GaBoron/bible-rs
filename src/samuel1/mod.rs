@@ -3,6 +3,7 @@ use crate::leviticus::trace_verses;
 
 mod ch01;
 mod ch02;
+mod ch03;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -19,5 +20,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Hannah's song and the warning to Eli's house",
         verses: 36,
         run: ch02::run,
+    },
+    Chapter {
+        book: "1 Samuel",
+        number: 3,
+        title: "Samuel is called at Shiloh",
+        verses: 21,
+        run: ch03::run,
     },
 ];
