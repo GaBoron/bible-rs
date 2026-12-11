@@ -12,6 +12,7 @@ mod ch08;
 mod ch09;
 mod ch10;
 mod ch11;
+mod ch12;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -91,5 +92,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The kings in the vision",
         verses: 45,
         run: ch11::run,
+    },
+    Chapter {
+        book: "Daniel",
+        number: 12,
+        title: "The closing promise and the sealed words",
+        verses: 13,
+        run: ch12::run,
     },
 ];
