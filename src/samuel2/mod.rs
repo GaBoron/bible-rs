@@ -14,6 +14,7 @@ mod ch10;
 mod ch11;
 mod ch12;
 mod ch13;
+mod ch14;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -107,5 +108,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Amnon and Tamar; Absalom flees",
         verses: 39,
         run: ch13::run,
+    },
+    Chapter {
+        book: "2 Samuel",
+        number: 14,
+        title: "Absalom returns from Geshur",
+        verses: 33,
+        run: ch14::run,
     },
 ];
