@@ -32,6 +32,7 @@ mod ch28;
 mod ch29;
 mod ch30;
 mod ch31;
+mod ch32;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -251,5 +252,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Woe to those who go down to Egypt for help, and…",
         verses: 9,
         run: ch31::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 32,
+        title: "Behold, a king shall reign in righteousness, and princes shall rule…",
+        verses: 20,
+        run: ch32::run,
     },
 ];
