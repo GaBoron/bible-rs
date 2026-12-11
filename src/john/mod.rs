@@ -11,6 +11,7 @@ mod ch08;
 mod ch09;
 mod ch10;
 mod ch11;
+mod ch12;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -90,5 +91,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Lazarus is called out of the tomb",
         verses: 57,
         run: ch11::run,
+    },
+    Chapter {
+        book: "John",
+        number: 12,
+        title: "Then, six days before the Passover, Jesus came to Bethany, where…",
+        verses: 50,
+        run: ch12::run,
     },
 ];
