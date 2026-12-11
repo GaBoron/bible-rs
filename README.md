@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 996 | 83.77% |
+| **The entire Bible (66 books)** | 1,189 | 997 | 83.85% |
 | Old Testament (39 books) | 929 | 929 | 100.00% |
-| New Testament (27 books) | 260 | 67 | 25.77% |
+| New Testament (27 books) | 260 | 68 | 26.15% |
 
-The chronicle has reached Luke 23.
+The chronicle has reached Luke 24. Luke records the earlier birth and later witnesses; Acts will take up the narrative of the assembly.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -79,7 +79,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Malachi](src/malachi/)** | 4 | 4 | 100.00% |
 | **[Matthew](src/matthew/)** | 28 | 28 | 100.00% |
 | **[Mark](src/mark/)** | 16 | 16 | 100.00% |
-| **[Luke](src/luke/)** | 24 | 23 | 95.83% |
+| **[Luke](src/luke/)** | 24 | 24 | 100.00% |
 
 <details>
 <summary>The remaining 24 books of the New Testament</summary>
@@ -160,6 +160,7 @@ cargo run -- "Zechariah" 14
 cargo run -- "Malachi" 4
 cargo run -- "Matthew" 28
 cargo run -- "Mark" 16
+cargo run -- "Luke" 24
 cargo test --locked
 ~~~
 
