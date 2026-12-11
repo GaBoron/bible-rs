@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 1177 | 98.99% |
+| **The entire Bible (66 books)** | 1,189 | 1178 | 99.07% |
 | Old Testament (39 books) | 929 | 929 | 100.00% |
-| New Testament (27 books) | 260 | 248 | 95.38% |
+| New Testament (27 books) | 260 | 249 | 95.77% |
 
-The chronicle has reached Revelation 10.
+The chronicle has reached Revelation 11.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -103,7 +103,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[2 John](src/john2/)** | 1 | 1 | 100.00% |
 | **[3 John](src/john3/)** | 1 | 1 | 100.00% |
 | **[Jude](src/jude/)** | 1 | 1 | 100.00% |
-| **[Revelation](src/revelation/)** | 22 | 10 | 45.45% |
+| **[Revelation](src/revelation/)** | 22 | 11 | 50.00% |
 
 ## Let There Be Cargo
 

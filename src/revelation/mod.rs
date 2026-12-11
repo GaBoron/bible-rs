@@ -10,6 +10,7 @@ mod ch07;
 mod ch08;
 mod ch09;
 mod ch10;
+mod ch11;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -82,5 +83,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The little scroll",
         verses: 11,
         run: ch10::run,
+    },
+    Chapter {
+        book: "Revelation",
+        number: 11,
+        title: "The two witnesses and the seventh trumpet",
+        verses: 19,
+        run: ch11::run,
     },
 ];
