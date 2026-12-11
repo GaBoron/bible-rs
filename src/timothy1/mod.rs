@@ -4,6 +4,7 @@ mod ch01;
 mod ch02;
 mod ch03;
 mod ch04;
+mod ch05;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -33,5 +34,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "But the Spirit says expressly that in later times some will…",
         verses: 16,
         run: ch04::run,
+    },
+    Chapter {
+        book: "1 Timothy",
+        number: 5,
+        title: "Don’t rebuke an older man, but exhort him as a father…",
+        verses: 25,
+        run: ch05::run,
     },
 ];
