@@ -4,6 +4,7 @@ use crate::leviticus::trace_verses;
 mod ch01;
 mod ch02;
 mod ch03;
+mod ch04;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -27,5 +28,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Abner changes sides and dies at Hebron",
         verses: 39,
         run: ch03::run,
+    },
+    Chapter {
+        book: "2 Samuel",
+        number: 4,
+        title: "Ishbosheth dies; Jonathan's son is remembered",
+        verses: 12,
+        run: ch04::run,
     },
 ];
