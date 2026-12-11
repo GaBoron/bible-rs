@@ -4,6 +4,7 @@ mod ch01;
 mod ch02;
 mod ch03;
 mod ch04;
+mod ch05;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -33,5 +34,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "What then will we say that Abraham, our forefather, has found…",
         verses: 25,
         run: ch04::run,
+    },
+    Chapter {
+        book: "Romans",
+        number: 5,
+        title: "Being therefore justified by faith, we have peace with God through…",
+        verses: 21,
+        run: ch05::run,
     },
 ];
