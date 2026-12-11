@@ -4,6 +4,7 @@ use crate::leviticus::trace_verses;
 mod ch01;
 mod ch02;
 mod ch03;
+mod ch04;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -27,5 +28,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The altar and the second temple foundation",
         verses: 13,
         run: ch03::run,
+    },
+    Chapter {
+        book: "Ezra",
+        number: 4,
+        title: "Opposition and a halt to the work",
+        verses: 24,
+        run: ch04::run,
     },
 ];
