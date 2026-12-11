@@ -40,6 +40,7 @@ mod ch36;
 mod ch37;
 mod ch38;
 mod ch39;
+mod ch40;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -315,5 +316,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The wild creatures and their ways",
         verses: 30,
         run: ch39::run,
+    },
+    Chapter {
+        book: "Job",
+        number: 40,
+        title: "Job replies and hears of Behemoth",
+        verses: 24,
+        run: ch40::run,
     },
 ];
