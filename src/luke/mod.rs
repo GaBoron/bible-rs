@@ -21,6 +21,7 @@ mod ch18;
 mod ch19;
 mod ch20;
 mod ch21;
+mod ch22;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -170,5 +171,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "He looked up and saw the rich people who were putting…",
         verses: 38,
         run: ch21::run,
+    },
+    Chapter {
+        book: "Luke",
+        number: 22,
+        title: "Now the feast of unleavened bread, which is called the Passover…",
+        verses: 71,
+        run: ch22::run,
     },
 ];
