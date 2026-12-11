@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 802 | 67.45% |
-| Old Testament (39 books) | 929 | 802 | 86.33% |
+| **The entire Bible (66 books)** | 1,189 | 803 | 67.54% |
+| Old Testament (39 books) | 929 | 803 | 86.44% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Lamentations 5. The laments recall the fall of Jerusalem without undoing its later return and rebuilding.
+The chronicle has reached Ezekiel 1.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -63,13 +63,13 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Isaiah](src/isaiah/)** | 66 | 66 | 100.00% |
 | **[Jeremiah](src/jeremiah/)** | 52 | 52 | 100.00% |
 | **[Lamentations](src/lamentations/)** | 5 | 5 | 100.00% |
+| **[Ezekiel](src/ezekiel/)** | 48 | 1 | 2.08% |
 
 <details>
-<summary>The remaining 14 books of the Old Testament</summary>
+<summary>The remaining 13 books of the Old Testament</summary>
 
 | Book | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| Ezekiel | 48 | 0 | 0.00% |
 | Daniel | 12 | 0 | 0.00% |
 | Hosea | 14 | 0 | 0.00% |
 | Joel | 3 | 0 | 0.00% |
