@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 713 | 59.97% |
-| Old Testament (39 books) | 929 | 713 | 76.75% |
+| **The entire Bible (66 books)** | 1,189 | 714 | 60.05% |
+| Old Testament (39 books) | 929 | 714 | 76.86% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Isaiah 34.
+The chronicle has reached Isaiah 35.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -60,7 +60,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Proverbs](src/proverbs/)** | 31 | 31 | 100.00% |
 | **[Ecclesiastes](src/ecclesiastes/)** | 12 | 12 | 100.00% |
 | **[Song of Solomon](src/song/)** | 8 | 8 | 100.00% |
-| **[Isaiah](src/isaiah/)** | 66 | 34 | 51.52% |
+| **[Isaiah](src/isaiah/)** | 66 | 35 | 53.03% |
 
 <details>
 <summary>The remaining 16 books of the Old Testament</summary>

@@ -35,6 +35,7 @@ mod ch31;
 mod ch32;
 mod ch33;
 mod ch34;
+mod ch35;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -275,5 +276,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Come near, you nations, to hear! Listen, you peoples. Let the…",
         verses: 17,
         run: ch34::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 35,
+        title: "The wilderness and the dry land will be glad. The desert…",
+        verses: 10,
+        run: ch35::run,
     },
 ];
