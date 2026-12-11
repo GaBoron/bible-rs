@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 1114 | 93.69% |
+| **The entire Bible (66 books)** | 1,189 | 1115 | 93.78% |
 | Old Testament (39 books) | 929 | 929 | 100.00% |
-| New Testament (27 books) | 260 | 185 | 71.15% |
+| New Testament (27 books) | 260 | 186 | 71.54% |
 
-The chronicle has reached 1 Thessalonians 3.
+The chronicle has reached 1 Thessalonians 4.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -89,7 +89,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Ephesians](src/ephesians/)** | 6 | 6 | 100.00% |
 | **[Philippians](src/philippians/)** | 4 | 4 | 100.00% |
 | **[Colossians](src/colossians/)** | 4 | 4 | 100.00% |
-| **[1 Thessalonians](src/thessalonians1/)** | 5 | 3 | 60.00% |
+| **[1 Thessalonians](src/thessalonians1/)** | 5 | 4 | 80.00% |
 
 <details>
 <summary>The remaining 14 books of the New Testament</summary>
