@@ -2,12 +2,22 @@ use crate::Chapter;
 use crate::leviticus::trace_verses;
 
 mod ch01;
+mod ch02;
 pub mod state;
 
-pub const CHAPTERS: &[Chapter] = &[Chapter {
-    book: "2 Samuel",
-    number: 1,
-    title: "David hears the news and laments Saul and Jonathan",
-    verses: 27,
-    run: ch01::run,
-}];
+pub const CHAPTERS: &[Chapter] = &[
+    Chapter {
+        book: "2 Samuel",
+        number: 1,
+        title: "David hears the news and laments Saul and Jonathan",
+        verses: 27,
+        run: ch01::run,
+    },
+    Chapter {
+        book: "2 Samuel",
+        number: 2,
+        title: "Judah and Israel have different kings",
+        verses: 32,
+        run: ch02::run,
+    },
+];
