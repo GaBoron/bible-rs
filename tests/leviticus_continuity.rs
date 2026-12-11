@@ -38,3 +38,61 @@ fn leviticus_reads_the_existing_sanctuary_and_keeps_exodus_state() {
         Some(true)
     );
 }
+
+#[test]
+fn confessing_and_repaying_use_the_rule_in_force() {
+    use bible_rs::levitical::{BloodDestination, Means, SinPortion};
+    let lev4 = world("Leviticus", 4);
+    assert_eq!(lev4.leviticus.confession_offering(false, false), None);
+    assert_eq!(
+        lev4.leviticus.sin_portion(BloodDestination::InsideTent),
+        None
+    );
+    let lev5 = world("Leviticus", 5).leviticus;
+    assert_eq!(lev5.confession_offering(true, false), Some(Means::Flock));
+    assert_eq!(lev5.confession_offering(false, true), Some(Means::Birds));
+    assert_eq!(lev5.confession_offering(false, false), Some(Means::Flour));
+    assert_eq!(lev5.restitution_gerahs(11, 20), Some(264));
+    assert!(!lev5.restitution_for_wronging_neighbour);
+    let lev6 = world("Leviticus", 6).leviticus;
+    assert!(lev6.restitution_for_wronging_neighbour);
+    assert!(lev6.continued_altar_fire);
+    assert_eq!(
+        lev6.sin_portion(BloodDestination::OuterAltar),
+        Some(SinPortion::EatAtSanctuary)
+    );
+    assert_eq!(
+        lev6.sin_portion(BloodDestination::InsideTent),
+        Some(SinPortion::Burn)
+    );
+}
+
+#[test]
+fn thanksgiving_ends_earlier_than_vow_offerings_and_meat_can_be_disqualified() {
+    use bible_rs::levitical::{PeacePortion, PeacePurpose};
+    let law = world("Leviticus", 7).leviticus;
+    assert_eq!(
+        law.peace_portion(PeacePurpose::Thanksgiving, 1, false, true),
+        Some(PeacePortion::Eat)
+    );
+    assert_eq!(
+        law.peace_portion(PeacePurpose::Thanksgiving, 2, false, true),
+        Some(PeacePortion::Burn)
+    );
+    assert_eq!(
+        law.peace_portion(PeacePurpose::Vow, 2, false, true),
+        Some(PeacePortion::Eat)
+    );
+    assert_eq!(
+        law.peace_portion(PeacePurpose::Vow, 3, false, true),
+        Some(PeacePortion::NotAccepted)
+    );
+    assert_eq!(
+        law.peace_portion(PeacePurpose::Vow, 3, false, false),
+        Some(PeacePortion::Burn)
+    );
+    assert_eq!(
+        law.peace_portion(PeacePurpose::Freewill, 1, true, true),
+        Some(PeacePortion::Burn)
+    );
+}
