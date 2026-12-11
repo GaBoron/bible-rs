@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 797 | 67.03% |
-| Old Testament (39 books) | 929 | 797 | 85.79% |
+| **The entire Bible (66 books)** | 1,189 | 798 | 67.12% |
+| Old Testament (39 books) | 929 | 798 | 85.90% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Jeremiah 52. The deeds and rewritten scroll endure as records; the earlier siege is not run again.
+The chronicle has reached Lamentations 1.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -62,13 +62,13 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Song of Solomon](src/song/)** | 8 | 8 | 100.00% |
 | **[Isaiah](src/isaiah/)** | 66 | 66 | 100.00% |
 | **[Jeremiah](src/jeremiah/)** | 52 | 52 | 100.00% |
+| **[Lamentations](src/lamentations/)** | 5 | 1 | 20.00% |
 
 <details>
-<summary>The remaining 15 books of the Old Testament</summary>
+<summary>The remaining 14 books of the Old Testament</summary>
 
 | Book | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| Lamentations | 5 | 0 | 0.00% |
 | Ezekiel | 48 | 0 | 0.00% |
 | Daniel | 12 | 0 | 0.00% |
 | Hosea | 14 | 0 | 0.00% |
