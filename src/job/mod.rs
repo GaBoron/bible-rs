@@ -39,6 +39,7 @@ mod ch35;
 mod ch36;
 mod ch37;
 mod ch38;
+mod ch39;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -307,5 +308,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The LORD answers from the whirlwind",
         verses: 41,
         run: ch38::run,
+    },
+    Chapter {
+        book: "Job",
+        number: 39,
+        title: "The wild creatures and their ways",
+        verses: 30,
+        run: ch39::run,
     },
 ];
