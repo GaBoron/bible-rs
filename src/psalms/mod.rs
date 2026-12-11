@@ -75,6 +75,7 @@ mod ch71;
 mod ch72;
 mod ch73;
 mod ch74;
+mod ch75;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -594,5 +595,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "A contemplation by Asaph.",
         verses: 23,
         run: ch74::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 75,
+        title: "For the Chief Musician. To the tune of “Do Not Destroy.” A Psalm by Asaph. A song.",
+        verses: 10,
+        run: ch75::run,
     },
 ];
