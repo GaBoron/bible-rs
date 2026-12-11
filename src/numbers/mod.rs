@@ -12,6 +12,7 @@ mod ch08;
 mod ch09;
 mod ch10;
 mod ch11;
+mod ch12;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -91,5 +92,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Moses shares the burden; quail and plague reach the camp",
         verses: 35,
         run: ch11::run,
+    },
+    Chapter {
+        book: "Numbers",
+        number: 12,
+        title: "The camp waits for Miriam during her exclusion",
+        verses: 16,
+        run: ch12::run,
     },
 ];
