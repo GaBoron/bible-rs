@@ -15,6 +15,7 @@ mod ch12;
 mod ch13;
 mod ch14;
 mod ch15;
+mod ch16;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -121,5 +122,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Now we who are strong ought to bear the weaknesses of…",
         verses: 33,
         run: ch15::run,
+    },
+    Chapter {
+        book: "Romans",
+        number: 16,
+        title: "Phoebe and the greetings",
+        verses: 25,
+        run: ch16::run,
     },
 ];
