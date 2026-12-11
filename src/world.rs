@@ -360,6 +360,7 @@ pub struct World {
     pub samuel1: crate::samuel1_state::SamuelOneState,
     pub samuel2: crate::samuel2_state::SamuelTwoState,
     pub kings1: crate::kings1_state::KingsOneState,
+    pub kings2: crate::kings2_state::KingsTwoState,
     pub eden: Eden,
     pub ark: Ark,
     pub covenants: Covenants,

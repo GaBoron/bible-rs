@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 313 | 26.32% |
-| Old Testament (39 books) | 929 | 313 | 33.69% |
+| **The entire Bible (66 books)** | 1,189 | 314 | 26.41% |
+| Old Testament (39 books) | 929 | 314 | 33.80% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached 1 Kings 22. The kingdom remains divided; the temple stands in Jerusalem and Elisha has been called.
+The chronicle has reached 2 Kings 1.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -49,13 +49,13 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[1 Samuel](src/samuel1/)** | 31 | 31 | 100.00% |
 | **[2 Samuel](src/samuel2/)** | 24 | 24 | 100.00% |
 | **[1 Kings](src/kings1/)** | 22 | 22 | 100.00% |
+| **[2 Kings](src/kings2/)** | 25 | 1 | 4.00% |
 
 <details>
-<summary>The remaining 28 books of the Old Testament</summary>
+<summary>The remaining 27 books of the Old Testament</summary>
 
 | Book | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| 2 Kings | 25 | 0 | 0.00% |
 | 1 Chronicles | 29 | 0 | 0.00% |
 | 2 Chronicles | 36 | 0 | 0.00% |
 | Ezra | 10 | 0 | 0.00% |
