@@ -72,6 +72,7 @@ mod ch68;
 mod ch69;
 mod ch70;
 mod ch71;
+mod ch72;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -570,5 +571,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "In you, LORD, I take refuge. Never let me be…",
         verses: 24,
         run: ch71::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 72,
+        title: "By Solomon.",
+        verses: 20,
+        run: ch72::run,
     },
 ];
