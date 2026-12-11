@@ -45,6 +45,7 @@ mod ch41;
 mod ch42;
 mod ch43;
 mod ch44;
+mod ch45;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -355,5 +356,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Yet listen now, Jacob my servant, and Israel, whom I have…",
         verses: 28,
         run: ch44::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 45,
+        title: "The LORD says to his anointed, to Cyrus, whose right hand…",
+        verses: 25,
+        run: ch45::run,
     },
 ];
