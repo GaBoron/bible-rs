@@ -17,6 +17,7 @@ mod ch13;
 mod ch14;
 mod ch15;
 mod ch16;
+mod ch17;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -131,5 +132,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Tirzah yields to Samaria and Ahab reigns",
         verses: 34,
         run: ch16::run,
+    },
+    Chapter {
+        book: "1 Kings",
+        number: 17,
+        title: "Elijah and the widow of Zarephath",
+        verses: 24,
+        run: ch17::run,
     },
 ];
