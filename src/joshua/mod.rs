@@ -18,6 +18,7 @@ mod ch14;
 mod ch15;
 mod ch16;
 mod ch17;
+mod ch18;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -139,5 +140,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The daughters inherit among Manasseh",
         verses: 18,
         run: ch17::run,
+    },
+    Chapter {
+        book: "Joshua",
+        number: 18,
+        title: "Shiloh and the survey of the land",
+        verses: 28,
+        run: ch18::run,
     },
 ];
