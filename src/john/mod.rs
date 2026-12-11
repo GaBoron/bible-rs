@@ -10,6 +10,7 @@ mod ch07;
 mod ch08;
 mod ch09;
 mod ch10;
+mod ch11;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -82,5 +83,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "“Most certainly, I tell you, one who doesn’t enter by the…",
         verses: 42,
         run: ch10::run,
+    },
+    Chapter {
+        book: "John",
+        number: 11,
+        title: "Lazarus is called out of the tomb",
+        verses: 57,
+        run: ch11::run,
     },
 ];
