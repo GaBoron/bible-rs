@@ -3,6 +3,7 @@ use crate::leviticus::trace_verses;
 
 mod ch01;
 mod ch02;
+mod ch03;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -19,5 +20,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "David dies and Solomon establishes his rule",
         verses: 46,
         run: ch02::run,
+    },
+    Chapter {
+        book: "1 Kings",
+        number: 3,
+        title: "Solomon asks for discernment and judges a case",
+        verses: 28,
+        run: ch03::run,
     },
 ];
