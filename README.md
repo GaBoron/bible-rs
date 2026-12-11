@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 670 | 56.35% |
-| Old Testament (39 books) | 929 | 670 | 72.12% |
+| **The entire Bible (66 books)** | 1,189 | 671 | 56.43% |
+| Old Testament (39 books) | 929 | 671 | 72.23% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Ecclesiastes 11.
+The chronicle has reached Ecclesiastes 12. The Preacher's observations keep their own voice without altering the historical ledger.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -58,7 +58,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Job](src/job/)** | 42 | 42 | 100.00% |
 | **[Psalms](src/psalms/)** | 150 | 150 | 100.00% |
 | **[Proverbs](src/proverbs/)** | 31 | 31 | 100.00% |
-| **[Ecclesiastes](src/ecclesiastes/)** | 12 | 11 | 91.67% |
+| **[Ecclesiastes](src/ecclesiastes/)** | 12 | 12 | 100.00% |
 
 <details>
 <summary>The remaining 18 books of the Old Testament</summary>
@@ -147,6 +147,7 @@ cargo run -- "Esther" 10
 cargo run -- "Job" 42
 cargo run -- "Psalms" 150
 cargo run -- "Proverbs" 31
+cargo run -- "Ecclesiastes" 12
 cargo test --locked
 ~~~
 
