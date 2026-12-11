@@ -5,6 +5,7 @@ mod ch02;
 mod ch03;
 mod ch04;
 mod ch05;
+mod ch06;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -42,5 +43,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "After these things, there was a feast of the Jews, and…",
         verses: 47,
         run: ch05::run,
+    },
+    Chapter {
+        book: "John",
+        number: 6,
+        title: "After these things, Jesus went away to the other side of…",
+        verses: 71,
+        run: ch06::run,
     },
 ];
