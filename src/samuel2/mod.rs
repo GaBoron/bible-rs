@@ -21,6 +21,7 @@ mod ch17;
 mod ch18;
 mod ch19;
 mod ch20;
+mod ch21;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -163,5 +164,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Sheba's revolt ends at Abel",
         verses: 26,
         run: ch20::run,
+    },
+    Chapter {
+        book: "2 Samuel",
+        number: 21,
+        title: "The Gibeonite oath and the burial of Saul's house",
+        verses: 22,
+        run: ch21::run,
     },
 ];
