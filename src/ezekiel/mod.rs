@@ -20,6 +20,7 @@ mod ch16;
 mod ch17;
 mod ch18;
 mod ch19;
+mod ch20;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -155,5 +156,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "“Moreover, take up a lamentation for the princes of Israel",
         verses: 14,
         run: ch19::run,
+    },
+    Chapter {
+        book: "Ezekiel",
+        number: 20,
+        title: "In the seventh year, in the fifth month, the tenth day…",
+        verses: 49,
+        run: ch20::run,
     },
 ];
