@@ -20,6 +20,7 @@ mod ch17;
 mod ch18;
 mod ch19;
 mod ch20;
+mod ch21;
 pub mod state;
 
 /// Preserve the speech of the lawgiver while running distinct state transitions.
@@ -172,5 +173,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Sanctions and renewed distinctions for Israel",
         verses: 27,
         run: ch20::run,
+    },
+    Chapter {
+        book: "Leviticus",
+        number: 21,
+        title: "The priests' holy food and access to the altar are distinct",
+        verses: 24,
+        run: ch21::run,
     },
 ];
