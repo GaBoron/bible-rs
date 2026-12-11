@@ -19,6 +19,7 @@ mod ch15;
 mod ch16;
 mod ch17;
 mod ch18;
+mod ch19;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -147,5 +148,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Shiloh and the survey of the land",
         verses: 28,
         run: ch18::run,
+    },
+    Chapter {
+        book: "Joshua",
+        number: 19,
+        title: "The lots are completed",
+        verses: 51,
+        run: ch19::run,
     },
 ];
