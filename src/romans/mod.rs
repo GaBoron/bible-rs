@@ -13,6 +13,7 @@ mod ch10;
 mod ch11;
 mod ch12;
 mod ch13;
+mod ch14;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -105,5 +106,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Let every soul be in subjection to the higher authorities, for…",
         verses: 14,
         run: ch13::run,
+    },
+    Chapter {
+        book: "Romans",
+        number: 14,
+        title: "Now accept one who is weak in faith, but not for…",
+        verses: 26,
+        run: ch14::run,
     },
 ];
