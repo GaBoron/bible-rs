@@ -51,6 +51,7 @@ mod ch133;
 mod ch134;
 mod ch135;
 mod ch136;
+mod ch137;
 mod ch14;
 mod ch15;
 mod ch16;
@@ -1090,5 +1091,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Give thanks to the LORD, for he is good, for…",
         verses: 26,
         run: ch136::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 137,
+        title: "By the rivers of Babylon, there we sat down. Yes…",
+        verses: 9,
+        run: ch137::run,
     },
 ];
