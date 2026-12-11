@@ -13,6 +13,7 @@ mod ch09;
 mod ch10;
 mod ch100;
 mod ch101;
+mod ch102;
 mod ch11;
 mod ch12;
 mod ch13;
@@ -810,5 +811,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "A Psalm by David.",
         verses: 8,
         run: ch101::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 102,
+        title: "A Prayer of the afflicted, when he is overwhelmed and pours out his complaint before the LORD.",
+        verses: 28,
+        run: ch102::run,
     },
 ];
