@@ -6,6 +6,7 @@ mod ch02;
 mod ch03;
 mod ch04;
 mod ch05;
+mod ch06;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -43,5 +44,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "“Listen to this, you priests! Listen, house of Israel, and give…",
         verses: 15,
         run: ch05::run,
+    },
+    Chapter {
+        book: "Hosea",
+        number: 6,
+        title: "“Come! Let’s return to the LORD; for he has torn us…",
+        verses: 11,
+        run: ch06::run,
     },
 ];
