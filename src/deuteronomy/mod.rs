@@ -31,6 +31,7 @@ mod ch27;
 mod ch28;
 mod ch29;
 mod ch30;
+mod ch31;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -243,5 +244,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The choice of life and the promise of return",
         verses: 20,
         run: ch30::run,
+    },
+    Chapter {
+        book: "Deuteronomy",
+        number: 31,
+        title: "The law and the song are entrusted; Joshua is charged",
+        verses: 30,
+        run: ch31::run,
     },
 ];
