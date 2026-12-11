@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 910 | 76.53% |
-| Old Testament (39 books) | 929 | 910 | 97.95% |
+| **The entire Bible (66 books)** | 1,189 | 911 | 76.62% |
+| Old Testament (39 books) | 929 | 911 | 98.06% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Haggai 1.
+The chronicle has reached Haggai 2. The work remembered here is the same rebuilding already recorded in Ezra.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -74,7 +74,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Nahum](src/nahum/)** | 3 | 3 | 100.00% |
 | **[Habakkuk](src/habakkuk/)** | 3 | 3 | 100.00% |
 | **[Zephaniah](src/zephaniah/)** | 3 | 3 | 100.00% |
-| **[Haggai](src/haggai/)** | 2 | 1 | 50.00% |
+| **[Haggai](src/haggai/)** | 2 | 2 | 100.00% |
 
 <details>
 <summary>The remaining 2 books of the Old Testament</summary>
@@ -163,6 +163,7 @@ cargo run -- "Micah" 7
 cargo run -- "Nahum" 3
 cargo run -- "Habakkuk" 3
 cargo run -- "Zephaniah" 3
+cargo run -- "Haggai" 2
 cargo test --locked
 ~~~
 
