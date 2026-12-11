@@ -10,6 +10,7 @@ mod ch06;
 mod ch07;
 mod ch08;
 mod ch09;
+mod ch10;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -75,5 +76,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The days of Purim are established",
         verses: 32,
         run: ch09::run,
+    },
+    Chapter {
+        book: "Esther",
+        number: 10,
+        title: "Mordecai is second to Ahasuerus",
+        verses: 3,
+        run: ch10::run,
     },
 ];

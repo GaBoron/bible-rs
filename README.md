@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 435 | 36.59% |
-| Old Testament (39 books) | 929 | 435 | 46.82% |
+| **The entire Bible (66 books)** | 1,189 | 436 | 36.67% |
+| Old Testament (39 books) | 929 | 436 | 46.93% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Esther 9.
+The chronicle has reached Esther 10. Purim is established in the court account, without undoing the rebuilding of Jerusalem.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -54,7 +54,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[2 Chronicles](src/chronicles2/)** | 36 | 36 | 100.00% |
 | **[Ezra](src/ezra/)** | 10 | 10 | 100.00% |
 | **[Nehemiah](src/nehemiah/)** | 13 | 13 | 100.00% |
-| **[Esther](src/esther/)** | 10 | 9 | 90.00% |
+| **[Esther](src/esther/)** | 10 | 10 | 100.00% |
 
 <details>
 <summary>The remaining 22 books of the Old Testament</summary>
@@ -143,6 +143,7 @@ cargo run -- "1 Chronicles" 29
 cargo run -- "2 Chronicles" 36
 cargo run -- "Ezra" 10
 cargo run -- "Nehemiah" 13
+cargo run -- "Esther" 10
 cargo test --locked
 ~~~
 
