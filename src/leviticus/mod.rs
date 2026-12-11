@@ -31,8 +31,8 @@ pub mod state;
 
 /// Preserve the speech of the lawgiver while running distinct state transitions.
 /// Each line is indexed by its original verse; it is not parsed as an instruction.
-pub(crate) fn trace_verses(source: &str, t: &mut Trace, mut act: impl FnMut(u16)) {
-    for (index, line) in source.lines().enumerate() {
+pub(crate) fn trace_verses(source: &[&str], t: &mut Trace, mut act: impl FnMut(u16)) {
+    for (index, line) in source.iter().copied().enumerate() {
         let verse = (index + 1) as u16;
         act(verse);
         t.note(verse, line);

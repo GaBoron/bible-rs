@@ -153,6 +153,6 @@ The source is the public-domain English [World English Bible (`engwebp`)](https:
 97241a139e4ef0f0e8e544b28eb56e2cf2f3ccfdb7f40856851eb333e5065c1a
 ~~~
 
-This is a software adaptation, not a new translation or a physical simulation. The trace preserves the verse numbers and leaves source footnotes out of the narrative. Leviticus and Numbers retain much of the original English wording of the laws and recasts selected narrative verses; state transitions run independently of that prose.
+This is a software adaptation, not a new translation or a physical simulation. The trace preserves the verse numbers and leaves source footnotes out of the narrative. Leviticus and Numbers retain much of the original English wording of the laws and recast selected narrative verses. Every verse lives in Rust source, including the verses whose only duty is to be read. The compiler shall have the whole text. State transitions run independently of the wording.
 
 And there was evening, and there was morning. And then came the next commit.

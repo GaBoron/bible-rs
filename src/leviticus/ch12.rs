@@ -2,7 +2,7 @@ use super::trace_verses;
 use crate::{Trace, World};
 
 pub fn run(w: &mut World, t: &mut Trace) {
-    trace_verses(include_str!("ch12.txt"), t, |verse| match verse {
+    trace_verses(VERSES, t, |verse| match verse {
         5 => {
             // Keep the two periods separate: first ritual uncleanness, then purification.
             w.leviticus.postpartum_days = Some([(7, 33), (14, 66)]);
@@ -10,3 +10,15 @@ pub fn run(w: &mut World, t: &mut Trace) {
         _ => {}
     });
 }
+
+// Source verse order; state transitions remain indexed in run().
+const VERSES: &[&str] = &[
+    "The LORD spoke to Moses, saying,",
+    "“Speak to the children of Israel, saying, ‘If a woman conceives, and bears a male child, then she shall be unclean seven days; as in the days of her monthly period she shall be unclean.",
+    "In the eighth day the flesh of his foreskin shall be circumcised.",
+    "She shall continue in the blood of purification thirty-three days. She shall not touch any holy thing, nor come into the sanctuary, until the days of her purifying are completed.",
+    "But if she bears a female child, then she shall be unclean two weeks, as in her period; and she shall continue in the blood of purification sixty-six days.",
+    "“‘When the days of her purification are completed for a son or for a daughter, she shall bring to the priest at the door of the Tent of Meeting, a year old lamb for a burnt offering, and a young pigeon or a turtledove, for a sin offering.",
+    "He shall offer it before the LORD, and make atonement for her; then she shall be cleansed from the fountain of her blood.",
+    "If she cannot afford a lamb, then she shall take two turtledoves or two young pigeons: the one for a burnt offering, and the other for a sin offering. The priest shall make atonement for her, and she shall be clean.’”",
+];
