@@ -90,6 +90,7 @@ mod ch86;
 mod ch87;
 mod ch88;
 mod ch89;
+mod ch90;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -714,5 +715,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "A contemplation by Ethan, the Ezrahite.",
         verses: 52,
         run: ch89::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 90,
+        title: "A Prayer by Moses, the man of God.",
+        verses: 17,
+        run: ch90::run,
     },
 ];
