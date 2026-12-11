@@ -4,6 +4,7 @@ use crate::leviticus::trace_verses;
 mod ch01;
 mod ch02;
 mod ch03;
+mod ch04;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -27,5 +28,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "“They say, ‘If a man puts away his wife, and she…",
         verses: 25,
         run: ch03::run,
+    },
+    Chapter {
+        book: "Jeremiah",
+        number: 4,
+        title: "“If you will return, Israel,” says the LORD, “if you will…",
+        verses: 31,
+        run: ch04::run,
     },
 ];
