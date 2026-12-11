@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 928 | 78.05% |
-| Old Testament (39 books) | 929 | 928 | 99.89% |
+| **The entire Bible (66 books)** | 1,189 | 929 | 78.13% |
+| Old Testament (39 books) | 929 | 929 | 100.00% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Malachi 3.
+The chronicle has reached Malachi 4. The oracle is preserved as speech, not a claim that its promised events have already happened.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -76,7 +76,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Zephaniah](src/zephaniah/)** | 3 | 3 | 100.00% |
 | **[Haggai](src/haggai/)** | 2 | 2 | 100.00% |
 | **[Zechariah](src/zechariah/)** | 14 | 14 | 100.00% |
-| **[Malachi](src/malachi/)** | 4 | 3 | 75.00% |
+| **[Malachi](src/malachi/)** | 4 | 4 | 100.00% |
 
 <details>
 <summary>The 27 books of the New Testament</summary>
@@ -157,6 +157,7 @@ cargo run -- "Habakkuk" 3
 cargo run -- "Zephaniah" 3
 cargo run -- "Haggai" 2
 cargo run -- "Zechariah" 14
+cargo run -- "Malachi" 4
 cargo test --locked
 ~~~
 
