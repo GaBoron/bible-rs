@@ -6,6 +6,7 @@ mod ch02;
 mod ch03;
 mod ch04;
 mod ch05;
+mod ch06;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -43,5 +44,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The tribes east of the Jordan",
         verses: 26,
         run: ch05::run,
+    },
+    Chapter {
+        book: "1 Chronicles",
+        number: 6,
+        title: "The houses and towns of Levi",
+        verses: 81,
+        run: ch06::run,
     },
 ];
