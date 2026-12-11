@@ -35,6 +35,7 @@ mod ch31;
 mod ch32;
 mod ch33;
 mod ch34;
+mod ch35;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -274,5 +275,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "By David; when he pretended to be insane before Abimelech, who drove him away, and he departed.",
         verses: 22,
         run: ch34::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 35,
+        title: "By David.",
+        verses: 28,
+        run: ch35::run,
     },
 ];
