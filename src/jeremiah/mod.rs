@@ -48,6 +48,7 @@ mod ch44;
 mod ch45;
 mod ch46;
 mod ch47;
+mod ch48;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -379,5 +380,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The LORD’s word that came to Jeremiah the prophet concerning the…",
         verses: 7,
         run: ch47::run,
+    },
+    Chapter {
+        book: "Jeremiah",
+        number: 48,
+        title: "Of Moab. The LORD of Armies, the God of Israel, says…",
+        verses: 47,
+        run: ch48::run,
     },
 ];
