@@ -13,6 +13,7 @@ mod ch10;
 mod ch11;
 mod ch12;
 mod ch13;
+mod ch14;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -106,5 +107,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "As he went out of the temple, one of his disciples…",
         verses: 37,
         run: ch13::run,
+    },
+    Chapter {
+        book: "Mark",
+        number: 14,
+        title: "The supper and the arrest",
+        verses: 72,
+        run: ch14::run,
     },
 ];
