@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 879 | 73.93% |
-| Old Testament (39 books) | 929 | 879 | 94.62% |
+| **The entire Bible (66 books)** | 1,189 | 880 | 74.01% |
+| Old Testament (39 books) | 929 | 880 | 94.73% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Joel 3. The oracle is preserved as speech, not a claim that its promised events have already happened.
+The chronicle has reached Amos 1.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -67,13 +67,13 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Daniel](src/daniel/)** | 12 | 12 | 100.00% |
 | **[Hosea](src/hosea/)** | 14 | 14 | 100.00% |
 | **[Joel](src/joel/)** | 3 | 3 | 100.00% |
+| **[Amos](src/amos/)** | 9 | 1 | 11.11% |
 
 <details>
-<summary>The remaining 10 books of the Old Testament</summary>
+<summary>The remaining 9 books of the Old Testament</summary>
 
 | Book | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| Amos | 9 | 0 | 0.00% |
 | Obadiah | 1 | 0 | 0.00% |
 | Jonah | 4 | 0 | 0.00% |
 | Micah | 7 | 0 | 0.00% |

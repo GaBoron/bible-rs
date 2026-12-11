@@ -41,6 +41,8 @@ mod daniel;
 pub use daniel::state as daniel_state;
 mod hosea;
 pub use hosea::state as hosea_state;
+mod amos;
+pub use amos::state as amos_state;
 mod exodus;
 mod genesis;
 mod joel;
@@ -124,7 +126,8 @@ const CHAPTER_COUNT: usize = genesis::CHAPTERS.len()
     + ezekiel::CHAPTERS.len()
     + daniel::CHAPTERS.len()
     + hosea::CHAPTERS.len()
-    + joel::CHAPTERS.len();
+    + joel::CHAPTERS.len()
+    + amos::CHAPTERS.len();
 pub static CHAPTERS: &[Chapter] = &{
     let mut chapters = [genesis::CHAPTERS[0]; CHAPTER_COUNT];
     let mut i = 0;
@@ -643,6 +646,40 @@ pub static CHAPTERS: &[Chapter] = &{
             + count_hosea
             + count_joel] = joel::CHAPTERS[count_joel];
         count_joel += 1;
+    }
+    let mut count_amos = 0;
+    while count_amos < amos::CHAPTERS.len() {
+        chapters[i
+            + j
+            + k
+            + l
+            + m
+            + count_joshua
+            + count_judges
+            + count_ruth
+            + count_samuel1
+            + count_samuel2
+            + count_kings1
+            + count_kings2
+            + count_chronicles1
+            + count_chronicles2
+            + count_ezra
+            + count_nehemiah
+            + count_esther
+            + count_job
+            + count_psalms
+            + count_proverbs
+            + count_ecclesiastes
+            + count_song
+            + count_isaiah
+            + count_jeremiah
+            + count_lamentations
+            + count_ezekiel
+            + count_daniel
+            + count_hosea
+            + count_joel
+            + count_amos] = amos::CHAPTERS[count_amos];
+        count_amos += 1;
     }
     chapters
 };
