@@ -11,13 +11,14 @@ pub fn run(w: &mut World, t: &mut Trace) {
                 .all(|id| w.person(id).is_some_and(|p| p.life == Life::Dead));
         }
         29 => {
-            // This is an annual ordinance; Aaron does not perform it here.
+            // This clause prescribes the schedule; the closing verse reports obedience.
             w.leviticus.atonement = Some(AtonementRule {
                 month: 7,
                 day: 10,
                 incense_required_within_veil: true,
             });
         }
+        34 => w.leviticus.atonement_command_carried_out_reported = true,
         _ => {}
     });
 }
@@ -57,5 +58,5 @@ const VERSES: &[&str] = &[
     "It is a Sabbath of solemn rest to you, and you shall afflict your souls. It is a statute forever.",
     "The priest, who is anointed and who is consecrated to be priest in his father’s place, shall make the atonement, and shall put on the linen garments, even the holy garments.",
     "Then he shall make atonement for the Holy Sanctuary; and he shall make atonement for the Tent of Meeting and for the altar; and he shall make atonement for the priests and for all the people of the assembly.",
-    "“This shall be an everlasting statute for you, to make atonement for the children of Israel once in the year because of all their sins.”",
+    "“This shall be an everlasting statute for you, to make atonement for the children of Israel once in the year because of all their sins.” It was done as the LORD commanded Moses.",
 ];

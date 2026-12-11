@@ -49,5 +49,7 @@ The initial audit found all 66 books, 1,189 chapters and 31,103 verse positions.
 There were no numbering or ordering differences. The text comparison found
 2,825 differences: 2,746 in the Genesis/Exodus adaptation and 79 in
 Leviticus/Numbers. Restoring Numbers 7 removed 25 of those differences,
-leaving 54 in those two books. This does not certify
-the historical model or the coverage of literary structure.
+leaving 54 in those two books. The subsequent source reconciliation restores
+all 54, including the end of Leviticus 16:34 and the named leader in Numbers
+1:5. The remaining text differences belong to the Genesis/Exodus adaptation.
+This comparison does not certify the historical model or literary coverage.

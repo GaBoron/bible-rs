@@ -51,10 +51,10 @@ pub fn run(w: &mut World, t: &mut Trace) {
 // Source verse order; state transitions remain indexed in run().
 const VERSES: &[&str] = &[
     "Nadab and Abihu, the sons of Aaron, each took his censer, and put fire in it, and laid incense on it, and offered strange fire before the LORD, which he had not commanded them.",
-    "Fire comes forth from before the LORD. Nadab and Abihu die before him.",
-    "Moses tells Aaron that the LORD will show himself holy among those who approach him and glorious before the people. Aaron holds his peace.",
+    "Fire came out from before the LORD, and devoured them, and they died before the LORD.",
+    "Then Moses said to Aaron, “This is what the LORD spoke of, saying, ‘I will show myself holy to those who come near me, and before all the people I will be glorified.’” Aaron held his peace.",
     "Moses called Mishael and Elzaphan, the sons of Uzziel the uncle of Aaron, and said to them, “Draw near, carry your brothers from before the sanctuary out of the camp.”",
-    "Mishael and Elzaphan carry their relatives, still in their tunics, beyond the camp.",
+    "So they came near, and carried them in their tunics out of the camp, as Moses had said.",
     "Moses said to Aaron, and to Eleazar and to Ithamar, his sons, “Don’t let the hair of your heads go loose, and don’t tear your clothes, so that you don’t die, and so that he will not be angry with all the congregation; but let your brothers, the whole house of Israel, bewail the burning which the LORD has kindled.",
     "You shall not go out from the door of the Tent of Meeting, lest you die; for the anointing oil of the LORD is on you.” They did according to the word of Moses.",
     "Then the LORD said to Aaron,",
@@ -69,5 +69,5 @@ const VERSES: &[&str] = &[
     "“Why haven’t you eaten the sin offering in the place of the sanctuary, since it is most holy, and he has given it to you to bear the iniquity of the congregation, to make atonement for them before the LORD?",
     "Behold, its blood was not brought into the inner part of the sanctuary. You certainly should have eaten it in the sanctuary, as I commanded.”",
     "Aaron spoke to Moses, “Behold, today they have offered their sin offering and their burnt offering before the LORD; and such things as these have happened to me. If I had eaten the sin offering today, would it have been pleasing in the LORD’s sight?”",
-    "Moses hears Aaron's answer and accepts it.",
+    "When Moses heard that, it was pleasing in his sight.",
 ];

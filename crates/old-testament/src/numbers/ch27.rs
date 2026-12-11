@@ -56,5 +56,5 @@ const VERSES: &[&str] = &[
     "You shall give authority to him, that all the congregation of the children of Israel may obey.",
     "He shall stand before Eleazar the priest, who shall inquire for him by the judgment of the Urim before the LORD. At his word they shall go out, and at his word they shall come in, both he and all the children of Israel with him, even all the congregation.”",
     "Moses did as the LORD commanded him. He took Joshua, and set him before Eleazar the priest and before all the congregation.",
-    "Moses lays his hands on Joshua and commissions him before Eleazar and the congregation.",
+    "He laid his hands on him and commissioned him, as the LORD spoke by Moses.",
 ];

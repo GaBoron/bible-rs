@@ -72,5 +72,5 @@ const VERSES: &[&str] = &[
     "This is the law for any plague of leprosy, and for an itch,",
     "and for the destructive mildew of a garment, and for a house,",
     "and for a swelling, and for a scab, and for a bright spot;",
-    "to teach when it is unclean, and when it is clean.",
+    "to teach when it is unclean, and when it is clean. This is the law of leprosy.",
 ];

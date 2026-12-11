@@ -43,5 +43,5 @@ const VERSES: &[&str] = &[
     "Nevertheless Kain shall be wasted, until Asshur carries you away captive.”",
     "He took up his parable, and said, “Alas, who shall live when God does this?",
     "But ships shall come from the coast of Kittim. They shall afflict Asshur, and shall afflict Eber. He also shall come to destruction.”",
-    "The oracles end; Balaam and Balak depart separately.",
+    "Balaam rose up, and went and returned to his place; and Balak also went his way.",
 ];

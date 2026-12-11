@@ -21,7 +21,7 @@ const VERSES: &[&str] = &[
     "“Let the children of Israel keep the Passover in its appointed season.",
     "On the fourteenth day of this month, at evening, you shall keep it in its appointed season. You shall keep it according to all its statutes and according to all its ordinances.”",
     "Moses told the children of Israel that they should keep the Passover.",
-    "At evening on the first month's fourteenth day, Israel observes the Passover in Sinai.",
+    "They kept the Passover in the first month, on the fourteenth day of the month at evening, in the wilderness of Sinai. According to all that the LORD commanded Moses, so the children of Israel did.",
     "There were certain men who were unclean because of the dead body of a man, so that they could not keep the Passover on that day, and they came before Moses and Aaron on that day.",
     "Those men said to him, “We are unclean because of the dead body of a man. Why are we kept back, that we may not offer the offering of the LORD in its appointed season among the children of Israel?”",
     "Moses answered them, “Wait, that I may hear what the LORD will command concerning you.”",

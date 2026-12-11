@@ -49,7 +49,7 @@ const VERSES: &[&str] = &[
     "Moses said to Korah, “You and all your company go before the LORD, you, and they, and Aaron, tomorrow.",
     "Each man take his censer and put incense on it, and each man bring before the LORD his censer, two hundred fifty censers; you also, and Aaron, each with his censer.”",
     "They each took his censer, and put fire in it, and laid incense on it, and stood at the door of the Tent of Meeting with Moses and Aaron.",
-    "Korah assembled all the congregation opposite them to the door of the Tent of Meeting.",
+    "Korah assembled all the congregation opposite them to the door of the Tent of Meeting. The LORD’s glory appeared to all the congregation.",
     "The LORD spoke to Moses and to Aaron, saying,",
     "“Separate yourselves from among this congregation, that I may consume them in a moment!”",
     "They fell on their faces, and said, “God, the God of the spirits of all flesh, shall one man sin, and will you be angry with all the congregation?”",
@@ -78,7 +78,7 @@ const VERSES: &[&str] = &[
     "“Get away from among this congregation, that I may consume them in a moment!” They fell on their faces.",
     "Moses said to Aaron, “Take your censer, put fire from the altar in it, lay incense on it, carry it quickly to the congregation, and make atonement for them; for wrath has gone out from the LORD! The plague has begun.”",
     "Aaron did as Moses said, and ran into the middle of the assembly. The plague had already begun among the people. He put on the incense, and made atonement for the people.",
-    "Aaron stands between the dead and the living, and the plague stops.",
+    "He stood between the dead and the living; and the plague was stayed.",
     "Now those who died by the plague were fourteen thousand seven hundred, in addition to those who died about the matter of Korah.",
     "Aaron returned to Moses to the door of the Tent of Meeting, and the plague was stopped.",
 ];

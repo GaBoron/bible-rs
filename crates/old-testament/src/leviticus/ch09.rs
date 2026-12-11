@@ -57,7 +57,7 @@ pub fn run(w: &mut World, t: &mut Trace) {
 
 // Source verse order; state transitions remain indexed in run().
 const VERSES: &[&str] = &[
-    "On the eighth day, Moses summons Aaron, his sons and Israel's elders.",
+    "On the eighth day, Moses called Aaron and his sons, and the elders of Israel;",
     "and he said to Aaron, “Take a calf from the herd for a sin offering, and a ram for a burnt offering, without defect, and offer them before the LORD.",
     "You shall speak to the children of Israel, saying, ‘Take a male goat for a sin offering; and a calf and a lamb, both a year old, without defect, for a burnt offering;",
     "and a bull and a ram for peace offerings, to sacrifice before the LORD; and a meal offering mixed with oil: for today the LORD appears to you.’”",
@@ -79,6 +79,6 @@ const VERSES: &[&str] = &[
     "and they put the fat upon the breasts, and he burned the fat on the altar.",
     "Aaron waved the breasts and the right thigh for a wave offering before the LORD, as Moses commanded.",
     "Aaron lifted up his hands toward the people, and blessed them; and he came down from offering the sin offering, and the burnt offering, and the peace offerings.",
-    "Moses and Aaron enter and leave the Tent. They bless the people together, and the LORD's glory appears to the whole assembly.",
-    "Fire from before the LORD consumes the offering and fat on the altar. The people see it, shout and fall on their faces.",
+    "Moses and Aaron went into the Tent of Meeting, and came out, and blessed the people; and the LORD’s glory appeared to all the people.",
+    "Fire came out from before the LORD, and consumed the burnt offering and the fat upon the altar. When all the people saw it, they shouted, and fell on their faces.",
 ];

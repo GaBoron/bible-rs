@@ -65,3 +65,26 @@ fn ruth_keeps_the_law_and_boazs_extra_permission_distinct() {
         [HarvestSeason::Barley, HarvestSeason::Wheat]
     );
 }
+
+#[test]
+fn atonement_prescription_and_reported_obedience_are_both_retained() {
+    let prior = chapter("Leviticus", 15).unwrap().execute().world;
+    assert!(!prior.leviticus.atonement_command_carried_out_reported);
+    let atonement = chapter("Leviticus", 16).unwrap().execute();
+    assert!(
+        atonement
+            .world
+            .leviticus
+            .atonement_command_carried_out_reported
+    );
+    assert_eq!(atonement.world.leviticus.atonement.unwrap().day, 10);
+    assert!(
+        atonement
+            .trace
+            .entries()
+            .last()
+            .unwrap()
+            .line
+            .ends_with("It was done as the LORD commanded Moses.")
+    );
+}

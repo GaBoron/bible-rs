@@ -75,8 +75,8 @@ const VERSES: &[&str] = &[
     "Every Sabbath day he shall set it in order before the LORD continually. It is an everlasting covenant on the behalf of the children of Israel.",
     "It shall be for Aaron and his sons. They shall eat it in a holy place; for it is most holy to him of the offerings of the LORD made by fire by a perpetual statute.”",
     "The son of an Israelite woman, whose father was an Egyptian, went out among the children of Israel; and the son of the Israelite woman and a man of Israel strove together in the camp.",
-    "The man curses the Name and is brought to Moses. His mother is Shelomith, daughter of Dibri, of the tribe of Dan.",
-    "They hold Shelomith's son in custody and wait for the LORD's judgment.",
+    "The son of the Israelite woman blasphemed the Name, and cursed; and they brought him to Moses. His mother’s name was Shelomith, the daughter of Dibri, of the tribe of Dan.",
+    "They put him in custody until the LORD’s will should be declared to them.",
     "The LORD spoke to Moses, saying,",
     "“Bring him who cursed out of the camp; and let all who heard him lay their hands on his head, and let all the congregation stone him.",
     "You shall speak to the children of Israel, saying, ‘Whoever curses his God shall bear his sin.",
@@ -87,5 +87,5 @@ const VERSES: &[&str] = &[
     "fracture for fracture, eye for eye, tooth for tooth. It shall be done to him as he has injured someone.",
     "He who kills an animal shall make it good; and he who kills a man shall be put to death.",
     "You shall have one kind of law for the foreigner as well as the native-born; for I am the LORD your God.’”",
-    "Moses conveys the judgment; the people take the man outside the camp and carry out the sentence by stoning.",
+    "Moses spoke to the children of Israel; and they brought him who had cursed out of the camp, and stoned him with stones. The children of Israel did as the LORD commanded Moses.",
 ];

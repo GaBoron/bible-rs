@@ -46,7 +46,7 @@ pub fn run(w: &mut World, t: &mut Trace) {
 
 // Source verse order; state transitions remain indexed in run().
 const VERSES: &[&str] = &[
-    "In the first month the congregation comes to Kadesh in the wilderness of Zin. Miriam dies there, and there she is buried.",
+    "The children of Israel, even the whole congregation, came into the wilderness of Zin in the first month. The people stayed in Kadesh. Miriam died there, and was buried there.",
     "There was no water for the congregation; and they assembled themselves together against Moses and against Aaron.",
     "The people quarreled with Moses, and spoke, saying, “We wish that we had died when our brothers died before the LORD!",
     "Why have you brought the LORD’s assembly into this wilderness, that we should die there, we and our animals?",
@@ -59,7 +59,7 @@ const VERSES: &[&str] = &[
     "Moses lifted up his hand, and struck the rock with his rod twice, and water came out abundantly. The congregation and their livestock drank.",
     "The LORD said to Moses and Aaron, “Because you didn’t believe in me, to sanctify me in the eyes of the children of Israel, therefore you shall not bring this assembly into the land which I have given them.”",
     "These are the waters of Meribah; because the children of Israel strove with the LORD, and he was sanctified in them.",
-    "Moses sent messengers from Kadesh to the king of Edom, saying:",
+    "Moses sent messengers from Kadesh to the king of Edom, saying: “Your brother Israel says: You know all the travail that has happened to us;",
     "how our fathers went down into Egypt, and we lived in Egypt a long time. The Egyptians mistreated us and our fathers.",
     "When we cried to the LORD, he heard our voice, sent an angel, and brought us out of Egypt. Behold, we are in Kadesh, a city in the edge of your border.",
     "“Please let us pass through your land. We will not pass through field or through vineyard, neither will we drink from the water of the wells. We will go along the king’s highway. We will not turn away to the right hand nor to the left, until we have passed your border.”",
@@ -73,6 +73,6 @@ const VERSES: &[&str] = &[
     "Take Aaron and Eleazar his son, and bring them up to Mount Hor;",
     "and strip Aaron of his garments, and put them on Eleazar his son. Aaron shall be gathered, and shall die there.”",
     "Moses did as the LORD commanded. They went up onto Mount Hor in the sight of all the congregation.",
-    "Moses puts Aaron's garments on Eleazar. Aaron dies on the summit; Moses and Eleazar descend.",
+    "Moses stripped Aaron of his garments, and put them on Eleazar his son. Aaron died there on the top of the mountain, and Moses and Eleazar came down from the mountain.",
     "When all the congregation saw that Aaron was dead, they wept for Aaron thirty days, even all the house of Israel.",
 ];

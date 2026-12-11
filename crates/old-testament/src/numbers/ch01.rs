@@ -7,6 +7,32 @@ pub fn run(w: &mut World, t: &mut Trace) {
         1 => {
             w.numbers.census_date = Some((2, 2, 1));
         }
+        16 => {
+            // Express the named census leaders and paternal relations, not twelve new
+            // people from a bare count. Deuel is this passage's form of the name.
+            for (tribe, name, father) in [
+                ("Reuben", "Elizur", "Shedeur"),
+                ("Simeon", "Shelumiel", "Zurishaddai"),
+                ("Judah", "Nahshon", "Amminadab"),
+                ("Issachar", "Nethanel", "Zuar"),
+                ("Zebulun", "Eliab", "Helon"),
+                ("Ephraim", "Elishama", "Ammihud"),
+                ("Manasseh", "Gamaliel", "Pedahzur"),
+                ("Benjamin", "Abidan", "Gideoni"),
+                ("Dan", "Ahiezer", "Ammishaddai"),
+                ("Asher", "Pagiel", "Ochran"),
+                ("Gad", "Eliasaph", "Deuel"),
+                ("Naphtali", "Ahira", "Enan"),
+            ] {
+                w.record(father, father);
+                w.parentage(father, name, name);
+                // They are named as living participants, not narrated as being born.
+                if w.person_mut(name).life == crate::Life::Unstated {
+                    w.person_mut(name).life = crate::Life::Alive;
+                }
+                w.numbers.sinai_census_heads.insert(tribe, name);
+            }
+        }
         46 => {
             w.numbers.sinai_enrollment = Some(Census::new(
                 20,
@@ -37,11 +63,11 @@ pub fn run(w: &mut World, t: &mut Trace) {
 
 // Source verse order; state transitions remain indexed in run().
 const VERSES: &[&str] = &[
-    "At the Tent of Meeting in Sinai, on year two, month two, day one, the LORD opens a new census.",
+    "The LORD spoke to Moses in the wilderness of Sinai, in the Tent of Meeting, on the first day of the second month, in the second year after they had come out of the land of Egypt, saying,",
     "“Take a census of all the congregation of the children of Israel, by their families, by their fathers’ houses, according to the number of the names, every male, one by one,",
     "from twenty years old and upward, all who are able to go out to war in Israel. You and Aaron shall count them by their divisions.",
     "With you there shall be a man of every tribe, each one head of his fathers’ house.",
-    "These are the names of the men who shall stand with you:",
+    "These are the names of the men who shall stand with you: Of Reuben: Elizur the son of Shedeur.",
     "Of Simeon: Shelumiel the son of Zurishaddai.",
     "Of Judah: Nahshon the son of Amminadab.",
     "Of Issachar: Nethanel the son of Zuar.",

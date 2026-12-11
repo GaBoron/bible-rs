@@ -9,10 +9,34 @@ fn world(book: &str, chapter: u16) -> World {
 }
 
 #[test]
-fn first_census_is_an_enrollment_not_new_people_or_a_second_tabernacle() {
+fn first_census_does_not_invent_unnamed_people_or_a_second_tabernacle() {
     let before = world("Leviticus", 27);
     let after = world("Numbers", 1);
-    assert_eq!(before.people(), after.people());
+    let heads = &after.numbers.sinai_census_heads;
+    assert_eq!(heads.len(), 12);
+    let named_participants: std::collections::BTreeSet<_> = heads
+        .values()
+        .flat_map(|id| {
+            after
+                .person(id)
+                .unwrap()
+                .parents
+                .iter()
+                .copied()
+                .chain([*id])
+        })
+        .collect();
+    for (id, person) in before.people() {
+        if !named_participants.contains(id) {
+            assert_eq!(after.person(id), Some(person), "{id}");
+        }
+    }
+    for id in after.people().keys() {
+        assert!(
+            before.person(id).is_some() || named_participants.contains(id),
+            "{id}"
+        );
+    }
     assert_eq!(before.buildings, after.buildings);
     assert_eq!(before.leviticus, after.leviticus);
     let census = after.numbers.sinai_enrollment.unwrap();
@@ -271,4 +295,15 @@ fn dedication_tallies_the_gifts_and_preserves_the_separate_reported_total() {
         state.dedication_reported_totals.unwrap().silver_shekels,
         2400
     );
+}
+
+#[test]
+fn the_named_census_head_and_donor_share_an_identity() {
+    let census = world("Numbers", 1);
+    let id = census.numbers.sinai_census_heads["Reuben"];
+    assert_eq!(id, "Elizur");
+    assert!(census.person(id).unwrap().parents.contains("Shedeur"));
+    let dedication = world("Numbers", 7);
+    assert_eq!(dedication.numbers.dedication_gifts[3].prince, id);
+    assert_eq!(dedication.person(id), census.person(id));
 }

@@ -27,7 +27,7 @@ pub fn run(w: &mut World, t: &mut Trace) {
 const VERSES: &[&str] = &[
     "Balaam said to Balak, “Build here seven altars for me, and prepare here seven bulls and seven rams for me.”",
     "Balak did as Balaam had spoken; and Balak and Balaam offered on every altar a bull and a ram.",
-    "Balaam said to Balak, “Stand by your burnt offering, and I will go. Perhaps the LORD will come to meet me. Whatever he shows me I will tell you.”",
+    "Balaam said to Balak, “Stand by your burnt offering, and I will go. Perhaps the LORD will come to meet me. Whatever he shows me I will tell you.” He went to a bare height.",
     "God met Balaam, and he said to him, “I have prepared the seven altars, and I have offered up a bull and a ram on every altar.”",
     "The LORD put a word in Balaam’s mouth, and said, “Return to Balak, and thus you shall speak.”",
     "He returned to him, and behold, he was standing by his burnt offering, he, and all the princes of Moab.",

@@ -60,5 +60,5 @@ const VERSES: &[&str] = &[
     "“All who were counted of the camp of Dan were one hundred fifty-seven thousand six hundred. They shall set out last by their standards.”",
     "These are those who were counted of the children of Israel by their fathers’ houses. All who were counted of the camps according to their armies were six hundred three thousand five hundred fifty.",
     "But the Levites were not counted among the children of Israel, as the LORD commanded Moses.",
-    "Israel puts the order into practice: each family pitches and marches beneath its own standard.",
+    "Thus the children of Israel did. According to all that the LORD commanded Moses, so they encamped by their standards, and so they set out, everyone by their families, according to their fathers’ houses.",
 ];

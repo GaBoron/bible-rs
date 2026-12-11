@@ -54,5 +54,5 @@ const VERSES: &[&str] = &[
     "If a man redeems anything of his tithe, he shall add a fifth part to it.",
     "All the tithe of the herds or the flocks, whatever passes under the rod, the tenth shall be holy to the LORD.",
     "He shall not examine whether it is good or bad, neither shall he exchange it. If he exchanges it at all, then both it and that for which it is exchanged shall be holy. It shall not be redeemed.’”",
-    "The commands for Israel close where the book's setting has remained: Mount Sinai, with Moses as the messenger.",
+    "These are the commandments which the LORD commanded Moses for the children of Israel on Mount Sinai.",
 ];

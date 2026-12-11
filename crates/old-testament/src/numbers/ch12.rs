@@ -29,7 +29,7 @@ const VERSES: &[&str] = &[
     "Miriam and Aaron spoke against Moses because of the Cushite woman whom he had married; for he had married a Cushite woman.",
     "They said, “Has the LORD indeed spoken only with Moses? Hasn’t he spoken also with us?” And the LORD heard it.",
     "Now the man Moses was very humble, more than all the men who were on the surface of the earth.",
-    "The LORD spoke suddenly to Moses, to Aaron, and to Miriam, “You three come out to the Tent of Meeting!”",
+    "The LORD spoke suddenly to Moses, to Aaron, and to Miriam, “You three come out to the Tent of Meeting!” The three of them came out.",
     "The LORD came down in a pillar of cloud, and stood at the door of the Tent, and called Aaron and Miriam; and they both came forward.",
     "He said, “Now hear my words. If there is a prophet among you, I, the LORD, will make myself known to him in a vision. I will speak with him in a dream.",
     "My servant Moses is not so. He is faithful in all my house.",
@@ -40,6 +40,6 @@ const VERSES: &[&str] = &[
     "Let her not, I pray, be as one dead, of whom the flesh is half consumed when he comes out of his mother’s womb.”",
     "Moses cried to the LORD, saying, “Heal her, God, I beg you!”",
     "The LORD said to Moses, “If her father had but spit in her face, shouldn’t she be ashamed seven days? Let her be shut up outside of the camp seven days, and after that she shall be brought in again.”",
-    "Miriam stays beyond the camp for seven days. The camp waits until she is brought back.",
+    "Miriam was shut up outside of the camp seven days, and the people didn’t travel until Miriam was brought in again.",
     "Afterward the people traveled from Hazeroth, and encamped in the wilderness of Paran.",
 ];

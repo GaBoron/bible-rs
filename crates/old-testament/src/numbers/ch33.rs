@@ -105,7 +105,7 @@ const VERSES: &[&str] = &[
     "They traveled from Ezion Geber, and encamped at Kadesh in the wilderness of Zin.",
     "They traveled from Kadesh, and encamped in Mount Hor, in the edge of the land of Edom.",
     "Aaron the priest went up into Mount Hor at the commandment of the LORD and died there, in the fortieth year after the children of Israel had come out of the land of Egypt, in the fifth month, on the first day of the month.",
-    "This record supplies Aaron's age at his death on Mount Hor: one hundred twenty-three.",
+    "Aaron was one hundred twenty-three years old when he died in Mount Hor.",
     "The Canaanite king of Arad, who lived in the South in the land of Canaan, heard of the coming of the children of Israel.",
     "They traveled from Mount Hor, and encamped in Zalmonah.",
     "They traveled from Zalmonah, and encamped in Punon.",

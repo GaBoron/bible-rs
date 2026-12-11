@@ -143,6 +143,7 @@ pub struct DedicationTotals {
 pub struct NumbersState {
     pub census_date: Option<(u8, u8, u8)>,
     pub sinai_enrollment: Option<Census>,
+    pub sinai_census_heads: BTreeMap<&'static str, Id>,
     pub moab_enrollment: Option<Census>,
     pub camp_quarters: BTreeMap<Side, [&'static str; 3]>,
     pub march_order: Vec<&'static str>,

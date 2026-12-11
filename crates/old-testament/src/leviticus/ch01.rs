@@ -17,7 +17,7 @@ pub fn run(w: &mut World, t: &mut Trace) {
 
 // Source verse order; state transitions remain indexed in run().
 const VERSES: &[&str] = &[
-    "From the completed Tent of Meeting, the LORD calls to Moses and speaks to him.",
+    "The LORD called to Moses, and spoke to him from the Tent of Meeting, saying,",
     "“Speak to the children of Israel, and tell them, ‘When anyone of you offers an offering to the LORD, you shall offer your offering of the livestock, from the herd and from the flock.",
     "“‘If his offering is a burnt offering from the herd, he shall offer a male without defect. He shall offer it at the door of the Tent of Meeting, that he may be accepted before the LORD.",
     "He shall lay his hand on the head of the burnt offering, and it shall be accepted for him to make atonement for him.",

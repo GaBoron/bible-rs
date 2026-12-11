@@ -179,6 +179,8 @@ pub struct LeviticusState {
     pub discharge_clear_wait_days: Option<u8>,
     pub atonement: Option<AtonementRule>,
     pub atonement_addresses_priestly_deaths: bool,
+    /// Lev 16:34 reports obedience but does not provide a dated series of observances.
+    pub atonement_command_carried_out_reported: bool,
     pub camp_slaughter_rule: bool,
     pub resident_blood_rule: bool,
     pub canaan_obligations_given: bool,

@@ -69,5 +69,5 @@ const VERSES: &[&str] = &[
     "The people rose up all that day, and all of that night, and all the next day, and gathered the quails. He who gathered least gathered ten homers; and they spread them all out for themselves around the camp.",
     "While the meat was still between their teeth, before it was chewed, the LORD’s anger burned against the people, and the LORD struck the people with a very great plague.",
     "The name of that place was called Kibroth Hattaavah, because there they buried the people who lusted.",
-    "The people leave Kibroth Hattaavah for Hazeroth, where they stay.",
+    "From Kibroth Hattaavah the people traveled to Hazeroth; and they stayed at Hazeroth.",
 ];

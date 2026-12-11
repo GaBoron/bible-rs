@@ -35,6 +35,6 @@ const VERSES: &[&str] = &[
     "So shall no inheritance move from one tribe to another tribe; for the tribes of the children of Israel shall each keep his own inheritance.’”",
     "The daughters of Zelophehad did as the LORD commanded Moses:",
     "for Mahlah, Tirzah, Hoglah, Milcah, and Noah, the daughters of Zelophehad, were married to their father’s brothers’ sons.",
-    "The daughters marry within the families of Manasseh; their father's inheritance remains with his tribe.",
+    "They were married into the families of the sons of Manasseh the son of Joseph. Their inheritance remained in the tribe of the family of their father.",
     "These are the commandments and the ordinances which the LORD commanded by Moses to the children of Israel in the plains of Moab by the Jordan at Jericho.",
 ];

@@ -88,7 +88,7 @@ const VERSES: &[&str] = &[
     "They went up by the South, and came to Hebron; and Ahiman, Sheshai, and Talmai, the children of Anak, were there. (Now Hebron was built seven years before Zoan in Egypt.)",
     "They came to the valley of Eshcol, and cut down from there a branch with one cluster of grapes, and they bore it on a staff between two. They also brought some of the pomegranates and figs.",
     "That place was called the valley of Eshcol, because of the cluster which the children of Israel cut down from there.",
-    "The scouting party returns after forty days.",
+    "They returned from spying out the land at the end of forty days.",
     "They went and came to Moses, to Aaron, and to all the congregation of the children of Israel, to the wilderness of Paran, to Kadesh; and brought back word to them and to all the congregation. They showed them the fruit of the land.",
     "They told him, and said, “We came to the land where you sent us. Surely it flows with milk and honey, and this is its fruit.",
     "However, the people who dwell in the land are strong, and the cities are fortified and very large. Moreover, we saw the children of Anak there.",
