@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 659 | 55.42% |
-| Old Testament (39 books) | 929 | 659 | 70.94% |
+| **The entire Bible (66 books)** | 1,189 | 660 | 55.51% |
+| Old Testament (39 books) | 929 | 660 | 71.04% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Proverbs 31. The sayings are written in Rust, without turning comparisons and counsel into events.
+The chronicle has reached Ecclesiastes 1.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -58,13 +58,13 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Job](src/job/)** | 42 | 42 | 100.00% |
 | **[Psalms](src/psalms/)** | 150 | 150 | 100.00% |
 | **[Proverbs](src/proverbs/)** | 31 | 31 | 100.00% |
+| **[Ecclesiastes](src/ecclesiastes/)** | 12 | 1 | 8.33% |
 
 <details>
-<summary>The remaining 19 books of the Old Testament</summary>
+<summary>The remaining 18 books of the Old Testament</summary>
 
 | Book | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| Ecclesiastes | 12 | 0 | 0.00% |
 | Song of Solomon | 8 | 0 | 0.00% |
 | Isaiah | 66 | 0 | 0.00% |
 | Jeremiah | 52 | 0 | 0.00% |
