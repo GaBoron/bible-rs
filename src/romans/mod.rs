@@ -6,6 +6,7 @@ mod ch03;
 mod ch04;
 mod ch05;
 mod ch06;
+mod ch07;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -49,5 +50,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "What shall we say then? Shall we continue in sin, that…",
         verses: 23,
         run: ch06::run,
+    },
+    Chapter {
+        book: "Romans",
+        number: 7,
+        title: "Or don’t you know, brothers (for I speak to men who…",
+        verses: 25,
+        run: ch07::run,
     },
 ];
