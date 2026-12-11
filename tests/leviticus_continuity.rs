@@ -148,3 +148,58 @@ fn ordination_begins_service_and_the_deaths_remove_two_officiants() {
     );
     assert!(lev10.leviticus.moses_accepts_aarons_explanation);
 }
+
+#[test]
+fn ritual_inspection_uses_the_observed_case_and_does_not_invent_camp_incidents() {
+    use bible_rs::levitical::Inspection;
+    let lev10 = world("Leviticus", 10);
+    let lev15 = world("Leviticus", 15);
+    assert_eq!(lev15.people(), lev10.people());
+    assert_eq!(lev15.buildings, lev10.buildings);
+    let law = lev15.leviticus;
+    assert_eq!(law.land_animal_edible(true, false), Some(false));
+    assert_eq!(law.fish_edible(true, true), Some(true));
+    assert_eq!(law.postpartum_durations(true), Some((7, 33)));
+    assert_eq!(law.postpartum_durations(false), Some((14, 66)));
+    assert_eq!(
+        law.inspect_bright_spot(false, false, false, false),
+        Some(Inspection::ReinspectAfter(7))
+    );
+    assert_eq!(
+        law.inspect_bright_spot(true, true, false, false),
+        Some(Inspection::Unclean)
+    );
+    assert_eq!(
+        law.inspect_bright_spot(false, false, true, true),
+        Some(Inspection::Unclean)
+    );
+    assert_eq!(
+        law.inspect_bright_spot(false, false, false, true),
+        Some(Inspection::Clean)
+    );
+}
+
+#[test]
+fn the_entry_rule_remembers_the_deaths_without_enacting_an_annual_ritual() {
+    let lev15 = world("Leviticus", 15);
+    let lev16 = world("Leviticus", 16);
+    assert_eq!(lev16.people(), lev15.people());
+    assert_eq!(lev16.exodus, lev15.exodus);
+    let law = lev16.leviticus;
+    assert!(law.atonement_addresses_priestly_deaths);
+    assert_eq!(
+        law.allows_sanctuary_entry_for_atonement("Aaron", 7, 10, true),
+        Some(true)
+    );
+    for (person, month, day, incense) in [
+        ("Aaron", 7, 11, true),
+        ("Aaron", 7, 10, false),
+        ("Eleazar", 7, 10, true),
+        ("Nadab", 7, 10, true),
+    ] {
+        assert_eq!(
+            law.allows_sanctuary_entry_for_atonement(person, month, day, incense),
+            Some(false)
+        );
+    }
+}
