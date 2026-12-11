@@ -14,6 +14,7 @@ mod ch10;
 mod ch11;
 mod ch12;
 mod ch13;
+mod ch14;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -107,5 +108,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Samson is born to Manoah's household",
         verses: 25,
         run: ch13::run,
+    },
+    Chapter {
+        book: "Judges",
+        number: 14,
+        title: "Samson's wedding at Timnah",
+        verses: 20,
+        run: ch14::run,
     },
 ];
