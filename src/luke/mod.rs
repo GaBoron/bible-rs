@@ -12,6 +12,7 @@ mod ch09;
 mod ch10;
 mod ch11;
 mod ch12;
+mod ch13;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -98,5 +99,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Meanwhile, when a multitude of many thousands had gathered together, so…",
         verses: 59,
         run: ch12::run,
+    },
+    Chapter {
+        book: "Luke",
+        number: 13,
+        title: "Now there were some present at the same time who told…",
+        verses: 35,
+        run: ch13::run,
     },
 ];
