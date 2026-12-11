@@ -25,6 +25,7 @@ mod ch21;
 mod ch22;
 mod ch23;
 mod ch24;
+mod ch25;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -194,5 +195,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Don’t be envious of evil men, neither desire to…",
         verses: 34,
         run: ch24::run,
+    },
+    Chapter {
+        book: "Proverbs",
+        number: 25,
+        title: "The proverbs copied by Hezekiah's men",
+        verses: 28,
+        run: ch25::run,
     },
 ];
