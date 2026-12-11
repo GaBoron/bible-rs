@@ -20,6 +20,7 @@ mod ch17;
 mod ch18;
 mod ch19;
 mod ch20;
+mod ch21;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -162,5 +163,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "“For the Kingdom of Heaven is like a man who was…",
         verses: 34,
         run: ch20::run,
+    },
+    Chapter {
+        book: "Matthew",
+        number: 21,
+        title: "The entry into Jerusalem",
+        verses: 46,
+        run: ch21::run,
     },
 ];
