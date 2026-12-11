@@ -4,6 +4,7 @@ use crate::leviticus::trace_verses;
 mod ch01;
 mod ch02;
 mod ch03;
+mod ch04;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -26,5 +27,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "My son, don’t forget my teaching, but let your…",
         verses: 35,
         run: ch03::run,
+    },
+    Chapter {
+        book: "Proverbs",
+        number: 4,
+        title: "Listen, sons, to a father’s instruction. Pay attention and…",
+        verses: 27,
+        run: ch04::run,
     },
 ];
