@@ -10,6 +10,7 @@ mod ch07;
 mod ch08;
 mod ch09;
 mod ch10;
+mod ch11;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -82,5 +83,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The twelve are named and sent",
         verses: 42,
         run: ch10::run,
+    },
+    Chapter {
+        book: "Matthew",
+        number: 11,
+        title: "When Jesus had finished directing his twelve disciples, he departed from…",
+        verses: 30,
+        run: ch11::run,
     },
 ];
