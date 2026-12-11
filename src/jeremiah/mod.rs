@@ -34,6 +34,7 @@ mod ch30;
 mod ch31;
 mod ch32;
 mod ch33;
+mod ch34;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -267,5 +268,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Moreover the LORD’s word came to Jeremiah the second time, while…",
         verses: 26,
         run: ch33::run,
+    },
+    Chapter {
+        book: "Jeremiah",
+        number: 34,
+        title: "The word which came to Jeremiah from the LORD, when Nebuchadnezzar…",
+        verses: 22,
+        run: ch34::run,
     },
 ];
