@@ -11,6 +11,7 @@ mod ch07;
 mod ch08;
 mod ch09;
 mod ch10;
+mod ch11;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -83,5 +84,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The queen of Sheba sees Solomon's kingdom",
         verses: 29,
         run: ch10::run,
+    },
+    Chapter {
+        book: "1 Kings",
+        number: 11,
+        title: "Solomon turns away and hears of the coming division",
+        verses: 43,
+        run: ch11::run,
     },
 ];
