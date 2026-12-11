@@ -10,6 +10,7 @@ mod ch07;
 mod ch08;
 mod ch09;
 mod ch10;
+mod ch11;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -81,5 +82,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Brothers, my heart’s desire and my prayer to God is for…",
         verses: 21,
         run: ch10::run,
+    },
+    Chapter {
+        book: "Romans",
+        number: 11,
+        title: "I ask then, did God reject his people? May it never…",
+        verses: 36,
+        run: ch11::run,
     },
 ];
