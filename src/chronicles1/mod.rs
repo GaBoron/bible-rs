@@ -15,6 +15,7 @@ mod ch11;
 mod ch12;
 mod ch13;
 mod ch14;
+mod ch15;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -115,5 +116,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "David's household and victories at Jerusalem",
         verses: 17,
         run: ch14::run,
+    },
+    Chapter {
+        book: "1 Chronicles",
+        number: 15,
+        title: "The Levites carry the Ark to David's city",
+        verses: 29,
+        run: ch15::run,
     },
 ];
