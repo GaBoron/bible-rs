@@ -3,6 +3,7 @@ use crate::Chapter;
 mod ch01;
 mod ch02;
 mod ch03;
+mod ch04;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -25,5 +26,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Foolish Galatians, who has bewitched you not to obey the truth…",
         verses: 29,
         run: ch03::run,
+    },
+    Chapter {
+        book: "Galatians",
+        number: 4,
+        title: "But I say that so long as the heir is a…",
+        verses: 31,
+        run: ch04::run,
     },
 ];

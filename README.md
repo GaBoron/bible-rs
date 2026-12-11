@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 1094 | 92.01% |
+| **The entire Bible (66 books)** | 1,189 | 1095 | 92.09% |
 | Old Testament (39 books) | 929 | 929 | 100.00% |
-| New Testament (27 books) | 260 | 165 | 63.46% |
+| New Testament (27 books) | 260 | 166 | 63.85% |
 
-The chronicle has reached Galatians 3.
+The chronicle has reached Galatians 4.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -85,7 +85,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Romans](src/romans/)** | 16 | 16 | 100.00% |
 | **[1 Corinthians](src/corinthians1/)** | 16 | 16 | 100.00% |
 | **[2 Corinthians](src/corinthians2/)** | 13 | 13 | 100.00% |
-| **[Galatians](src/galatians/)** | 6 | 3 | 50.00% |
+| **[Galatians](src/galatians/)** | 6 | 4 | 66.67% |
 
 <details>
 <summary>The remaining 18 books of the New Testament</summary>
