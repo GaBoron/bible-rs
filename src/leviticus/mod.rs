@@ -18,6 +18,7 @@ mod ch15;
 mod ch16;
 mod ch17;
 mod ch18;
+mod ch19;
 pub mod state;
 
 /// Preserve the speech of the lawgiver while running distinct state transitions.
@@ -156,5 +157,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Canaan's future inhabitants receive obligations, not an enacted judgment",
         verses: 30,
         run: ch18::run,
+    },
+    Chapter {
+        book: "Leviticus",
+        number: 19,
+        title: "Gleaning, neighbourly duties, and honest measures",
+        verses: 37,
+        run: ch19::run,
     },
 ];
