@@ -10,6 +10,7 @@ mod ch06;
 mod ch07;
 mod ch08;
 mod ch09;
+mod ch10;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -75,5 +76,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Abimelech and Jotham's parable",
         verses: 57,
         run: ch09::run,
+    },
+    Chapter {
+        book: "Judges",
+        number: 10,
+        title: "Tola, Jair, and renewed oppression",
+        verses: 18,
+        run: ch10::run,
     },
 ];
