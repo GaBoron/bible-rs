@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 881 | 74.10% |
-| Old Testament (39 books) | 929 | 881 | 94.83% |
+| **The entire Bible (66 books)** | 1,189 | 882 | 74.18% |
+| Old Testament (39 books) | 929 | 882 | 94.94% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Amos 2.
+The chronicle has reached Amos 3.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -67,7 +67,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Daniel](src/daniel/)** | 12 | 12 | 100.00% |
 | **[Hosea](src/hosea/)** | 14 | 14 | 100.00% |
 | **[Joel](src/joel/)** | 3 | 3 | 100.00% |
-| **[Amos](src/amos/)** | 9 | 2 | 22.22% |
+| **[Amos](src/amos/)** | 9 | 3 | 33.33% |
 
 <details>
 <summary>The remaining 9 books of the Old Testament</summary>
