@@ -7,6 +7,7 @@ mod ch03;
 mod ch04;
 mod ch05;
 mod ch06;
+mod ch07;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -51,5 +52,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Solomon prays before the assembly",
         verses: 42,
         run: ch06::run,
+    },
+    Chapter {
+        book: "2 Chronicles",
+        number: 7,
+        title: "The fire and the dedication",
+        verses: 22,
+        run: ch07::run,
     },
 ];
