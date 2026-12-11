@@ -46,6 +46,7 @@ mod ch42;
 mod ch43;
 mod ch44;
 mod ch45;
+mod ch46;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -363,5 +364,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The LORD says to his anointed, to Cyrus, whose right hand…",
         verses: 25,
         run: ch45::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 46,
+        title: "Bel bows down. Nebo stoops. Their idols are carried by animals…",
+        verses: 13,
+        run: ch46::run,
     },
 ];
