@@ -10,6 +10,7 @@ mod ch06;
 mod ch07;
 mod ch08;
 mod ch09;
+mod ch10;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -75,5 +76,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Ezra prays over the marriages",
         verses: 15,
         run: ch09::run,
+    },
+    Chapter {
+        book: "Ezra",
+        number: 10,
+        title: "The covenant and examination of the households",
+        verses: 44,
+        run: ch10::run,
     },
 ];

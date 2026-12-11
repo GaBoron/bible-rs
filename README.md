@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 412 | 34.65% |
-| Old Testament (39 books) | 929 | 412 | 44.35% |
+| **The entire Bible (66 books)** | 1,189 | 413 | 34.74% |
+| Old Testament (39 books) | 929 | 413 | 44.46% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Ezra 9.
+The chronicle has reached Ezra 10. The second Temple is dedicated, and Ezra has arrived in Jerusalem.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -52,7 +52,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[2 Kings](src/kings2/)** | 25 | 25 | 100.00% |
 | **[1 Chronicles](src/chronicles1/)** | 29 | 29 | 100.00% |
 | **[2 Chronicles](src/chronicles2/)** | 36 | 36 | 100.00% |
-| **[Ezra](src/ezra/)** | 10 | 9 | 90.00% |
+| **[Ezra](src/ezra/)** | 10 | 10 | 100.00% |
 
 <details>
 <summary>The remaining 24 books of the Old Testament</summary>
@@ -141,6 +141,7 @@ cargo run -- "1 Kings" 22
 cargo run -- "2 Kings" 25
 cargo run -- "1 Chronicles" 29
 cargo run -- "2 Chronicles" 36
+cargo run -- "Ezra" 10
 cargo test --locked
 ~~~
 
