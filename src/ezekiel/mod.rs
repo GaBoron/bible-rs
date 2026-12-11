@@ -34,6 +34,7 @@ mod ch30;
 mod ch31;
 mod ch32;
 mod ch33;
+mod ch34;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -267,5 +268,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The watchman and the report from Jerusalem",
         verses: 33,
         run: ch33::run,
+    },
+    Chapter {
+        book: "Ezekiel",
+        number: 34,
+        title: "The LORD’s word came to me, saying",
+        verses: 31,
+        run: ch34::run,
     },
 ];
