@@ -25,6 +25,7 @@ mod ch21;
 mod ch22;
 mod ch23;
 mod ch24;
+mod ch25;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -195,5 +196,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "A third blessing precedes the unfulfilled oracles",
         verses: 25,
         run: ch24::run,
+    },
+    Chapter {
+        book: "Numbers",
+        number: 25,
+        title: "Baal Peor, the stopped plague, and Phinehas's covenant",
+        verses: 18,
+        run: ch25::run,
     },
 ];
