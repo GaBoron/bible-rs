@@ -26,6 +26,7 @@ mod ch22;
 mod ch23;
 mod ch24;
 mod ch25;
+mod ch26;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -203,5 +204,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Baal Peor, the stopped plague, and Phinehas's covenant",
         verses: 18,
         run: ch25::run,
+    },
+    Chapter {
+        book: "Numbers",
+        number: 26,
+        title: "A second enrollment counts the next generation",
+        verses: 65,
+        run: ch26::run,
     },
 ];
