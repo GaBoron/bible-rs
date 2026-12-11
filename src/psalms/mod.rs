@@ -13,6 +13,7 @@ mod ch09;
 mod ch10;
 mod ch11;
 mod ch12;
+mod ch13;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -98,5 +99,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "For the Chief Musician; upon an eight-stringed lyre. A Psalm of David.",
         verses: 8,
         run: ch12::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 13,
+        title: "For the Chief Musician. A Psalm by David.",
+        verses: 6,
+        run: ch13::run,
     },
 ];

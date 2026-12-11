@@ -1,0 +1,16 @@
+use crate::{Trace, World};
+
+pub fn run(_: &mut World, t: &mut Trace) {
+    // This passage describes or recounts events without modifying the current ledger.
+    super::trace_verses(VERSES, t, |_| {});
+}
+
+// World English Bible (engwebp), public domain.
+const VERSES: &[&str] = &[
+    "How long, LORD? Will you forget me forever? How long will you hide your face from me?",
+    "How long shall I take counsel in my soul, having sorrow in my heart every day? How long shall my enemy triumph over me?",
+    "Behold, and answer me, LORD, my God. Give light to my eyes, lest I sleep in death;",
+    "lest my enemy say, “I have prevailed against him;” lest my adversaries rejoice when I fall.",
+    "But I trust in your loving kindness. My heart rejoices in your salvation.",
+    "I will sing to the LORD, because he has been good to me.",
+];
