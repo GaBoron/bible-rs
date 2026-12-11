@@ -27,6 +27,7 @@ mod ch23;
 mod ch24;
 mod ch25;
 mod ch26;
+mod ch27;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -211,5 +212,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Jeremiah's trial",
         verses: 24,
         run: ch26::run,
+    },
+    Chapter {
+        book: "Jeremiah",
+        number: 27,
+        title: "In the beginning of the reign of Jehoiakim the son of…",
+        verses: 22,
+        run: ch27::run,
     },
 ];
