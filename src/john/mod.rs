@@ -12,6 +12,7 @@ mod ch09;
 mod ch10;
 mod ch11;
 mod ch12;
+mod ch13;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -98,5 +99,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Then, six days before the Passover, Jesus came to Bethany, where…",
         verses: 50,
         run: ch12::run,
+    },
+    Chapter {
+        book: "John",
+        number: 13,
+        title: "The meal and the washing of feet",
+        verses: 38,
+        run: ch13::run,
     },
 ];
