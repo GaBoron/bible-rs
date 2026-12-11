@@ -1,12 +1,72 @@
 use crate::{Trace, World};
+use bible_core::philemon_state::{Addressee, Appeal, BasisForReception, LetterToPhilemon, OfferedObligation};
+
+fn letter(w: &mut World) -> &mut LetterToPhilemon {
+    w.philemon.correspondence.get_or_insert_with(|| LetterToPhilemon {
+        primary_sender: "Saul of Tarsus",
+        associated_sender: "Timothy",
+        recipients: vec![],
+        appeal: None, guest_room_requested_for: None, senders_of_greetings: vec![],
+    })
+}
+
 
 pub fn run(w: &mut World, t: &mut Trace) {
     crate::literary::trace_passages(PASSAGES, t, |v| match v {
+        1 => {
+            w.record("Philemon", "Philemon");
+            letter(w).recipients.push(Addressee::Person("Philemon"));
+        }
+        2 => {
+            for id in ["Apphia", "Archippus"] {
+                w.record(id, id);
+                letter(w).recipients.push(Addressee::Person(id));
+            }
+            letter(w).recipients.push(Addressee::AssemblyInHouseOf("Philemon"));
+        }
         10 => {
             w.record("Onesimus", "Onesimus");
+            // Paul's "child" is his address of affection, not biological parentage.
             w.philemon.onesimus_commended = true;
         }
-        18 => w.philemon.any_debt_offered_on_pauls_account = true,
+        12 => {
+            letter(w).appeal = Some(Appeal {
+                concerns: "Onesimus", sent_back_by: "Saul of Tarsus", requested_reception: vec![],
+                asks_for_voluntary_consent: false, proposed_obligation: None,
+            });
+        }
+        14 => {
+            if let Some(appeal) = &mut letter(w).appeal {
+                appeal.asks_for_voluntary_consent = true;
+            }
+        }
+        16 | 17 => {
+            if let Some(appeal) = &mut letter(w).appeal {
+                appeal.requested_reception.push(if v == 16 {
+                    BasisForReception::BelovedBrother
+                } else {
+                    BasisForReception::AsTheSenderIfPartners
+                });
+            }
+        }
+        18 => {
+            w.philemon.any_debt_offered_on_pauls_account = true;
+            if let Some(appeal) = &mut letter(w).appeal {
+                appeal.proposed_obligation = Some(OfferedObligation::IfAnyWrongOrDebt {
+                    account_of: "Saul of Tarsus", offered_to_repay: false,
+                });
+            }
+        }
+        19 => {
+            if let Some(appeal) = &mut letter(w).appeal {
+                appeal.proposed_obligation = Some(OfferedObligation::IfAnyWrongOrDebt {
+                    account_of: "Saul of Tarsus", offered_to_repay: true,
+                });
+            }
+        }
+        22 => letter(w).guest_room_requested_for = Some("Saul of Tarsus"),
+        23 => letter(w).senders_of_greetings.push("Epaphras"),
+        24 => letter(w).senders_of_greetings.extend(["Mark", "Aristarchus", "Demas", "Luke"]),
         _ => {}
     });
 }

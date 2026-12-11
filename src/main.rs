@@ -146,6 +146,15 @@ fn main() -> ExitCode {
             }
             ExitCode::SUCCESS
         }),
+        [flag, book, number] if flag == "--letter" => at_chapter(book, number, |c| {
+            if let Some(letter) = c.execute().world.philemon.correspondence {
+                println!("Philemon 1: {letter:#?}");
+                ExitCode::SUCCESS
+            } else {
+                eprintln!("No structured letter has been reached at {c}.");
+                ExitCode::FAILURE
+            }
+        }),
         [flag, book, number] if flag == "--references" => at_chapter(book, number, |c| {
             let trace = c.execute().trace;
             if trace.references().is_empty() {
@@ -181,7 +190,9 @@ fn main() -> ExitCode {
         }),
         _ => {
             eprintln!("Usage: bible-rs --list | bible-rs <book> <chapter>");
-            eprintln!("       bible-rs --world|--passages|--poem|--references <book> <chapter>");
+            eprintln!(
+                "       bible-rs --world|--passages|--poem|--letter|--references <book> <chapter>"
+            );
             eprintln!("       bible-rs --person|--event <book> <chapter> <name>");
             ExitCode::from(2)
         }
