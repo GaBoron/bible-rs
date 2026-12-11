@@ -7,6 +7,7 @@ mod ch03;
 mod ch04;
 mod ch05;
 mod ch06;
+mod ch07;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -51,5 +52,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The Nazirite vow and the priestly blessing",
         verses: 27,
         run: ch06::run,
+    },
+    Chapter {
+        book: "Numbers",
+        number: 7,
+        title: "Dedication recalls the erected Tabernacle and supplies transport",
+        verses: 89,
+        run: ch07::run,
     },
 ];
