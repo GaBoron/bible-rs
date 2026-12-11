@@ -57,6 +57,7 @@ mod ch53;
 mod ch54;
 mod ch55;
 mod ch56;
+mod ch57;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -450,5 +451,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "For the Chief Musician. To the tune of “Silent Dove in Distant Lands.” A poem by David, when the Philistines seized him in Gath.",
         verses: 13,
         run: ch56::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 57,
+        title: "For the Chief Musician. To the tune of “Do Not Destroy.” A poem by David, when he fled from Saul, in the cave.",
+        verses: 11,
+        run: ch57::run,
     },
 ];
