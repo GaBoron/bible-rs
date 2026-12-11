@@ -45,6 +45,7 @@ mod ch41;
 mod ch42;
 mod ch43;
 mod ch44;
+mod ch45;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -355,5 +356,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Then he brought me back by the way of the outer…",
         verses: 31,
         run: ch44::run,
+    },
+    Chapter {
+        book: "Ezekiel",
+        number: 45,
+        title: "“‘“Moreover, when you divide by lot the land for inheritance, you…",
+        verses: 25,
+        run: ch45::run,
     },
 ];
