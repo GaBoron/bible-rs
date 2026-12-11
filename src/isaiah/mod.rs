@@ -57,6 +57,7 @@ mod ch53;
 mod ch54;
 mod ch55;
 mod ch56;
+mod ch57;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -451,5 +452,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The LORD says: “Maintain justice and do what is right, for…",
         verses: 12,
         run: ch56::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 57,
+        title: "The righteous perish, and no one lays it to heart. Merciful…",
+        verses: 21,
+        run: ch57::run,
     },
 ];
