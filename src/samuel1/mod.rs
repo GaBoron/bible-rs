@@ -17,6 +17,7 @@ mod ch13;
 mod ch14;
 mod ch15;
 mod ch16;
+mod ch17;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -131,5 +132,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "David is anointed in Jesse's house",
         verses: 23,
         run: ch16::run,
+    },
+    Chapter {
+        book: "1 Samuel",
+        number: 17,
+        title: "David and Goliath in the valley of Elah",
+        verses: 58,
+        run: ch17::run,
     },
 ];
