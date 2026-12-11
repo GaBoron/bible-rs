@@ -21,6 +21,7 @@ mod ch17;
 mod ch18;
 mod ch19;
 mod ch20;
+mod ch21;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -163,5 +164,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Benjamin withdraws to the rock of Rimmon",
         verses: 48,
         run: ch20::run,
+    },
+    Chapter {
+        book: "Judges",
+        number: 21,
+        title: "Peace is proclaimed to Benjamin's survivors",
+        verses: 25,
+        run: ch21::run,
     },
 ];
