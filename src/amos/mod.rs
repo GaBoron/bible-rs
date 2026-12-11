@@ -9,6 +9,7 @@ mod ch05;
 mod ch06;
 mod ch07;
 mod ch08;
+mod ch09;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -67,5 +68,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The basket of summer fruit",
         verses: 14,
         run: ch08::run,
+    },
+    Chapter {
+        book: "Amos",
+        number: 9,
+        title: "The last vision and the promise of restoration",
+        verses: 15,
+        run: ch09::run,
     },
 ];
