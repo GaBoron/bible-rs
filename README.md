@@ -25,8 +25,8 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 126 | 10.60% |
-| Old Testament (39 books) | 929 | 126 | 13.56% |
+| **The entire Bible (66 books)** | 1,189 | 127 | 10.68% |
+| Old Testament (39 books) | 929 | 127 | 13.67% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
 Genesis, Exodus, and Leviticus are complete. The host has entered the wilderness of Numbers.
@@ -40,7 +40,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Genesis](src/genesis/)** | 50 | 50 | 100.00% |
 | **[Exodus](src/exodus/)** | 40 | 40 | 100.00% |
 | **[Leviticus](src/leviticus/)** | 27 | 27 | 100.00% |
-| **[Numbers](src/numbers/)** | 36 | 9 | 25.00% |
+| **[Numbers](src/numbers/)** | 36 | 10 | 27.78% |
 
 <details>
 <summary>The remaining 35 books of the Old Testament</summary>

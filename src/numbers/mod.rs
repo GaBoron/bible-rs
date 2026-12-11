@@ -10,6 +10,7 @@ mod ch06;
 mod ch07;
 mod ch08;
 mod ch09;
+mod ch10;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -75,5 +76,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The Sinai Passover and the cloud that governs departure",
         verses: 23,
         run: ch09::run,
+    },
+    Chapter {
+        book: "Numbers",
+        number: 10,
+        title: "The cloud lifts and the ordered march leaves Sinai",
+        verses: 36,
+        run: ch10::run,
     },
 ];
