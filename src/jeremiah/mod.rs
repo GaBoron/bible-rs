@@ -45,6 +45,7 @@ mod ch41;
 mod ch42;
 mod ch43;
 mod ch44;
+mod ch45;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -355,5 +356,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The word that came to Jeremiah concerning all the Jews who…",
         verses: 30,
         run: ch44::run,
+    },
+    Chapter {
+        book: "Jeremiah",
+        number: 45,
+        title: "The word to Baruch",
+        verses: 5,
+        run: ch45::run,
     },
 ];
