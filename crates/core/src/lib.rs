@@ -5,6 +5,7 @@ pub mod harvest;
 pub mod literary;
 pub mod passion;
 pub mod poetry;
+pub mod references;
 pub mod world;
 pub use literary::{PassageKind, PassageSpan};
 pub use world::{ArkStage, Heir, Life, Person, Structure, TabletState, Tree, World};
@@ -87,6 +88,7 @@ pub struct Trace {
     entries: Vec<Entry>,
     passages: Vec<PassageSpan>,
     stanzas: Vec<poetry::StanzaSpan>,
+    links: Vec<references::ScriptureLink>,
     silent: bool,
 }
 
@@ -115,6 +117,16 @@ impl Trace {
 
     pub fn stanzas(&self) -> &[poetry::StanzaSpan] {
         &self.stanzas
+    }
+
+    pub fn cite(&mut self, links: &[references::ScriptureLink]) {
+        if !self.silent {
+            self.links.extend_from_slice(links);
+        }
+    }
+
+    pub fn references(&self) -> &[references::ScriptureLink] {
+        &self.links
     }
 
     pub fn entries(&self) -> &[Entry] {

@@ -1,9 +1,16 @@
 use crate::{Trace, World};
+use bible_core::references::{ReferenceRelation::*, ReferenceSource::*, ScriptureLink, ScriptureRange, SourceContext::*};
 
 pub fn run(_: &mut World, t: &mut Trace) {
     // This passage describes or recounts events without modifying the current ledger.
     crate::literary::trace_passages(PASSAGES, t, |_| {});
+    t.cite(REFERENCES);
 }
+
+const REFERENCES: &[ScriptureLink] = &[
+    ScriptureLink { receiver: ScriptureRange::new("Hebrews", 8, 5, 5), source: Matched { passage: ScriptureRange::new("Exodus", 25, 40, 40), context: Instruction }, relation: Quotation },
+    ScriptureLink { receiver: ScriptureRange::new("Hebrews", 8, 8, 12), source: Matched { passage: ScriptureRange::new("Jeremiah", 31, 31, 34), context: Promise }, relation: Quotation },
+];
 
 use crate::literary::{Passage, PassageKind};
 

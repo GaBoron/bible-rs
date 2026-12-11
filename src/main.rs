@@ -1,3 +1,4 @@
+use bible_rs::references::ReferenceSource;
 use bible_rs::{CHAPTERS, Chapter, World, chapter, passion::PassionEvent};
 use std::{env, process::ExitCode};
 
@@ -92,6 +93,29 @@ fn main() -> ExitCode {
             }
             ExitCode::SUCCESS
         }),
+        [flag, book, number] if flag == "--references" => at_chapter(book, number, |c| {
+            let trace = c.execute().trace;
+            if trace.references().is_empty() {
+                println!("No cross-references cataloged for {c}.");
+            }
+            for link in trace.references() {
+                match link.source {
+                    ReferenceSource::Matched { passage, context } => {
+                        println!(
+                            "{} -> {passage} ({:?}; source: {context:?})",
+                            link.receiver, link.relation
+                        );
+                    }
+                    ReferenceSource::UnresolvedProphets => {
+                        println!(
+                            "{} -> unspecified prophets ({:?})",
+                            link.receiver, link.relation
+                        );
+                    }
+                }
+            }
+            ExitCode::SUCCESS
+        }),
         [flag, book, number, name] if flag == "--person" => {
             at_chapter(book, number, |c| person(&c.execute().world, name))
         }
@@ -104,7 +128,7 @@ fn main() -> ExitCode {
         }),
         _ => {
             eprintln!("Usage: bible-rs --list | bible-rs <book> <chapter>");
-            eprintln!("       bible-rs --world|--passages <book> <chapter>");
+            eprintln!("       bible-rs --world|--passages|--references <book> <chapter>");
             eprintln!("       bible-rs --person|--event <book> <chapter> <name>");
             ExitCode::from(2)
         }

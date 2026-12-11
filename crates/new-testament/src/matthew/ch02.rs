@@ -1,4 +1,5 @@
 use crate::{Trace, World};
+use bible_core::references::{ReferenceRelation::*, ReferenceSource::*, ScriptureLink, ScriptureRange, SourceContext::*};
 
 pub fn run(w: &mut World, t: &mut Trace) {
     crate::literary::trace_passages(PASSAGES, t, |v| match v {
@@ -24,7 +25,14 @@ pub fn run(w: &mut World, t: &mut Trace) {
         ),
         _ => {}
     });
+    t.cite(REFERENCES);
 }
+
+const REFERENCES: &[ScriptureLink] = &[
+    ScriptureLink { receiver: ScriptureRange::new("Matthew", 2, 15, 15), source: Matched { passage: ScriptureRange::new("Hosea", 11, 1, 1), context: Recollection }, relation: NarratorCallsFulfillment },
+    ScriptureLink { receiver: ScriptureRange::new("Matthew", 2, 17, 18), source: Matched { passage: ScriptureRange::new("Jeremiah", 31, 15, 15), context: Lament }, relation: NarratorCallsFulfillment },
+    ScriptureLink { receiver: ScriptureRange::new("Matthew", 2, 23, 23), source: UnresolvedProphets, relation: NarratorCallsFulfillment },
+];
 
 use crate::literary::{Passage, PassageKind};
 
