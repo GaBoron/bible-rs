@@ -23,6 +23,7 @@ mod ch19;
 mod ch20;
 mod ch21;
 mod ch22;
+mod ch23;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -179,5 +180,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Found property, roofs, and household judgments",
         verses: 30,
         run: ch22::run,
+    },
+    Chapter {
+        book: "Deuteronomy",
+        number: 23,
+        title: "The assembly, the camp, and obligations to neighbors",
+        verses: 25,
+        run: ch23::run,
     },
 ];
