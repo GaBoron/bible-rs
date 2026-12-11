@@ -4,6 +4,7 @@ mod ch01;
 mod ch02;
 mod ch03;
 mod ch04;
+mod ch05;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -33,5 +34,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Let’s fear therefore, lest perhaps anyone of you should seem to…",
         verses: 16,
         run: ch04::run,
+    },
+    Chapter {
+        book: "Hebrews",
+        number: 5,
+        title: "For every high priest, being taken from among men, is appointed…",
+        verses: 14,
+        run: ch05::run,
     },
 ];
