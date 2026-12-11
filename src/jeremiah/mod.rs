@@ -43,6 +43,7 @@ mod ch39;
 mod ch40;
 mod ch41;
 mod ch42;
+mod ch43;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -339,5 +340,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Then all the captains of the forces, and Johanan the son…",
         verses: 22,
         run: ch42::run,
+    },
+    Chapter {
+        book: "Jeremiah",
+        number: 43,
+        title: "The party goes to Egypt",
+        verses: 13,
+        run: ch43::run,
     },
 ];
