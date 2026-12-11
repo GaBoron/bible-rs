@@ -4,6 +4,7 @@ mod ch01;
 mod ch02;
 mod ch03;
 mod ch04;
+mod ch05;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -34,5 +35,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Again he began to teach by the seaside. A great multitude…",
         verses: 41,
         run: ch04::run,
+    },
+    Chapter {
+        book: "Mark",
+        number: 5,
+        title: "They came to the other side of the sea, into the…",
+        verses: 43,
+        run: ch05::run,
     },
 ];
