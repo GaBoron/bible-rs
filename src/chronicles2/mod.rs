@@ -32,6 +32,7 @@ mod ch28;
 mod ch29;
 mod ch30;
 mod ch31;
+mod ch32;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -251,5 +252,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The contributions and storehouses",
         verses: 21,
         run: ch31::run,
+    },
+    Chapter {
+        book: "2 Chronicles",
+        number: 32,
+        title: "Sennacherib's threat and Hezekiah's last years",
+        verses: 33,
+        run: ch32::run,
     },
 ];
