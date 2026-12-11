@@ -30,6 +30,7 @@ mod ch26;
 mod ch27;
 mod ch28;
 mod ch29;
+mod ch30;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -235,5 +236,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The covenant in Moab includes those not present",
         verses: 29,
         run: ch29::run,
+    },
+    Chapter {
+        book: "Deuteronomy",
+        number: 30,
+        title: "The choice of life and the promise of return",
+        verses: 20,
+        run: ch30::run,
     },
 ];
