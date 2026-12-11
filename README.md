@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 291 | 24.47% |
-| Old Testament (39 books) | 929 | 291 | 31.32% |
+| **The entire Bible (66 books)** | 1,189 | 292 | 24.56% |
+| Old Testament (39 books) | 929 | 292 | 31.43% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached 2 Samuel 24. David's altar stands on purchased ground. The chronicle has not opened Kings.
+The chronicle has reached 1 Kings 1.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -48,13 +48,13 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Ruth](src/ruth/)** | 4 | 4 | 100.00% |
 | **[1 Samuel](src/samuel1/)** | 31 | 31 | 100.00% |
 | **[2 Samuel](src/samuel2/)** | 24 | 24 | 100.00% |
+| **[1 Kings](src/kings1/)** | 22 | 1 | 4.55% |
 
 <details>
-<summary>The remaining 29 books of the Old Testament</summary>
+<summary>The remaining 28 books of the Old Testament</summary>
 
 | Book | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| 1 Kings | 22 | 0 | 0.00% |
 | 2 Kings | 25 | 0 | 0.00% |
 | 1 Chronicles | 29 | 0 | 0.00% |
 | 2 Chronicles | 36 | 0 | 0.00% |
