@@ -27,6 +27,7 @@ mod ch23;
 mod ch24;
 mod ch25;
 mod ch26;
+mod ch27;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -211,5 +212,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "David spares Saul a second time",
         verses: 25,
         run: ch26::run,
+    },
+    Chapter {
+        book: "1 Samuel",
+        number: 27,
+        title: "Achish grants David Ziklag",
+        verses: 12,
+        run: ch27::run,
     },
 ];
