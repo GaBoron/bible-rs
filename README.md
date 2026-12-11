@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 926 | 77.88% |
-| Old Testament (39 books) | 929 | 926 | 99.68% |
+| **The entire Bible (66 books)** | 1,189 | 927 | 77.96% |
+| Old Testament (39 books) | 929 | 927 | 99.78% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Malachi 1.
+The chronicle has reached Malachi 2.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -76,7 +76,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Zephaniah](src/zephaniah/)** | 3 | 3 | 100.00% |
 | **[Haggai](src/haggai/)** | 2 | 2 | 100.00% |
 | **[Zechariah](src/zechariah/)** | 14 | 14 | 100.00% |
-| **[Malachi](src/malachi/)** | 4 | 1 | 25.00% |
+| **[Malachi](src/malachi/)** | 4 | 2 | 50.00% |
 
 <details>
 <summary>The 27 books of the New Testament</summary>
