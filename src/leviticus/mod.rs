@@ -8,6 +8,7 @@ mod ch05;
 mod ch06;
 mod ch07;
 mod ch08;
+mod ch09;
 pub mod state;
 
 /// Preserve the speech of the lawgiver while running distinct state transitions.
@@ -76,5 +77,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Moses consecrates Aaron and his sons at the sanctuary",
         verses: 36,
         run: ch08::run,
+    },
+    Chapter {
+        book: "Leviticus",
+        number: 9,
+        title: "Aaron begins service on the eighth day; the glory appears",
+        verses: 24,
+        run: ch09::run,
     },
 ];
