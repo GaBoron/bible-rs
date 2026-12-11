@@ -4,6 +4,7 @@ mod ch01;
 mod ch02;
 mod ch03;
 mod ch04;
+mod ch05;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -34,5 +35,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Jesus, full of the Holy Spirit, returned from the Jordan and…",
         verses: 44,
         run: ch04::run,
+    },
+    Chapter {
+        book: "Luke",
+        number: 5,
+        title: "Now while the multitude pressed on him and heard the word…",
+        verses: 39,
+        run: ch05::run,
     },
 ];
