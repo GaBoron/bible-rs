@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 893 | 75.11% |
-| Old Testament (39 books) | 929 | 893 | 96.12% |
+| **The entire Bible (66 books)** | 1,189 | 894 | 75.19% |
+| Old Testament (39 books) | 929 | 894 | 96.23% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Jonah 4. Nineveh's reprieve in this account is not a blanket prediction for all time.
+The chronicle has reached Micah 1.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -70,13 +70,13 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Amos](src/amos/)** | 9 | 9 | 100.00% |
 | **[Obadiah](src/obadiah/)** | 1 | 1 | 100.00% |
 | **[Jonah](src/jonah/)** | 4 | 4 | 100.00% |
+| **[Micah](src/micah/)** | 7 | 1 | 14.29% |
 
 <details>
-<summary>The remaining 7 books of the Old Testament</summary>
+<summary>The remaining 6 books of the Old Testament</summary>
 
 | Book | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| Micah | 7 | 0 | 0.00% |
 | Nahum | 3 | 0 | 0.00% |
 | Habakkuk | 3 | 0 | 0.00% |
 | Zephaniah | 3 | 0 | 0.00% |
