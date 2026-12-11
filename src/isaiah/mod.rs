@@ -64,6 +64,7 @@ mod ch60;
 mod ch61;
 mod ch62;
 mod ch63;
+mod ch64;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -507,5 +508,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Who is this who comes from Edom, with dyed garments from…",
         verses: 19,
         run: ch63::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 64,
+        title: "Oh that you would tear the heavens, that you would come…",
+        verses: 12,
+        run: ch64::run,
     },
 ];
