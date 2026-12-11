@@ -5,6 +5,7 @@ mod ch01;
 mod ch02;
 mod ch03;
 mod ch04;
+mod ch05;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -35,5 +36,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Seven women shall take hold of one man in that day…",
         verses: 6,
         run: ch04::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 5,
+        title: "Let me sing for my well beloved a song of my…",
+        verses: 30,
+        run: ch05::run,
     },
 ];
