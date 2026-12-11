@@ -56,6 +56,7 @@ mod ch52;
 mod ch53;
 mod ch54;
 mod ch55;
+mod ch56;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -443,5 +444,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "“Hey! Come, everyone who thirsts, to the waters! Come, he who…",
         verses: 13,
         run: ch55::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 56,
+        title: "The LORD says: “Maintain justice and do what is right, for…",
+        verses: 12,
+        run: ch56::run,
     },
 ];
