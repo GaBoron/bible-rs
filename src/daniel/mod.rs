@@ -11,6 +11,7 @@ mod ch07;
 mod ch08;
 mod ch09;
 mod ch10;
+mod ch11;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -83,5 +84,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Daniel's vision by the river",
         verses: 21,
         run: ch10::run,
+    },
+    Chapter {
+        book: "Daniel",
+        number: 11,
+        title: "The kings in the vision",
+        verses: 45,
+        run: ch11::run,
     },
 ];
