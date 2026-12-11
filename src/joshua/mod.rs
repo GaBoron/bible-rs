@@ -13,6 +13,7 @@ mod ch09;
 mod ch10;
 mod ch11;
 mod ch12;
+mod ch13;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -99,5 +100,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The roll of defeated kings",
         verses: 24,
         run: ch12::run,
+    },
+    Chapter {
+        book: "Joshua",
+        number: 13,
+        title: "The eastern inheritance and land still to come",
+        verses: 33,
+        run: ch13::run,
     },
 ];
