@@ -5,6 +5,7 @@ mod ch01;
 mod ch02;
 mod ch03;
 mod ch04;
+mod ch05;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -35,5 +36,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "“You also, son of man, take a tile, and lay it…",
         verses: 17,
         run: ch04::run,
+    },
+    Chapter {
+        book: "Ezekiel",
+        number: 5,
+        title: "“You, son of man, take a sharp sword. You shall take…",
+        verses: 17,
+        run: ch05::run,
     },
 ];
