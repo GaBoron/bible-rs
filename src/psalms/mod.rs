@@ -14,6 +14,7 @@ mod ch10;
 mod ch100;
 mod ch101;
 mod ch102;
+mod ch103;
 mod ch11;
 mod ch12;
 mod ch13;
@@ -818,5 +819,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "A Prayer of the afflicted, when he is overwhelmed and pours out his complaint before the LORD.",
         verses: 28,
         run: ch102::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 103,
+        title: "By David.",
+        verses: 22,
+        run: ch103::run,
     },
 ];
