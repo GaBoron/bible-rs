@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 1166 | 98.07% |
+| **The entire Bible (66 books)** | 1,189 | 1167 | 98.15% |
 | Old Testament (39 books) | 929 | 929 | 100.00% |
-| New Testament (27 books) | 260 | 237 | 91.15% |
+| New Testament (27 books) | 260 | 238 | 91.54% |
 
-The chronicle has reached 3 John 1. The letter preserves its claims, counsel, and greetings without executing them as later events.
+The chronicle has reached Jude 1. The letter preserves its claims, counsel, and greetings without executing them as later events.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -102,13 +102,13 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[1 John](src/john1/)** | 5 | 5 | 100.00% |
 | **[2 John](src/john2/)** | 1 | 1 | 100.00% |
 | **[3 John](src/john3/)** | 1 | 1 | 100.00% |
+| **[Jude](src/jude/)** | 1 | 1 | 100.00% |
 
 <details>
-<summary>The remaining 2 books of the New Testament</summary>
+<summary>The remaining 1 books of the New Testament</summary>
 
 | Book | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| Jude | 1 | 0 | 0.00% |
 | Revelation | 22 | 0 | 0.00% |
 
 </details>
@@ -183,6 +183,7 @@ cargo run -- "2 Peter" 3
 cargo run -- "1 John" 5
 cargo run -- "2 John" 1
 cargo run -- "3 John" 1
+cargo run -- "Jude" 1
 cargo test --locked
 ~~~
 
