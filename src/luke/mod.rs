@@ -20,6 +20,7 @@ mod ch17;
 mod ch18;
 mod ch19;
 mod ch20;
+mod ch21;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -162,5 +163,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "On one of those days, as he was teaching the people…",
         verses: 47,
         run: ch20::run,
+    },
+    Chapter {
+        book: "Luke",
+        number: 21,
+        title: "He looked up and saw the rich people who were putting…",
+        verses: 38,
+        run: ch21::run,
     },
 ];
