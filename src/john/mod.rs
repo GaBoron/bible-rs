@@ -7,6 +7,7 @@ mod ch04;
 mod ch05;
 mod ch06;
 mod ch07;
+mod ch08;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -58,5 +59,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "After these things, Jesus was walking in Galilee, for he wouldn’t…",
         verses: 53,
         run: ch07::run,
+    },
+    Chapter {
+        book: "John",
+        number: 8,
+        title: "but Jesus went to the Mount of Olives.",
+        verses: 59,
+        run: ch08::run,
     },
 ];
