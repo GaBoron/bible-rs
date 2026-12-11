@@ -15,6 +15,7 @@ mod ch12;
 mod ch13;
 mod ch14;
 mod ch15;
+mod ch16;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -122,5 +123,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The lost sheep, coin, and son",
         verses: 32,
         run: ch15::run,
+    },
+    Chapter {
+        book: "Luke",
+        number: 16,
+        title: "He also said to his disciples, “There was a certain rich…",
+        verses: 31,
+        run: ch16::run,
     },
 ];
