@@ -1,0 +1,19 @@
+use crate::{Trace, World};
+
+pub fn run(_: &mut World, t: &mut Trace) {
+    // This passage describes or recounts events without modifying the current ledger.
+    super::trace_verses(VERSES, t, |_| {});
+}
+
+// World English Bible (engwebp), public domain.
+const VERSES: &[&str] = &[
+    "May the LORD answer you in the day of trouble. May the name of the God of Jacob set you up on high,",
+    "send you help from the sanctuary, grant you support from Zion,",
+    "remember all your offerings, and accept your burned sacrifice. Selah.",
+    "May he grant you your heart’s desire, and fulfill all your counsel.",
+    "We will triumph in your salvation. In the name of our God, we will set up our banners. May the LORD grant all your requests.",
+    "Now I know that the LORD saves his anointed. He will answer him from his holy heaven, with the saving strength of his right hand.",
+    "Some trust in chariots, and some in horses, but we trust in the name of the LORD our God.",
+    "They are bowed down and fallen, but we rise up, and stand upright.",
+    "Save, LORD! Let the King answer us when we call!",
+];
