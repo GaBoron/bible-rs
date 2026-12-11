@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 888 | 74.68% |
-| Old Testament (39 books) | 929 | 888 | 95.59% |
+| **The entire Bible (66 books)** | 1,189 | 889 | 74.77% |
+| Old Testament (39 books) | 929 | 889 | 95.69% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Amos 9. Amaziah's opposition is recorded; the visions do not enact judgment in the current world.
+The chronicle has reached Obadiah 1. The oracle is preserved as speech, not a claim that its promised events have already happened.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -68,13 +68,13 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Hosea](src/hosea/)** | 14 | 14 | 100.00% |
 | **[Joel](src/joel/)** | 3 | 3 | 100.00% |
 | **[Amos](src/amos/)** | 9 | 9 | 100.00% |
+| **[Obadiah](src/obadiah/)** | 1 | 1 | 100.00% |
 
 <details>
-<summary>The remaining 9 books of the Old Testament</summary>
+<summary>The remaining 8 books of the Old Testament</summary>
 
 | Book | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| Obadiah | 1 | 0 | 0.00% |
 | Jonah | 4 | 0 | 0.00% |
 | Micah | 7 | 0 | 0.00% |
 | Nahum | 3 | 0 | 0.00% |
@@ -157,6 +157,7 @@ cargo run -- "Daniel" 12
 cargo run -- "Hosea" 14
 cargo run -- "Joel" 3
 cargo run -- "Amos" 9
+cargo run -- "Obadiah" 1
 cargo test --locked
 ~~~
 

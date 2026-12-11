@@ -49,6 +49,7 @@ mod joel;
 mod lamentations;
 mod leviticus;
 mod numbers;
+mod obadiah;
 mod proverbs;
 mod psalms;
 mod song;
@@ -127,7 +128,8 @@ const CHAPTER_COUNT: usize = genesis::CHAPTERS.len()
     + daniel::CHAPTERS.len()
     + hosea::CHAPTERS.len()
     + joel::CHAPTERS.len()
-    + amos::CHAPTERS.len();
+    + amos::CHAPTERS.len()
+    + obadiah::CHAPTERS.len();
 pub static CHAPTERS: &[Chapter] = &{
     let mut chapters = [genesis::CHAPTERS[0]; CHAPTER_COUNT];
     let mut i = 0;
@@ -680,6 +682,41 @@ pub static CHAPTERS: &[Chapter] = &{
             + count_joel
             + count_amos] = amos::CHAPTERS[count_amos];
         count_amos += 1;
+    }
+    let mut count_obadiah = 0;
+    while count_obadiah < obadiah::CHAPTERS.len() {
+        chapters[i
+            + j
+            + k
+            + l
+            + m
+            + count_joshua
+            + count_judges
+            + count_ruth
+            + count_samuel1
+            + count_samuel2
+            + count_kings1
+            + count_kings2
+            + count_chronicles1
+            + count_chronicles2
+            + count_ezra
+            + count_nehemiah
+            + count_esther
+            + count_job
+            + count_psalms
+            + count_proverbs
+            + count_ecclesiastes
+            + count_song
+            + count_isaiah
+            + count_jeremiah
+            + count_lamentations
+            + count_ezekiel
+            + count_daniel
+            + count_hosea
+            + count_joel
+            + count_amos
+            + count_obadiah] = obadiah::CHAPTERS[count_obadiah];
+        count_obadiah += 1;
     }
     chapters
 };
