@@ -12,6 +12,7 @@ mod ch08;
 mod ch09;
 mod ch10;
 mod ch11;
+mod ch12;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -91,5 +92,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "David sends Uriah to his death",
         verses: 27,
         run: ch11::run,
+    },
+    Chapter {
+        book: "2 Samuel",
+        number: 12,
+        title: "Nathan confronts David; Solomon is born",
+        verses: 31,
+        run: ch12::run,
     },
 ];
