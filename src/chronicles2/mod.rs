@@ -21,6 +21,7 @@ mod ch17;
 mod ch18;
 mod ch19;
 mod ch20;
+mod ch21;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -163,5 +164,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Judah gathers in the valley of blessing",
         verses: 37,
         run: ch20::run,
+    },
+    Chapter {
+        book: "2 Chronicles",
+        number: 21,
+        title: "The reign and death of Jehoram",
+        verses: 20,
+        run: ch21::run,
     },
 ];
