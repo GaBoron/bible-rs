@@ -1,0 +1,15 @@
+use crate::{Trace, World};
+
+pub fn run(_: &mut World, t: &mut Trace) {
+    // This passage describes or recounts events without modifying the current ledger.
+    super::trace_verses(VERSES, t, |_| {});
+}
+
+// World English Bible (engwebp), public domain.
+const VERSES: &[&str] = &[
+    "Shout for joy to the LORD, all you lands!",
+    "Serve the LORD with gladness. Come before his presence with singing.",
+    "Know that the LORD, he is God. It is he who has made us, and we are his. We are his people, and the sheep of his pasture.",
+    "Enter into his gates with thanksgiving, and into his courts with praise. Give thanks to him, and bless his name.",
+    "For the LORD is good. His loving kindness endures forever, his faithfulness to all generations.",
+];

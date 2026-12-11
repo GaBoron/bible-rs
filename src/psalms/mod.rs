@@ -11,6 +11,7 @@ mod ch07;
 mod ch08;
 mod ch09;
 mod ch10;
+mod ch100;
 mod ch11;
 mod ch12;
 mod ch13;
@@ -794,5 +795,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The LORD reigns! Let the peoples tremble. He sits enthroned…",
         verses: 9,
         run: ch99::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 100,
+        title: "A Psalm of thanksgiving.",
+        verses: 5,
+        run: ch100::run,
     },
 ];
