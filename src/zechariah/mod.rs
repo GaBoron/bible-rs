@@ -4,6 +4,7 @@ use crate::leviticus::trace_verses;
 mod ch01;
 mod ch02;
 mod ch03;
+mod ch04;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -27,5 +28,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Joshua the high priest in the vision",
         verses: 10,
         run: ch03::run,
+    },
+    Chapter {
+        book: "Zechariah",
+        number: 4,
+        title: "The lamp stand and the word to Zerubbabel",
+        verses: 14,
+        run: ch04::run,
     },
 ];
