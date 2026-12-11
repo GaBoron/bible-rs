@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 676 | 56.85% |
-| Old Testament (39 books) | 929 | 676 | 72.77% |
+| **The entire Bible (66 books)** | 1,189 | 677 | 56.94% |
+| Old Testament (39 books) | 929 | 677 | 72.87% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Song of Solomon 5.
+The chronicle has reached Song of Solomon 6.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -59,7 +59,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Psalms](src/psalms/)** | 150 | 150 | 100.00% |
 | **[Proverbs](src/proverbs/)** | 31 | 31 | 100.00% |
 | **[Ecclesiastes](src/ecclesiastes/)** | 12 | 12 | 100.00% |
-| **[Song of Solomon](src/song/)** | 8 | 5 | 62.50% |
+| **[Song of Solomon](src/song/)** | 8 | 6 | 75.00% |
 
 <details>
 <summary>The remaining 17 books of the Old Testament</summary>
