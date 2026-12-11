@@ -203,3 +203,52 @@ fn the_entry_rule_remembers_the_deaths_without_enacting_an_annual_ritual() {
         );
     }
 }
+
+#[test]
+fn the_schedule_inherits_passover_and_atonement_but_does_not_advance_time() {
+    use bible_rs::levitical::CalendarRule;
+    let lev22 = world("Leviticus", 22);
+    let lev23 = world("Leviticus", 23);
+    assert_eq!(lev23.exodus, lev22.exodus);
+    assert_eq!(lev23.people(), lev22.people());
+    let atonement = lev22.leviticus.atonement.unwrap();
+    assert_eq!(
+        lev23.leviticus.feasts["Day of Atonement"],
+        CalendarRule::Date {
+            month: atonement.month,
+            day: atonement.day
+        }
+    );
+    assert_eq!(
+        lev23.leviticus.feasts["Passover at evening"],
+        CalendarRule::Date { month: 1, day: 14 }
+    );
+    assert_eq!(
+        lev23.leviticus.feasts["Weeks (Harvest)"],
+        CalendarRule::AfterFirstSheaf { elapsed_days: 49 }
+    );
+}
+
+#[test]
+fn the_case_resolves_and_bread_uses_the_existing_tabernacle() {
+    use bible_rs::{Life, levitical::Verdict};
+    let before = world("Leviticus", 23);
+    let after = world("Leviticus", 24);
+    assert!(before.exodus.sanctuary_placements.contains_key("table"));
+    assert!(before.leviticus.bread.is_none());
+    let bread = after.leviticus.bread.unwrap();
+    assert_eq!(bread.rows * bread.loaves_per_row, 12);
+    assert_eq!(bread.flour_ephah_tenths(), 24);
+    assert_eq!(
+        after.leviticus.evening_to_morning_lamp_caretaker,
+        Some("Aaron")
+    );
+    let id = after.leviticus.blasphemy_case_accused.unwrap();
+    assert!(before.person(id).is_none());
+    let person = after.person(id).unwrap();
+    assert!(person.parents.contains("Shelomith"));
+    assert_eq!(person.life, Life::Dead);
+    assert_eq!(person.place, Some("outside Sinai camp"));
+    assert_eq!(after.leviticus.blasphemy_case, Some(Verdict::CarriedOut));
+    assert!(!after.captives.contains(id));
+}

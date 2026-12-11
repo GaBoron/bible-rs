@@ -23,6 +23,7 @@ mod ch20;
 mod ch21;
 mod ch22;
 mod ch23;
+mod ch24;
 pub mod state;
 
 /// Preserve the speech of the lawgiver while running distinct state transitions.
@@ -196,5 +197,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The feasts are ordered without advancing the Sinai calendar",
         verses: 44,
         run: ch23::run,
+    },
+    Chapter {
+        book: "Leviticus",
+        number: 24,
+        title: "Lamps, bread, and the case held for judgment",
+        verses: 23,
+        run: ch24::run,
     },
 ];
