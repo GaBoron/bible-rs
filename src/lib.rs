@@ -4,6 +4,8 @@ use std::fmt::{self, Write};
 
 mod exodus;
 mod genesis;
+mod leviticus;
+pub use leviticus::state as levitical;
 mod world;
 pub use world::TabletState;
 pub use world::{ArkStage, Heir, Life, Person, Structure, Tree, World};
@@ -48,7 +50,8 @@ pub struct Chapter {
 }
 
 // Read order is canonical; replay never resets World at a book boundary.
-const CHAPTER_COUNT: usize = genesis::CHAPTERS.len() + exodus::CHAPTERS.len();
+const CHAPTER_COUNT: usize =
+    genesis::CHAPTERS.len() + exodus::CHAPTERS.len() + leviticus::CHAPTERS.len();
 pub static CHAPTERS: &[Chapter] = &{
     let mut chapters = [genesis::CHAPTERS[0]; CHAPTER_COUNT];
     let mut i = 0;
@@ -60,6 +63,11 @@ pub static CHAPTERS: &[Chapter] = &{
     while j < exodus::CHAPTERS.len() {
         chapters[i + j] = exodus::CHAPTERS[j];
         j += 1;
+    }
+    let mut k = 0;
+    while k < leviticus::CHAPTERS.len() {
+        chapters[i + j + k] = leviticus::CHAPTERS[k];
+        k += 1;
     }
     chapters
 };
