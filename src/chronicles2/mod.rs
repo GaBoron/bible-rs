@@ -20,6 +20,7 @@ mod ch16;
 mod ch17;
 mod ch18;
 mod ch19;
+mod ch20;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -155,5 +156,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Jehoshaphat sets judges in Judah",
         verses: 11,
         run: ch19::run,
+    },
+    Chapter {
+        book: "2 Chronicles",
+        number: 20,
+        title: "Judah gathers in the valley of blessing",
+        verses: 37,
+        run: ch20::run,
     },
 ];
