@@ -373,6 +373,7 @@ pub struct World {
     pub daniel: crate::daniel_state::DanielState,
     pub hosea: crate::hosea_state::HoseaState,
     pub amos: crate::amos_state::AmosState,
+    pub jonah: crate::jonah_state::JonahState,
     pub eden: Eden,
     pub ark: Ark,
     pub covenants: Covenants,
