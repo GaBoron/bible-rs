@@ -19,6 +19,7 @@ mod ch16;
 mod ch17;
 mod ch18;
 mod ch19;
+mod ch20;
 pub mod state;
 
 /// Preserve the speech of the lawgiver while running distinct state transitions.
@@ -164,5 +165,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Gleaning, neighbourly duties, and honest measures",
         verses: 37,
         run: ch19::run,
+    },
+    Chapter {
+        book: "Leviticus",
+        number: 20,
+        title: "Sanctions and renewed distinctions for Israel",
+        verses: 27,
+        run: ch20::run,
     },
 ];
