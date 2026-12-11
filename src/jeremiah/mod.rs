@@ -30,6 +30,7 @@ mod ch26;
 mod ch27;
 mod ch28;
 mod ch29;
+mod ch30;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -235,5 +236,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The letter to those in exile",
         verses: 32,
         run: ch29::run,
+    },
+    Chapter {
+        book: "Jeremiah",
+        number: 30,
+        title: "The word that came to Jeremiah from the LORD, saying",
+        verses: 24,
+        run: ch30::run,
     },
 ];
