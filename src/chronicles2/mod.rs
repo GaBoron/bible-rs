@@ -33,6 +33,7 @@ mod ch29;
 mod ch30;
 mod ch31;
 mod ch32;
+mod ch33;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -259,5 +260,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Sennacherib's threat and Hezekiah's last years",
         verses: 33,
         run: ch32::run,
+    },
+    Chapter {
+        book: "2 Chronicles",
+        number: 33,
+        title: "Manasseh humbles himself and Amon succeeds",
+        verses: 25,
+        run: ch33::run,
     },
 ];
