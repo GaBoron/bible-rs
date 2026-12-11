@@ -53,6 +53,7 @@ mod ch49;
 mod ch50;
 mod ch51;
 mod ch52;
+mod ch53;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -419,5 +420,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Awake, awake! Put on your strength, Zion. Put on your beautiful…",
         verses: 15,
         run: ch52::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 53,
+        title: "The suffering servant",
+        verses: 12,
+        run: ch53::run,
     },
 ];
