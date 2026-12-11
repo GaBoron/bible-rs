@@ -98,6 +98,7 @@ mod ch94;
 mod ch95;
 mod ch96;
 mod ch97;
+mod ch98;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -778,5 +779,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The LORD reigns! Let the earth rejoice! Let the multitude…",
         verses: 12,
         run: ch97::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 98,
+        title: "A Psalm.",
+        verses: 9,
+        run: ch98::run,
     },
 ];
