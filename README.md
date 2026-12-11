@@ -1,5 +1,7 @@
 # bible-rs
 
+[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Русский](README.ru.md) · [Português](README.pt.md)
+
 > **In the beginning, there was `World::default()`.**
 >
 > And the world was without form, and darkness was upon the face of memory.
