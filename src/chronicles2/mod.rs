@@ -14,6 +14,7 @@ mod ch10;
 mod ch11;
 mod ch12;
 mod ch13;
+mod ch14;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -107,5 +108,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Abijah and the battle with Jeroboam",
         verses: 22,
         run: ch13::run,
+    },
+    Chapter {
+        book: "2 Chronicles",
+        number: 14,
+        title: "Asa's reforms and the battle with Zerah",
+        verses: 15,
+        run: ch14::run,
     },
 ];
