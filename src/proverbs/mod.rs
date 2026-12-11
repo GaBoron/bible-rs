@@ -23,6 +23,7 @@ mod ch19;
 mod ch20;
 mod ch21;
 mod ch22;
+mod ch23;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -178,5 +179,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "A good name is more desirable than great riches…",
         verses: 29,
         run: ch22::run,
+    },
+    Chapter {
+        book: "Proverbs",
+        number: 23,
+        title: "When you sit to eat with a ruler, consider…",
+        verses: 35,
+        run: ch23::run,
     },
 ];
