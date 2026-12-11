@@ -91,6 +91,7 @@ mod ch87;
 mod ch88;
 mod ch89;
 mod ch90;
+mod ch91;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -722,5 +723,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "A Prayer by Moses, the man of God.",
         verses: 17,
         run: ch90::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 91,
+        title: "He who dwells in the secret place of the Most…",
+        verses: 16,
+        run: ch91::run,
     },
 ];
