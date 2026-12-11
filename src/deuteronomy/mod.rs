@@ -24,6 +24,7 @@ mod ch20;
 mod ch21;
 mod ch22;
 mod ch23;
+mod ch24;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -187,5 +188,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The assembly, the camp, and obligations to neighbors",
         verses: 25,
         run: ch23::run,
+    },
+    Chapter {
+        book: "Deuteronomy",
+        number: 24,
+        title: "Pledges, wages, and gleanings",
+        verses: 22,
+        run: ch24::run,
     },
 ];
