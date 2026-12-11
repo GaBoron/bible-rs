@@ -10,6 +10,7 @@ mod ch06;
 mod ch07;
 mod ch08;
 mod ch09;
+mod ch10;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -75,5 +76,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The broken tablets and the memory of intercession",
         verses: 29,
         run: ch09::run,
+    },
+    Chapter {
+        book: "Deuteronomy",
+        number: 10,
+        title: "The tablets, Levi, and the charge to love the foreigner",
+        verses: 22,
+        run: ch10::run,
     },
 ];
