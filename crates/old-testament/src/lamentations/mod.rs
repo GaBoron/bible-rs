@@ -1,5 +1,4 @@
 use crate::Chapter;
-use crate::leviticus::trace_verses;
 
 mod ch01;
 mod ch02;

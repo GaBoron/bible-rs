@@ -107,6 +107,33 @@ fn main() -> ExitCode {
             }
             ExitCode::SUCCESS
         }),
+        [flag, book, number] if flag == "--poem" => at_chapter(book, number, |c| {
+            use bible_rs::poetry::Indentation;
+            let trace = c.execute().trace;
+            if trace.poem().is_empty() {
+                eprintln!("No source line layout cataloged for {c}.");
+                return ExitCode::FAILURE;
+            }
+            println!("{c}");
+            for verse in trace.poem() {
+                for (i, line) in verse.lines.iter().enumerate() {
+                    if line.break_before {
+                        println!();
+                    }
+                    let marker = if i == 0 {
+                        format!("{}:{:02}", c.number, verse.number)
+                    } else {
+                        String::new()
+                    };
+                    let indent = match line.indentation {
+                        Indentation::Main => "",
+                        Indentation::Continuation => "  ",
+                    };
+                    println!("{marker:>6} {indent}{}", line.text);
+                }
+            }
+            ExitCode::SUCCESS
+        }),
         [flag, book, number] if flag == "--references" => at_chapter(book, number, |c| {
             let trace = c.execute().trace;
             if trace.references().is_empty() {
@@ -142,7 +169,7 @@ fn main() -> ExitCode {
         }),
         _ => {
             eprintln!("Usage: bible-rs --list | bible-rs <book> <chapter>");
-            eprintln!("       bible-rs --world|--passages|--references <book> <chapter>");
+            eprintln!("       bible-rs --world|--passages|--poem|--references <book> <chapter>");
             eprintln!("       bible-rs --person|--event <book> <chapter> <name>");
             ExitCode::from(2)
         }

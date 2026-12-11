@@ -89,6 +89,7 @@ pub struct Trace {
     entries: Vec<Entry>,
     passages: Vec<PassageSpan>,
     stanzas: Vec<poetry::StanzaSpan>,
+    poem: &'static [poetry::PoemVerse],
     links: Vec<references::ScriptureLink>,
     silent: bool,
 }
@@ -114,6 +115,10 @@ impl Trace {
 
     pub fn passages(&self) -> &[PassageSpan] {
         &self.passages
+    }
+
+    pub fn poem(&self) -> &'static [poetry::PoemVerse] {
+        self.poem
     }
 
     pub fn stanzas(&self) -> &[poetry::StanzaSpan] {
