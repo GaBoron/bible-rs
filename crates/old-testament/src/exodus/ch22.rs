@@ -1,3 +1,4 @@
+use bible_core::sinai_cases::{BorrowedAnimals, EntrustedAnimals, Remedy};
 use crate::{Trace, World};
 
 pub fn run(w: &mut World, t: &mut Trace) {
@@ -46,6 +47,11 @@ pub fn run(w: &mut World, t: &mut Trace) {
 
     t.note(12, "If the animal is stolen, the thief makes restitution.");
 
+    w.exodus.civil_rules.entrusted_animals = Some(EntrustedAnimals {
+        accepted_oath: Remedy::NoRestitution,
+        theft: Remedy::ThiefMakesRestitution,
+        evidence_of_tearing: Remedy::NoRestitution,
+    });
     t.note(
         13,
         "Evidence that a wild animal tore it excuses compensation.",
@@ -56,6 +62,11 @@ pub fn run(w: &mut World, t: &mut Trace) {
         "A borrower makes good an injured or dead animal if its owner was absent.",
     );
 
+    w.exodus.civil_rules.borrowed_animals = Some(BorrowedAnimals {
+        absent_owner: Remedy::BorrowerMakesRestitution,
+        present_owner: Remedy::NoRestitution,
+        hired: Remedy::GovernedByHire,
+    });
     t.note(
         15,
         "When the owner was present no compensation is due; a hired animal came for its fee.",

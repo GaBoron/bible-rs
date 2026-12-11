@@ -278,6 +278,7 @@ pub enum TabletState {
 
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
 pub struct ExodusState {
+    pub civil_rules: crate::sinai_cases::SinaiCivilRules,
     pub sanctuary_erected: bool,
     pub sanctuary_erection_date: Option<(u8, u8, u8)>,
     pub sanctuary_placements: BTreeMap<&'static str, &'static str>,

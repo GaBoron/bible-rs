@@ -1,3 +1,4 @@
+use bible_core::sinai_cases::Remedy;
 use crate::{Trace, World};
 
 pub fn run(w: &mut World, t: &mut Trace) {
@@ -140,6 +141,7 @@ pub fn run(w: &mut World, t: &mut Trace) {
         "The code considers livestock falling into a pit someone has left open.",
     );
 
+    w.exodus.civil_rules.uncovered_pit = Some(Remedy::PitOwnerPaysAndTakesCarcass);
     t.note(
         34,
         "The person responsible for the pit pays the animal's owner and receives the dead animal.",
@@ -147,5 +149,6 @@ pub fn run(w: &mut World, t: &mut Trace) {
 
     t.note(35, "When one bull kills another, they share the live bull's sale proceeds and the dead animal.");
 
+    w.exodus.civil_rules.ox_kills_ox = Some((Remedy::DivideSaleProceedsAndCarcass, Remedy::ReplaceOxAndKeepCarcass));
     t.note(36, "If the dangerous bull was already known and not confined, the owner replaces the loss outright.");
 }

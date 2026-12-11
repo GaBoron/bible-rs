@@ -8,6 +8,7 @@ pub mod literary;
 pub mod passion;
 pub mod poetry;
 pub mod references;
+pub mod sinai_cases;
 pub mod world;
 pub use literary::{PassageKind, PassageSpan};
 pub use world::{ArkStage, Heir, Life, Person, Structure, TabletState, Tree, World};
