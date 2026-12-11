@@ -9,6 +9,7 @@ mod ch05;
 mod ch06;
 mod ch07;
 mod ch08;
+mod ch09;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -67,5 +68,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The word of the LORD of Armies came to me.",
         verses: 23,
         run: ch08::run,
+    },
+    Chapter {
+        book: "Zechariah",
+        number: 9,
+        title: "The humble king promised",
+        verses: 17,
+        run: ch09::run,
     },
 ];
