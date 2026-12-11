@@ -25,6 +25,7 @@ mod ch21;
 mod ch22;
 mod ch23;
 mod ch24;
+mod ch25;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -195,5 +196,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The siege sign and the death of Ezekiel's wife",
         verses: 27,
         run: ch24::run,
+    },
+    Chapter {
+        book: "Ezekiel",
+        number: 25,
+        title: "The LORD’s word came to me, saying",
+        verses: 17,
+        run: ch25::run,
     },
 ];
