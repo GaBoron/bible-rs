@@ -34,6 +34,7 @@ mod ch30;
 mod ch31;
 mod ch32;
 mod ch33;
+mod ch34;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -267,5 +268,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Moses blesses the tribes before his death",
         verses: 29,
         run: ch33::run,
+    },
+    Chapter {
+        book: "Deuteronomy",
+        number: 34,
+        title: "Moses dies in Moab and Israel listens to Joshua",
+        verses: 12,
+        run: ch34::run,
     },
 ];

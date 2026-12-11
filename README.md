@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 186 | 15.64% |
-| Old Testament (39 books) | 929 | 186 | 20.02% |
+| **The entire Bible (66 books)** | 1,189 | 187 | 15.73% |
+| Old Testament (39 books) | 929 | 187 | 20.13% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The first four books are complete. Moses speaks in Moab: Deuteronomy stands at 33 of 34 chapters. The Jordan has yet to be crossed.
+The five books of the Torah are complete. Moses has seen the land from Nebo and died in Moab. Israel listens to Joshua. The Jordan has yet to be crossed.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -42,7 +42,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Exodus](src/exodus/)** | 40 | 40 | 100.00% |
 | **[Leviticus](src/leviticus/)** | 27 | 27 | 100.00% |
 | **[Numbers](src/numbers/)** | 36 | 36 | 100.00% |
-| **[Deuteronomy](src/deuteronomy/)** | 34 | 33 | 97.06% |
+| **[Deuteronomy](src/deuteronomy/)** | 34 | 34 | 100.00% |
 
 <details>
 <summary>The remaining 34 books of the Old Testament</summary>
@@ -131,10 +131,11 @@ cargo run -- Genesis 1
 cargo run -- Exodus 14
 cargo run -- Leviticus 27
 cargo run -- Numbers 36
+cargo run -- Deuteronomy 34
 cargo test --locked
 ~~~
 
-The CLI prints the requested chapter as a verse-numbered trace. No need to read ninety chapters of terminal output before reaching Leviticus; the runtime bears that burden in silence.
+The CLI prints the requested chapter as a verse-numbered trace. No need to read 186 chapters of terminal output before reaching Nebo; the runtime bears that burden in silence.
 
 ## The World Shall Remember
 
@@ -146,6 +147,8 @@ A genealogy does not advance every person's age. A flashback does not erase anyo
 
 Leviticus keeps the law distinct from its execution. A Jubilee proclaimed is not a field already returned. The death of a priest, on the other hand, changes who can serve in the next chapter. Ritual categories belong to the text's historical setting and are not medical diagnoses.
 
+Deuteronomy remembers the victories and grants east of the Jordan without executing them a second time. The covenant in Moab is recorded beside, not in place of, Sinai. Joshua inherits the people’s allegiance, not a completed crossing.
+
 ## The Text Beneath the Code
 
 The source is the public-domain English [World English Bible (`engwebp`)](https://www.ebible.org/find/show.php?id=engwebp). Chapter and verse numbers follow the [USFM archive](https://ebible.org/Scriptures/engwebp_usfm.zip), pinned by SHA-256:
@@ -154,7 +157,7 @@ The source is the public-domain English [World English Bible (`engwebp`)](https:
 97241a139e4ef0f0e8e544b28eb56e2cf2f3ccfdb7f40856851eb333e5065c1a
 ~~~
 
-This is a software adaptation, not a new translation or a physical simulation. The trace preserves the verse numbers and leaves source footnotes out of the narrative. Leviticus and Numbers retain much of the original English wording of the laws and recast selected narrative verses. Every verse lives in Rust source, including the verses whose only duty is to be read. The compiler shall have the whole text. State transitions run independently of the wording.
+This is a software adaptation, not a new translation or a physical simulation. The trace preserves the verse numbers and leaves source footnotes out of the narrative. Leviticus and Numbers retain much of the original English wording of the laws and recast selected narrative verses. Deuteronomy uses the English source wording for its addresses, laws, song, and final narrative. Every verse lives in Rust source, including the verses whose only duty is to be read. The compiler shall have the whole text. State transitions run independently of the wording.
 
 And there was evening, and there was morning. And then came the next commit.
 
