@@ -10,6 +10,7 @@ mod ch06;
 mod ch07;
 mod ch08;
 mod ch09;
+mod ch10;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -75,5 +76,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Jehu rises and the house of Ahab falls",
         verses: 37,
         run: ch09::run,
+    },
+    Chapter {
+        book: "2 Kings",
+        number: 10,
+        title: "Jehu's reign and successor",
+        verses: 36,
+        run: ch10::run,
     },
 ];
