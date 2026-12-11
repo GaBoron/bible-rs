@@ -12,6 +12,7 @@ mod ch08;
 mod ch09;
 mod ch10;
 mod ch11;
+mod ch12;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -91,5 +92,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "David at Hebron, Jerusalem, and the mighty men",
         verses: 47,
         run: ch11::run,
+    },
+    Chapter {
+        book: "1 Chronicles",
+        number: 12,
+        title: "The people gather to make David king",
+        verses: 40,
+        run: ch12::run,
     },
 ];
