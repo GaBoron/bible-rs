@@ -20,6 +20,7 @@ mod ch16;
 mod ch17;
 mod ch18;
 mod ch19;
+mod ch20;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -155,5 +156,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Elijah calls Elisha",
         verses: 21,
         run: ch19::run,
+    },
+    Chapter {
+        book: "1 Kings",
+        number: 20,
+        title: "Ahab makes a covenant with Ben Hadad",
+        verses: 43,
+        run: ch20::run,
     },
 ];
