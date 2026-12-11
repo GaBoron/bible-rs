@@ -41,6 +41,7 @@ mod ch37;
 mod ch38;
 mod ch39;
 mod ch40;
+mod ch41;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -323,5 +324,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The temple vision begins",
         verses: 49,
         run: ch40::run,
+    },
+    Chapter {
+        book: "Ezekiel",
+        number: 41,
+        title: "He brought me to the nave and measured the posts, six…",
+        verses: 26,
+        run: ch41::run,
     },
 ];
