@@ -24,6 +24,8 @@ mod chronicles2;
 pub use chronicles2::state as chronicles2_state;
 mod ezra;
 pub use ezra::state as ezra_state;
+mod nehemiah;
+pub use nehemiah::state as nehemiah_state;
 mod exodus;
 mod genesis;
 mod leviticus;
@@ -88,7 +90,8 @@ const CHAPTER_COUNT: usize = genesis::CHAPTERS.len()
     + kings2::CHAPTERS.len()
     + chronicles1::CHAPTERS.len()
     + chronicles2::CHAPTERS.len()
-    + ezra::CHAPTERS.len();
+    + ezra::CHAPTERS.len()
+    + nehemiah::CHAPTERS.len();
 pub static CHAPTERS: &[Chapter] = &{
     let mut chapters = [genesis::CHAPTERS[0]; CHAPTER_COUNT];
     let mut i = 0;
@@ -236,6 +239,26 @@ pub static CHAPTERS: &[Chapter] = &{
             + count_chronicles2
             + count_ezra] = ezra::CHAPTERS[count_ezra];
         count_ezra += 1;
+    }
+    let mut count_nehemiah = 0;
+    while count_nehemiah < nehemiah::CHAPTERS.len() {
+        chapters[i
+            + j
+            + k
+            + l
+            + m
+            + count_joshua
+            + count_judges
+            + count_ruth
+            + count_samuel1
+            + count_samuel2
+            + count_kings1
+            + count_kings2
+            + count_chronicles1
+            + count_chronicles2
+            + count_ezra
+            + count_nehemiah] = nehemiah::CHAPTERS[count_nehemiah];
+        count_nehemiah += 1;
     }
     chapters
 };
