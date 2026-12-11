@@ -11,6 +11,7 @@ mod ch07;
 mod ch08;
 mod ch09;
 mod ch10;
+mod ch11;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -83,5 +84,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Job asks why he was formed",
         verses: 22,
         run: ch10::run,
+    },
+    Chapter {
+        book: "Job",
+        number: 11,
+        title: "Zophar replies to Job",
+        verses: 20,
+        run: ch11::run,
     },
 ];
