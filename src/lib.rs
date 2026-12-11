@@ -30,7 +30,6 @@ pub use bible_core::luke_state;
 pub use bible_core::mark_state;
 pub use bible_core::matthew_state;
 pub use bible_core::nehemiah_state;
-pub use bible_core::passion;
 pub use bible_core::philemon_state;
 pub use bible_core::revelation_state;
 pub use bible_core::ruth_state;
@@ -39,6 +38,7 @@ pub use bible_core::samuel2_state;
 pub use bible_core::wilderness;
 pub use bible_core::zechariah_state;
 pub use bible_core::{acts_state, harvest};
+pub use bible_core::{passion, poetry};
 
 // Keep the runtime descriptor's existing public fields and inherent methods.
 // The testament crates only know about core definitions, not the full canon.

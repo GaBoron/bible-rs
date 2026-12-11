@@ -78,11 +78,17 @@ fn main() -> ExitCode {
         [flag, book, number] if flag == "--passages" => at_chapter(book, number, |c| {
             let execution = c.execute();
             println!("{c}");
-            if execution.trace.passages().is_empty() {
+            if execution.trace.passages().is_empty() && execution.trace.stanzas().is_empty() {
                 println!("No structured passage ranges recorded for this chapter.");
             }
             for span in execution.trace.passages() {
                 println!("{}–{} {:?}", span.first_verse, span.last_verse, span.kind);
+            }
+            for stanza in execution.trace.stanzas() {
+                println!(
+                    "{}–{} {:?}",
+                    stanza.first_verse, stanza.last_verse, stanza.letter
+                );
             }
             ExitCode::SUCCESS
         }),
