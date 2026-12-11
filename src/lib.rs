@@ -10,6 +10,8 @@ mod judges;
 pub use judges::state as judges_state;
 mod ruth;
 pub use ruth::state as ruth_state;
+mod samuel1;
+pub use samuel1::state as samuel1_state;
 mod exodus;
 mod genesis;
 mod leviticus;
@@ -67,7 +69,8 @@ const CHAPTER_COUNT: usize = genesis::CHAPTERS.len()
     + deuteronomy::CHAPTERS.len()
     + joshua::CHAPTERS.len()
     + judges::CHAPTERS.len()
-    + ruth::CHAPTERS.len();
+    + ruth::CHAPTERS.len()
+    + samuel1::CHAPTERS.len();
 pub static CHAPTERS: &[Chapter] = &{
     let mut chapters = [genesis::CHAPTERS[0]; CHAPTER_COUNT];
     let mut i = 0;
@@ -110,6 +113,12 @@ pub static CHAPTERS: &[Chapter] = &{
         chapters[i + j + k + l + m + count_joshua + count_judges + count_ruth] =
             ruth::CHAPTERS[count_ruth];
         count_ruth += 1;
+    }
+    let mut count_samuel1 = 0;
+    while count_samuel1 < samuel1::CHAPTERS.len() {
+        chapters[i + j + k + l + m + count_joshua + count_judges + count_ruth + count_samuel1] =
+            samuel1::CHAPTERS[count_samuel1];
+        count_samuel1 += 1;
     }
     chapters
 };
