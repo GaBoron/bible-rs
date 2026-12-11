@@ -18,6 +18,7 @@ mod ch14;
 mod ch15;
 mod ch16;
 mod ch17;
+mod ch18;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -139,5 +140,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Aaron's flowering rod stays before the testimony",
         verses: 13,
         run: ch17::run,
+    },
+    Chapter {
+        book: "Numbers",
+        number: 18,
+        title: "Service, priestly portions, and the tithe of the tithe",
+        verses: 32,
+        run: ch18::run,
     },
 ];
