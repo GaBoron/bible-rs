@@ -14,6 +14,7 @@ mod ch11;
 mod ch12;
 mod ch13;
 mod ch14;
+mod ch15;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -114,5 +115,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "In Iconium, they entered together into the synagogue of the Jews…",
         verses: 28,
         run: ch14::run,
+    },
+    Chapter {
+        book: "Acts",
+        number: 15,
+        title: "The council and its letter",
+        verses: 41,
+        run: ch15::run,
     },
 ];
