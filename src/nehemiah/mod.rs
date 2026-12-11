@@ -12,6 +12,7 @@ mod ch08;
 mod ch09;
 mod ch10;
 mod ch11;
+mod ch12;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -91,5 +92,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The inhabitants of Jerusalem and Judah",
         verses: 36,
         run: ch11::run,
+    },
+    Chapter {
+        book: "Nehemiah",
+        number: 12,
+        title: "Dedication of the wall and provision for the stores",
+        verses: 47,
+        run: ch12::run,
     },
 ];
