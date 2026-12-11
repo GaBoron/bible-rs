@@ -13,6 +13,7 @@ mod ch09;
 mod ch10;
 mod ch11;
 mod ch12;
+mod ch13;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -99,5 +100,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "In that day you will say, “I will give thanks to…",
         verses: 6,
         run: ch12::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 13,
+        title: "The burden of Babylon, which Isaiah the son of Amoz saw.",
+        verses: 22,
+        run: ch13::run,
     },
 ];
