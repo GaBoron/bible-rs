@@ -17,6 +17,7 @@ mod ch14;
 mod ch15;
 mod ch16;
 mod ch17;
+mod ch18;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -138,5 +139,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Jesus said these things, then lifting up his eyes to heaven…",
         verses: 26,
         run: ch17::run,
+    },
+    Chapter {
+        book: "John",
+        number: 18,
+        title: "The arrest and Peter's denials",
+        verses: 40,
+        run: ch18::run,
     },
 ];
