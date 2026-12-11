@@ -33,6 +33,7 @@ mod ch29;
 mod ch30;
 mod ch31;
 mod ch32;
+mod ch33;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -259,5 +260,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The field at Anathoth and the deeds",
         verses: 44,
         run: ch32::run,
+    },
+    Chapter {
+        book: "Jeremiah",
+        number: 33,
+        title: "Moreover the LORD’s word came to Jeremiah the second time, while…",
+        verses: 26,
+        run: ch33::run,
     },
 ];
