@@ -27,6 +27,7 @@ mod ch23;
 mod ch24;
 mod ch25;
 mod ch26;
+mod ch27;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -211,5 +212,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Gatekeepers, treasurers, and officers",
         verses: 32,
         run: ch26::run,
+    },
+    Chapter {
+        book: "1 Chronicles",
+        number: 27,
+        title: "The divisions by month and the royal stewards",
+        verses: 34,
+        run: ch27::run,
     },
 ];
