@@ -362,6 +362,7 @@ pub struct World {
     pub kings1: crate::kings1_state::KingsOneState,
     pub kings2: crate::kings2_state::KingsTwoState,
     pub chronicles1: crate::chronicles1_state::ChroniclesOneState,
+    pub chronicles2: crate::chronicles2_state::ChroniclesTwoState,
     pub eden: Eden,
     pub ark: Ark,
     pub covenants: Covenants,
