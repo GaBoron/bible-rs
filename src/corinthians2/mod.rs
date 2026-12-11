@@ -3,6 +3,7 @@ use crate::Chapter;
 mod ch01;
 mod ch02;
 mod ch03;
+mod ch04;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -25,5 +26,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Are we beginning again to commend ourselves? Or do we need…",
         verses: 18,
         run: ch03::run,
+    },
+    Chapter {
+        book: "2 Corinthians",
+        number: 4,
+        title: "Therefore, seeing we have this ministry, even as we obtained mercy…",
+        verses: 18,
+        run: ch04::run,
     },
 ];
