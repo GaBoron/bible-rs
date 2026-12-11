@@ -29,6 +29,7 @@ mod ch25;
 mod ch26;
 mod ch27;
 mod ch28;
+mod ch29;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -227,5 +228,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Hananiah breaks the yoke",
         verses: 17,
         run: ch28::run,
+    },
+    Chapter {
+        book: "Jeremiah",
+        number: 29,
+        title: "The letter to those in exile",
+        verses: 32,
+        run: ch29::run,
     },
 ];
