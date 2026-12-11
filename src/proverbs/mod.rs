@@ -11,6 +11,7 @@ mod ch07;
 mod ch08;
 mod ch09;
 mod ch10;
+mod ch11;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -82,5 +83,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The proverbs of Solomon",
         verses: 32,
         run: ch10::run,
+    },
+    Chapter {
+        book: "Proverbs",
+        number: 11,
+        title: "A false balance is an abomination to the LORD…",
+        verses: 31,
+        run: ch11::run,
     },
 ];
