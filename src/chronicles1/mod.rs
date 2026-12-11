@@ -14,6 +14,7 @@ mod ch10;
 mod ch11;
 mod ch12;
 mod ch13;
+mod ch14;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -107,5 +108,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The Ark pauses with Obed-Edom",
         verses: 14,
         run: ch13::run,
+    },
+    Chapter {
+        book: "1 Chronicles",
+        number: 14,
+        title: "David's household and victories at Jerusalem",
+        verses: 17,
+        run: ch14::run,
     },
 ];
