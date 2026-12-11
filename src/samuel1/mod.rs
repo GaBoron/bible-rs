@@ -30,6 +30,7 @@ mod ch26;
 mod ch27;
 mod ch28;
 mod ch29;
+mod ch30;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -235,5 +236,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The Philistine lords send David away",
         verses: 11,
         run: ch29::run,
+    },
+    Chapter {
+        book: "1 Samuel",
+        number: 30,
+        title: "The people of Ziklag return and shares are equal",
+        verses: 31,
+        run: ch30::run,
     },
 ];
