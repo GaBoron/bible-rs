@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 973 | 81.83% |
+| **The entire Bible (66 books)** | 1,189 | 974 | 81.92% |
 | Old Testament (39 books) | 929 | 929 | 100.00% |
-| New Testament (27 books) | 260 | 44 | 16.92% |
+| New Testament (27 books) | 260 | 45 | 17.31% |
 
-The chronicle has reached Mark 16. Mark's witness supplements Matthew without repeating the death or resurrecting John.
+The chronicle has reached Luke 1.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -79,13 +79,13 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Malachi](src/malachi/)** | 4 | 4 | 100.00% |
 | **[Matthew](src/matthew/)** | 28 | 28 | 100.00% |
 | **[Mark](src/mark/)** | 16 | 16 | 100.00% |
+| **[Luke](src/luke/)** | 24 | 1 | 4.17% |
 
 <details>
-<summary>The remaining 25 books of the New Testament</summary>
+<summary>The remaining 24 books of the New Testament</summary>
 
 | Book | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| Luke | 24 | 0 | 0.00% |
 | John | 21 | 0 | 0.00% |
 | Acts | 28 | 0 | 0.00% |
 | Romans | 16 | 0 | 0.00% |
