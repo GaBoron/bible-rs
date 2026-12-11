@@ -5,6 +5,7 @@ mod ch01;
 mod ch02;
 mod ch03;
 mod ch04;
+mod ch05;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -35,5 +36,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "“If you will return, Israel,” says the LORD, “if you will…",
         verses: 31,
         run: ch04::run,
+    },
+    Chapter {
+        book: "Jeremiah",
+        number: 5,
+        title: "“Run back and forth through the streets of Jerusalem, and see…",
+        verses: 31,
+        run: ch05::run,
     },
 ];
