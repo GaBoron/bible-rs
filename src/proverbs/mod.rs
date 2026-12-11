@@ -5,6 +5,7 @@ mod ch01;
 mod ch02;
 mod ch03;
 mod ch04;
+mod ch05;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -34,5 +35,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Listen, sons, to a father’s instruction. Pay attention and…",
         verses: 27,
         run: ch04::run,
+    },
+    Chapter {
+        book: "Proverbs",
+        number: 5,
+        title: "My son, pay attention to my wisdom. Turn your…",
+        verses: 23,
+        run: ch05::run,
     },
 ];
