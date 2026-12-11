@@ -7,6 +7,7 @@ mod ch03;
 mod ch04;
 mod ch05;
 mod ch06;
+mod ch07;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -51,5 +52,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "“Come! Let’s return to the LORD; for he has torn us…",
         verses: 11,
         run: ch06::run,
+    },
+    Chapter {
+        book: "Hosea",
+        number: 7,
+        title: "When I would heal Israel, then the iniquity of Ephraim is…",
+        verses: 16,
+        run: ch07::run,
     },
 ];
