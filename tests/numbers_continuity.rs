@@ -133,3 +133,60 @@ fn eleazar_succeeds_aaron_and_earlier_memorials_survive() {
     assert!(after.numbers.aaron_rod_stored);
     assert_eq!(after.numbers.aaron_death_date, None); // ch. 33 gives the date retrospectively.
 }
+
+#[test]
+fn the_new_enrollment_and_inheritance_depend_on_surviving_people() {
+    use bible_rs::Life;
+    let before = world("Numbers", 26);
+    let after = world("Numbers", 27);
+    assert_eq!(
+        before.numbers.sinai_enrollment.as_ref().unwrap().total(),
+        603_550
+    );
+    assert_eq!(
+        before.numbers.moab_enrollment.as_ref().unwrap().total(),
+        601_730
+    );
+    assert_eq!(
+        before.numbers.census_continuity_attested,
+        before.numbers.entry_exemptions
+    );
+    assert_eq!(before.numbers.moab_levites_count_at_one_month, Some(23_000));
+    assert!(before.numbers.zelophehad_heirs.is_empty());
+    assert_eq!(after.person("Zelophehad").unwrap().life, Life::Dead);
+    assert_eq!(after.numbers.zelophehad_heirs.len(), 5);
+    for id in &after.numbers.zelophehad_heirs {
+        let p = after.person(id).unwrap();
+        assert!(p.parents.contains("Zelophehad"));
+        assert!(p.assets.contains("claim to Zelophehad's inheritance"));
+    }
+    assert_eq!(
+        after
+            .numbers
+            .inheritance_route(false, &["brother", "daughter"]),
+        Some("daughter")
+    );
+    assert_eq!(
+        after.numbers.inheritance_route(false, &["nearest kinsman"]),
+        Some("nearest kinsman")
+    );
+    assert!(after.numbers.joshua_commissioned_with_eleazar);
+    assert_ne!(after.person("Moses").unwrap().life, Life::Dead);
+}
+
+#[test]
+fn a_third_blessing_and_phinehas_use_the_existing_identifiers() {
+    let before = world("Numbers", 23);
+    let after = world("Numbers", 25);
+    assert_eq!(before.numbers.balaam_blessings.len(), 2);
+    assert_eq!(
+        after.numbers.balaam_blessings,
+        ["high places of Baal", "field of Zophim", "top of Peor"]
+    );
+    assert_eq!(
+        after.person("Phinehas").unwrap().parents,
+        world("Exodus", 40).person("Phinehas").unwrap().parents
+    );
+    assert!(after.numbers.phinehas_priesthood_covenant);
+    assert_eq!(after.numbers.recorded_plague_deaths["Baal Peor"], 24_000);
+}
