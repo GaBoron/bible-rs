@@ -8,6 +8,7 @@ mod ch05;
 mod ch06;
 mod ch07;
 mod ch08;
+mod ch09;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -65,5 +66,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Now in the things which we are saying, the main point…",
         verses: 13,
         run: ch08::run,
+    },
+    Chapter {
+        book: "Hebrews",
+        number: 9,
+        title: "Now indeed even the first covenant had ordinances of divine service…",
+        verses: 28,
+        run: ch09::run,
     },
 ];
