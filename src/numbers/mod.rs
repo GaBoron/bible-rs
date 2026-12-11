@@ -28,6 +28,7 @@ mod ch24;
 mod ch25;
 mod ch26;
 mod ch27;
+mod ch28;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -219,5 +220,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Zelophehad's daughters inherit; Joshua is commissioned",
         verses: 23,
         run: ch27::run,
+    },
+    Chapter {
+        book: "Numbers",
+        number: 28,
+        title: "Morning and evening offerings anchor the calendar",
+        verses: 31,
+        run: ch28::run,
     },
 ];
