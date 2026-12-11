@@ -9,6 +9,7 @@ mod ch06;
 mod ch07;
 mod ch08;
 mod ch09;
+mod ch10;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -74,5 +75,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "He called the twelve together and gave them power and authority…",
         verses: 62,
         run: ch09::run,
+    },
+    Chapter {
+        book: "Luke",
+        number: 10,
+        title: "The mission and the good Samaritan",
+        verses: 42,
+        run: ch10::run,
     },
 ];
