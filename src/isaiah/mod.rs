@@ -43,6 +43,7 @@ mod ch39;
 mod ch40;
 mod ch41;
 mod ch42;
+mod ch43;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -339,5 +340,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "“Behold, my servant, whom I uphold, my chosen, in whom my…",
         verses: 25,
         run: ch42::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 43,
+        title: "But now the LORD who created you, Jacob, and he who…",
+        verses: 28,
+        run: ch43::run,
     },
 ];
