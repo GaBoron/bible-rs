@@ -17,6 +17,7 @@ mod ch13;
 mod ch14;
 mod ch15;
 mod ch16;
+mod ch17;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -130,5 +131,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The plans of the heart belong to man, but…",
         verses: 33,
         run: ch16::run,
+    },
+    Chapter {
+        book: "Proverbs",
+        number: 17,
+        title: "Better is a dry morsel with quietness, than a…",
+        verses: 28,
+        run: ch17::run,
     },
 ];
