@@ -11,6 +11,7 @@ mod ch07;
 mod ch08;
 mod ch09;
 mod ch10;
+mod ch11;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -83,5 +84,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Israel is a luxuriant vine that produces his fruit. According to…",
         verses: 15,
         run: ch10::run,
+    },
+    Chapter {
+        book: "Hosea",
+        number: 11,
+        title: "Israel called out of Egypt",
+        verses: 12,
+        run: ch11::run,
     },
 ];
