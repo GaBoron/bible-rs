@@ -31,6 +31,7 @@ mod ch27;
 mod ch28;
 mod ch29;
 mod ch30;
+mod ch31;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -243,5 +244,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "“Woe to the rebellious children”, says the LORD, “who take counsel…",
         verses: 33,
         run: ch30::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 31,
+        title: "Woe to those who go down to Egypt for help, and…",
+        verses: 9,
+        run: ch31::run,
     },
 ];
