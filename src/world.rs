@@ -355,6 +355,7 @@ pub struct World {
     pub numbers: crate::wilderness::NumbersState,
     pub deuteronomy: crate::deuteronomic::DeuteronomyState,
     pub joshua: crate::joshua_state::JoshuaState,
+    pub judges: crate::judges_state::JudgesState,
     pub eden: Eden,
     pub ark: Ark,
     pub covenants: Covenants,

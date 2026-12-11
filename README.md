@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 211 | 17.75% |
-| Old Testament (39 books) | 929 | 211 | 22.71% |
+| **The entire Bible (66 books)** | 1,189 | 212 | 17.83% |
+| Old Testament (39 books) | 929 | 212 | 22.82% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Joshua 24. The stones still stand at Gilgal, and Joseph's bones lie in the ground Jacob bought.
+The chronicle has reached Judges 1.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -44,13 +44,13 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Numbers](src/numbers/)** | 36 | 36 | 100.00% |
 | **[Deuteronomy](src/deuteronomy/)** | 34 | 34 | 100.00% |
 | **[Joshua](src/joshua/)** | 24 | 24 | 100.00% |
+| **[Judges](src/judges/)** | 21 | 1 | 4.76% |
 
 <details>
-<summary>The remaining 33 books of the Old Testament</summary>
+<summary>The remaining 32 books of the Old Testament</summary>
 
 | Book | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| Judges | 21 | 0 | 0.00% |
 | Ruth | 4 | 0 | 0.00% |
 | 1 Samuel | 31 | 0 | 0.00% |
 | 2 Samuel | 24 | 0 | 0.00% |
