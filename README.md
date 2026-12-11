@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 187 | 15.73% |
-| Old Testament (39 books) | 929 | 187 | 20.13% |
+| **The entire Bible (66 books)** | 1,189 | 188 | 15.81% |
+| Old Testament (39 books) | 929 | 188 | 20.24% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The five books of the Torah are complete. Moses has seen the land from Nebo and died in Moab. Israel listens to Joshua. The Jordan has yet to be crossed.
+The chronicle has reached Joshua 1.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -43,13 +43,13 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Leviticus](src/leviticus/)** | 27 | 27 | 100.00% |
 | **[Numbers](src/numbers/)** | 36 | 36 | 100.00% |
 | **[Deuteronomy](src/deuteronomy/)** | 34 | 34 | 100.00% |
+| **[Joshua](src/joshua/)** | 24 | 1 | 4.17% |
 
 <details>
-<summary>The remaining 34 books of the Old Testament</summary>
+<summary>The remaining 33 books of the Old Testament</summary>
 
 | Book | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| Joshua | 24 | 0 | 0.00% |
 | Judges | 21 | 0 | 0.00% |
 | Ruth | 4 | 0 | 0.00% |
 | 1 Samuel | 31 | 0 | 0.00% |

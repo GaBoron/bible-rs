@@ -4,6 +4,8 @@ use std::fmt::{self, Write};
 
 mod deuteronomy;
 pub use deuteronomy::state as deuteronomic;
+mod joshua;
+pub use joshua::state as joshua_state;
 mod exodus;
 mod genesis;
 mod leviticus;
@@ -58,7 +60,8 @@ const CHAPTER_COUNT: usize = genesis::CHAPTERS.len()
     + exodus::CHAPTERS.len()
     + leviticus::CHAPTERS.len()
     + numbers::CHAPTERS.len()
-    + deuteronomy::CHAPTERS.len();
+    + deuteronomy::CHAPTERS.len()
+    + joshua::CHAPTERS.len();
 pub static CHAPTERS: &[Chapter] = &{
     let mut chapters = [genesis::CHAPTERS[0]; CHAPTER_COUNT];
     let mut i = 0;
@@ -85,6 +88,11 @@ pub static CHAPTERS: &[Chapter] = &{
     while m < deuteronomy::CHAPTERS.len() {
         chapters[i + j + k + l + m] = deuteronomy::CHAPTERS[m];
         m += 1;
+    }
+    let mut count_joshua = 0;
+    while count_joshua < joshua::CHAPTERS.len() {
+        chapters[i + j + k + l + m + count_joshua] = joshua::CHAPTERS[count_joshua];
+        count_joshua += 1;
     }
     chapters
 };
