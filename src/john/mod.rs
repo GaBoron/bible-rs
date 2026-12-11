@@ -20,6 +20,7 @@ mod ch17;
 mod ch18;
 mod ch19;
 mod ch20;
+mod ch21;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -162,5 +163,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Mary Magdalene and Thomas",
         verses: 31,
         run: ch20::run,
+    },
+    Chapter {
+        book: "John",
+        number: 21,
+        title: "The catch of fish and the charge to Peter",
+        verses: 25,
+        run: ch21::run,
     },
 ];

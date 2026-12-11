@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 1017 | 85.53% |
+| **The entire Bible (66 books)** | 1,189 | 1018 | 85.62% |
 | Old Testament (39 books) | 929 | 929 | 100.00% |
-| New Testament (27 books) | 260 | 88 | 33.85% |
+| New Testament (27 books) | 260 | 89 | 34.23% |
 
-The chronicle has reached John 20.
+The chronicle has reached John 21. Thomas and Peter add their testimony without replaying the same crucifixion.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -80,7 +80,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Matthew](src/matthew/)** | 28 | 28 | 100.00% |
 | **[Mark](src/mark/)** | 16 | 16 | 100.00% |
 | **[Luke](src/luke/)** | 24 | 24 | 100.00% |
-| **[John](src/john/)** | 21 | 20 | 95.24% |
+| **[John](src/john/)** | 21 | 21 | 100.00% |
 
 <details>
 <summary>The remaining 23 books of the New Testament</summary>
@@ -161,6 +161,7 @@ cargo run -- "Malachi" 4
 cargo run -- "Matthew" 28
 cargo run -- "Mark" 16
 cargo run -- "Luke" 24
+cargo run -- "John" 21
 cargo test --locked
 ~~~
 
