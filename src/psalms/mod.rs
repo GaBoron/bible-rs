@@ -3,6 +3,7 @@ use crate::leviticus::trace_verses;
 
 mod ch01;
 mod ch02;
+mod ch03;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -18,5 +19,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Why do the nations rage, and the peoples plot a…",
         verses: 12,
         run: ch02::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 3,
+        title: "A Psalm by David, when he fled from Absalom his son.",
+        verses: 8,
+        run: ch03::run,
     },
 ];

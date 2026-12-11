@@ -1,0 +1,18 @@
+use crate::{Trace, World};
+
+pub fn run(_: &mut World, t: &mut Trace) {
+    // This passage describes or recounts events without modifying the current ledger.
+    super::trace_verses(VERSES, t, |_| {});
+}
+
+// World English Bible (engwebp), public domain.
+const VERSES: &[&str] = &[
+    "LORD, how my adversaries have increased! Many are those who rise up against me.",
+    "Many there are who say of my soul, “There is no help for him in God.” Selah.",
+    "But you, LORD, are a shield around me, my glory, and the one who lifts up my head.",
+    "I cry to the LORD with my voice, and he answers me out of his holy hill. Selah.",
+    "I laid myself down and slept. I awakened, for the LORD sustains me.",
+    "I will not be afraid of tens of thousands of people who have set themselves against me on every side.",
+    "Arise, LORD! Save me, my God! For you have struck all of my enemies on the cheek bone. You have broken the teeth of the wicked.",
+    "Salvation belongs to the LORD. May your blessing be on your people. Selah.",
+];
