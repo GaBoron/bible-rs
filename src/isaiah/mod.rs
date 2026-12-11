@@ -18,6 +18,7 @@ mod ch14;
 mod ch15;
 mod ch16;
 mod ch17;
+mod ch18;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -139,5 +140,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The burden of Damascus. “Behold, Damascus is taken away from being…",
         verses: 14,
         run: ch17::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 18,
+        title: "Ah, the land of the rustling of wings, which is beyond…",
+        verses: 7,
+        run: ch18::run,
     },
 ];
