@@ -12,6 +12,7 @@ mod ch08;
 mod ch09;
 mod ch10;
 mod ch11;
+mod ch12;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -91,5 +92,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "A shoot will come out of the stock of Jesse, and…",
         verses: 16,
         run: ch11::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 12,
+        title: "In that day you will say, “I will give thanks to…",
+        verses: 6,
+        run: ch12::run,
     },
 ];
