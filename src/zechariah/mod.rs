@@ -8,6 +8,7 @@ mod ch04;
 mod ch05;
 mod ch06;
 mod ch07;
+mod ch08;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -59,5 +60,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "In the fourth year of King Darius, the LORD’s word came…",
         verses: 14,
         run: ch07::run,
+    },
+    Chapter {
+        book: "Zechariah",
+        number: 8,
+        title: "The word of the LORD of Armies came to me.",
+        verses: 23,
+        run: ch08::run,
     },
 ];
