@@ -23,6 +23,7 @@ mod ch19;
 mod ch20;
 mod ch21;
 mod ch22;
+mod ch23;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -179,5 +180,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "A song of deliverance",
         verses: 51,
         run: ch22::run,
+    },
+    Chapter {
+        book: "2 Samuel",
+        number: 23,
+        title: "David's last words and the record of the mighty men",
+        verses: 39,
+        run: ch23::run,
     },
 ];
