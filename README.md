@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 752 | 63.25% |
-| Old Testament (39 books) | 929 | 752 | 80.95% |
+| **The entire Bible (66 books)** | 1,189 | 753 | 63.33% |
+| Old Testament (39 books) | 929 | 753 | 81.05% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Jeremiah 7.
+The chronicle has reached Jeremiah 8.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -61,7 +61,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Ecclesiastes](src/ecclesiastes/)** | 12 | 12 | 100.00% |
 | **[Song of Solomon](src/song/)** | 8 | 8 | 100.00% |
 | **[Isaiah](src/isaiah/)** | 66 | 66 | 100.00% |
-| **[Jeremiah](src/jeremiah/)** | 52 | 7 | 13.46% |
+| **[Jeremiah](src/jeremiah/)** | 52 | 8 | 15.38% |
 
 <details>
 <summary>The remaining 15 books of the Old Testament</summary>
