@@ -65,6 +65,7 @@ mod ch61;
 mod ch62;
 mod ch63;
 mod ch64;
+mod ch65;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -515,5 +516,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Oh that you would tear the heavens, that you would come…",
         verses: 12,
         run: ch64::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 65,
+        title: "New heavens and a new earth promised",
+        verses: 25,
+        run: ch65::run,
     },
 ];
