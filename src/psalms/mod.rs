@@ -12,6 +12,7 @@ mod ch08;
 mod ch09;
 mod ch10;
 mod ch100;
+mod ch101;
 mod ch11;
 mod ch12;
 mod ch13;
@@ -802,5 +803,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "A Psalm of thanksgiving.",
         verses: 5,
         run: ch100::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 101,
+        title: "A Psalm by David.",
+        verses: 8,
+        run: ch101::run,
     },
 ];
