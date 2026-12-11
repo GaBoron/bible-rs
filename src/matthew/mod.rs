@@ -16,6 +16,7 @@ mod ch13;
 mod ch14;
 mod ch15;
 mod ch16;
+mod ch17;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -130,5 +131,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Peter's confession",
         verses: 28,
         run: ch16::run,
+    },
+    Chapter {
+        book: "Matthew",
+        number: 17,
+        title: "The transfiguration",
+        verses: 27,
+        run: ch17::run,
     },
 ];
