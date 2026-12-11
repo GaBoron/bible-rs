@@ -9,6 +9,7 @@ mod ch06;
 mod ch07;
 mod ch08;
 mod ch09;
+mod ch10;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -73,5 +74,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Am I not free? Am I not an apostle? Haven’t I…",
         verses: 27,
         run: ch09::run,
+    },
+    Chapter {
+        book: "1 Corinthians",
+        number: 10,
+        title: "Now I would not have you ignorant, brothers, that our fathers…",
+        verses: 33,
+        run: ch10::run,
     },
 ];
