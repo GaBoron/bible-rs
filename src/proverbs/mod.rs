@@ -26,6 +26,7 @@ mod ch22;
 mod ch23;
 mod ch24;
 mod ch25;
+mod ch26;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -202,5 +203,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The proverbs copied by Hezekiah's men",
         verses: 28,
         run: ch25::run,
+    },
+    Chapter {
+        book: "Proverbs",
+        number: 26,
+        title: "Like snow in summer, and as rain in harvest…",
+        verses: 28,
+        run: ch26::run,
     },
 ];
