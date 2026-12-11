@@ -6,6 +6,7 @@ mod ch02;
 mod ch03;
 mod ch04;
 mod ch05;
+mod ch06;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -43,5 +44,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Esther enters the court and invites the king",
         verses: 14,
         run: ch05::run,
+    },
+    Chapter {
+        book: "Esther",
+        number: 6,
+        title: "The court record brings honor to Mordecai",
+        verses: 14,
+        run: ch06::run,
     },
 ];
