@@ -9,6 +9,7 @@ mod ch05;
 mod ch06;
 mod ch07;
 mod ch08;
+mod ch09;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -67,5 +68,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Gideon's ephod and household",
         verses: 35,
         run: ch08::run,
+    },
+    Chapter {
+        book: "Judges",
+        number: 9,
+        title: "Abimelech and Jotham's parable",
+        verses: 57,
+        run: ch09::run,
     },
 ];
