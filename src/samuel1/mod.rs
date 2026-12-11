@@ -15,6 +15,7 @@ mod ch11;
 mod ch12;
 mod ch13;
 mod ch14;
+mod ch15;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -115,5 +116,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Jonathan is spared from Saul's oath",
         verses: 52,
         run: ch14::run,
+    },
+    Chapter {
+        book: "1 Samuel",
+        number: 15,
+        title: "Saul is rejected, but is not yet removed",
+        verses: 35,
+        run: ch15::run,
     },
 ];
