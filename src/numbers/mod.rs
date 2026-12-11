@@ -22,6 +22,7 @@ mod ch18;
 mod ch19;
 mod ch20;
 mod ch21;
+mod ch22;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -171,5 +172,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The bronze serpent and settlements east of the Jordan",
         verses: 35,
         run: ch21::run,
+    },
+    Chapter {
+        book: "Numbers",
+        number: 22,
+        title: "Balak summons Balaam while Israel camps in Moab",
+        verses: 41,
+        run: ch22::run,
     },
 ];
