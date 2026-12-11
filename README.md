@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 678 | 57.02% |
-| Old Testament (39 books) | 929 | 678 | 72.98% |
+| **The entire Bible (66 books)** | 1,189 | 679 | 57.11% |
+| Old Testament (39 books) | 929 | 679 | 73.09% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Song of Solomon 7.
+The chronicle has reached Song of Solomon 8. Beloved, Lover, and Friends retain their voices without inventing historical identities.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -59,7 +59,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Psalms](src/psalms/)** | 150 | 150 | 100.00% |
 | **[Proverbs](src/proverbs/)** | 31 | 31 | 100.00% |
 | **[Ecclesiastes](src/ecclesiastes/)** | 12 | 12 | 100.00% |
-| **[Song of Solomon](src/song/)** | 8 | 7 | 87.50% |
+| **[Song of Solomon](src/song/)** | 8 | 8 | 100.00% |
 
 <details>
 <summary>The remaining 17 books of the Old Testament</summary>
@@ -148,6 +148,7 @@ cargo run -- "Job" 42
 cargo run -- "Psalms" 150
 cargo run -- "Proverbs" 31
 cargo run -- "Ecclesiastes" 12
+cargo run -- "Song of Solomon" 8
 cargo test --locked
 ~~~
 
