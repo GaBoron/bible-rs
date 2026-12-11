@@ -96,3 +96,55 @@ fn thanksgiving_ends_earlier_than_vow_offerings_and_meat_can_be_disqualified() {
         Some(PeacePortion::Burn)
     );
 }
+
+#[test]
+fn ordination_begins_service_and_the_deaths_remove_two_officiants() {
+    use bible_rs::{
+        Life,
+        levitical::{BloodDestination, Offering},
+    };
+    let lev8 = world("Leviticus", 8);
+    assert!(lev8.leviticus.altar_purified);
+    let days = lev8.leviticus.ordination.unwrap();
+    assert_eq!(days.completed_days, 7);
+    assert_eq!(days.first_service_day, None);
+    assert!(lev8.leviticus.priests_in_service.is_empty());
+    let lev9 = world("Leviticus", 9);
+    assert_eq!(
+        lev9.leviticus.ordination.unwrap().first_service_day,
+        Some(8)
+    );
+    assert_eq!(lev9.leviticus.priests_in_service.len(), 5);
+    assert_eq!(lev9.leviticus.inaugural_offerings.len(), 4);
+    assert!(
+        lev9.leviticus
+            .inaugural_offerings
+            .contains(&Offering::Peace)
+    );
+    assert_eq!(
+        lev9.leviticus.congregation_goat_blood,
+        Some(BloodDestination::OuterAltar)
+    );
+    assert!(!lev9.leviticus.congregation_goat_burned);
+    let lev10 = world("Leviticus", 10);
+    assert_eq!(
+        lev10
+            .leviticus
+            .priests_in_service
+            .iter()
+            .copied()
+            .collect::<Vec<_>>(),
+        ["Aaron", "Eleazar", "Ithamar"]
+    );
+    for id in ["Nadab", "Abihu"] {
+        let p = lev10.person(id).unwrap();
+        assert_eq!(p.life, Life::Dead);
+        assert_eq!(p.place, Some("outside Sinai camp"));
+        assert_eq!(p.parents, lev9.person(id).unwrap().parents);
+    }
+    assert_eq!(
+        lev10.person("Mishael").unwrap().parents,
+        lev9.person("Mishael").unwrap().parents
+    );
+    assert!(lev10.leviticus.moses_accepts_aarons_explanation);
+}

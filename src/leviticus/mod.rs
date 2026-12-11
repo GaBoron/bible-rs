@@ -9,6 +9,7 @@ mod ch06;
 mod ch07;
 mod ch08;
 mod ch09;
+mod ch10;
 pub mod state;
 
 /// Preserve the speech of the lawgiver while running distinct state transitions.
@@ -84,5 +85,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Aaron begins service on the eighth day; the glory appears",
         verses: 24,
         run: ch09::run,
+    },
+    Chapter {
+        book: "Leviticus",
+        number: 10,
+        title: "Nadab and Abihu die; Aaron answers for the congregation's goat",
+        verses: 20,
+        run: ch10::run,
     },
 ];
