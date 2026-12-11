@@ -11,6 +11,7 @@ mod ch07;
 mod ch08;
 mod ch09;
 mod ch10;
+mod ch11;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -83,5 +84,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Rehoboam answers the people and the kingdom divides",
         verses: 19,
         run: ch10::run,
+    },
+    Chapter {
+        book: "2 Chronicles",
+        number: 11,
+        title: "Rehoboam fortifies Judah and the Levites arrive",
+        verses: 23,
+        run: ch11::run,
     },
 ];
