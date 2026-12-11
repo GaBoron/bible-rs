@@ -13,6 +13,7 @@ mod ch09;
 mod ch10;
 mod ch11;
 mod ch12;
+mod ch13;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -98,5 +99,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Whoever loves correction loves knowledge, but he who hates…",
         verses: 28,
         run: ch12::run,
+    },
+    Chapter {
+        book: "Proverbs",
+        number: 13,
+        title: "A wise son listens to his father’s instruction, but…",
+        verses: 25,
+        run: ch13::run,
     },
 ];
