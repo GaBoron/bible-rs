@@ -26,6 +26,7 @@ mod ch22;
 mod ch23;
 mod ch24;
 mod ch25;
+mod ch26;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -203,5 +204,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The LORD, you are my God. I will exalt you! I…",
         verses: 12,
         run: ch25::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 26,
+        title: "In that day, this song will be sung in the land…",
+        verses: 21,
+        run: ch26::run,
     },
 ];
