@@ -24,6 +24,7 @@ mod ch20;
 mod ch21;
 mod ch22;
 mod ch23;
+mod ch24;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -186,5 +187,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "A Psalm by David.",
         verses: 6,
         run: ch23::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 24,
+        title: "A Psalm by David.",
+        verses: 10,
+        run: ch24::run,
     },
 ];
