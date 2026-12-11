@@ -4,6 +4,7 @@ use crate::leviticus::trace_verses;
 mod ch01;
 mod ch02;
 mod ch03;
+mod ch04;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -27,5 +28,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Israel and Judah go against Moab",
         verses: 27,
         run: ch03::run,
+    },
+    Chapter {
+        book: "2 Kings",
+        number: 4,
+        title: "Oil, bread, and the Shunammite household",
+        verses: 44,
+        run: ch04::run,
     },
 ];
