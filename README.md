@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 1109 | 93.27% |
+| **The entire Bible (66 books)** | 1,189 | 1110 | 93.36% |
 | Old Testament (39 books) | 929 | 929 | 100.00% |
-| New Testament (27 books) | 260 | 180 | 69.23% |
+| New Testament (27 books) | 260 | 181 | 69.62% |
 
-The chronicle has reached Colossians 2.
+The chronicle has reached Colossians 3.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -88,7 +88,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Galatians](src/galatians/)** | 6 | 6 | 100.00% |
 | **[Ephesians](src/ephesians/)** | 6 | 6 | 100.00% |
 | **[Philippians](src/philippians/)** | 4 | 4 | 100.00% |
-| **[Colossians](src/colossians/)** | 4 | 2 | 50.00% |
+| **[Colossians](src/colossians/)** | 4 | 3 | 75.00% |
 
 <details>
 <summary>The remaining 15 books of the New Testament</summary>
