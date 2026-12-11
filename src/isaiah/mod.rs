@@ -52,6 +52,7 @@ mod ch48;
 mod ch49;
 mod ch50;
 mod ch51;
+mod ch52;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -411,5 +412,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "“Listen to me, you who follow after righteousness, you who seek…",
         verses: 23,
         run: ch51::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 52,
+        title: "Awake, awake! Put on your strength, Zion. Put on your beautiful…",
+        verses: 15,
+        run: ch52::run,
     },
 ];
