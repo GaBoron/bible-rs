@@ -27,6 +27,7 @@ mod ch23;
 mod ch24;
 mod ch25;
 mod ch26;
+mod ch27;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -211,5 +212,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "First fruits, the third-year tithe, and mutual declarations",
         verses: 19,
         run: ch26::run,
+    },
+    Chapter {
+        book: "Deuteronomy",
+        number: 27,
+        title: "Gerizim and Ebal await the crossing",
+        verses: 26,
+        run: ch27::run,
     },
 ];
