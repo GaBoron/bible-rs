@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 218 | 18.33% |
-| Old Testament (39 books) | 929 | 218 | 23.47% |
+| **The entire Bible (66 books)** | 1,189 | 219 | 18.42% |
+| Old Testament (39 books) | 929 | 219 | 23.57% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Judges 7.
+The chronicle has reached Judges 8.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -44,7 +44,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Numbers](src/numbers/)** | 36 | 36 | 100.00% |
 | **[Deuteronomy](src/deuteronomy/)** | 34 | 34 | 100.00% |
 | **[Joshua](src/joshua/)** | 24 | 24 | 100.00% |
-| **[Judges](src/judges/)** | 21 | 7 | 33.33% |
+| **[Judges](src/judges/)** | 21 | 8 | 38.10% |
 
 <details>
 <summary>The remaining 32 books of the Old Testament</summary>
