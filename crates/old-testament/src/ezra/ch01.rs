@@ -1,13 +1,36 @@
 use crate::{Trace, World};
+use bible_core::ezra_state::{VesselKind::*, VesselReturn};
 
 pub fn run(w: &mut World, t: &mut Trace) {
     super::trace_verses(VERSES, t, |v| match v {
         2 => {
             w.ezra.return_permission_reused = w.chronicles2.rebuild_permission_from == Some("Cyrus")
         }
+        7 => w.ezra.first_vessel_return = Some(VesselReturn::released_by("Cyrus")),
         8 => {
+            w.record("Mithredath (Cyrus's treasurer)", "Mithredath");
             w.record("Sheshbazzar", "Sheshbazzar");
             w.possessions("Sheshbazzar", &["returned temple vessels"]);
+            if let Some(returned) = &mut w.ezra.first_vessel_return {
+                returned.counted_by = Some("Mithredath (Cyrus's treasurer)");
+                returned.entrusted_to = Some("Sheshbazzar");
+            }
+        }
+        9 => {
+            if let Some(returned) = &mut w.ezra.first_vessel_return {
+                returned.line_items.extend([(GoldPlatter, 30), (SilverPlatter, 1000), (Knife, 29)]);
+            }
+        }
+        10 => {
+            if let Some(returned) = &mut w.ezra.first_vessel_return {
+                returned.line_items.extend([(GoldBowl, 30), (SecondKindSilverBowl, 410), (OtherVessel, 1000)]);
+            }
+        }
+        11 => {
+            if let Some(returned) = &mut w.ezra.first_vessel_return {
+                returned.reported_total = Some(5400);
+                returned.carried_to = Some("Jerusalem");
+            }
         }
         _ => {}
     });

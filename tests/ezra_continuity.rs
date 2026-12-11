@@ -27,3 +27,20 @@ fn the_cyrus_proclamation_is_reused_and_the_new_house_is_finished_only_after_res
     assert!(done.joshua.ark_location.is_none());
     assert!(at(8).ezra.entrusted_goods_delivered);
 }
+
+#[test]
+fn an_itemized_manifest_is_not_the_same_as_the_reported_total() {
+    use bible_rs::{chapter, ezra_state::VesselKind};
+    let before = chapter("2 Chronicles", 36).unwrap().execute().world;
+    assert_eq!(before.ezra.first_vessel_return, None);
+    let at_return = chapter("Ezra", 1).unwrap().execute().world;
+    let manifest = at_return.ezra.first_vessel_return.as_ref().unwrap();
+    assert_eq!(manifest.released_by, "Cyrus");
+    assert_eq!(manifest.entrusted_to, Some("Sheshbazzar"));
+    assert_eq!(manifest.carried_to, Some("Jerusalem"));
+    assert_eq!(manifest.line_items[&VesselKind::SecondKindSilverBowl], 410);
+    assert_eq!(manifest.listed_count(), Some(2499));
+    assert_eq!(manifest.reported_total, Some(5400));
+    let after = chapter("Ezra", 8).unwrap().execute().world;
+    assert_eq!(after.ezra.first_vessel_return.as_ref(), Some(manifest));
+}

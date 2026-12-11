@@ -15,6 +15,7 @@ it does not by itself verify the event, rule, or literary structure it presents.
 | Psalm 119 | All 22 WEB stanza headings with eight verses per stanza; exposes heading-to-verse boundaries without writing historical state, and preserves verse rendering. | Other acrostics and poetic structures not yet verified. |
 | Cross-testament citations | Matthew 2 preserves quoted recollection and lament as such, even when Matthew calls them fulfillment, and leaves the Nazareth source unresolved. Hebrews 8 links the tabernacle instructions and new-covenant promise without replaying history. | Remaining allusions and prophecy/fulfillment cases require individual evidence. |
 | Numbers 7 | Restores the full verse wording and computes altar dedication totals from twelve recorded gifts. Reported 7:84–88 totals are kept separately from calculated totals. Earlier sanctuary erection remains a recollection; the census is not the count of gifts. | Remaining abbreviated Numbers/Leviticus traces and narrative structure. |
+| Ezra 1 | Models the release, handover, transport and itemized temple vessel counts. The six lines sum to 2,499, but 1:11 reports 5,400; both remain queryable, without a fabricated explanation or conflation with Ezra 8. | Other reported inventories, parallel records and historical identifiers. |
 
 ## Reproducible checks
 
