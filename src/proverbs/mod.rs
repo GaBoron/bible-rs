@@ -31,6 +31,7 @@ mod ch27;
 mod ch28;
 mod ch29;
 mod ch30;
+mod ch31;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -242,5 +243,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The words of Agur",
         verses: 33,
         run: ch30::run,
+    },
+    Chapter {
+        book: "Proverbs",
+        number: 31,
+        title: "The words of King Lemuel",
+        verses: 31,
+        run: ch31::run,
     },
 ];
