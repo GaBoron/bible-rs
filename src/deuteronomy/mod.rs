@@ -12,6 +12,7 @@ mod ch08;
 mod ch09;
 mod ch10;
 mod ch11;
+mod ch12;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -91,5 +92,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Blessing and curse are appointed to two mountains",
         verses: 32,
         run: ch11::run,
+    },
+    Chapter {
+        book: "Deuteronomy",
+        number: 12,
+        title: "Offerings belong at the place yet to be chosen",
+        verses: 32,
+        run: ch12::run,
     },
 ];
