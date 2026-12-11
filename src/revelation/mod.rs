@@ -14,6 +14,7 @@ mod ch11;
 mod ch12;
 mod ch13;
 mod ch14;
+mod ch15;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -114,5 +115,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The Lamb, the harvest, and the messages",
         verses: 20,
         run: ch14::run,
+    },
+    Chapter {
+        book: "Revelation",
+        number: 15,
+        title: "The seven bowls prepared",
+        verses: 8,
+        run: ch15::run,
     },
 ];
