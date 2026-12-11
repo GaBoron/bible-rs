@@ -24,6 +24,7 @@ mod ch20;
 mod ch21;
 mod ch22;
 mod ch23;
+mod ch24;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -186,5 +187,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "When you sit to eat with a ruler, consider…",
         verses: 35,
         run: ch23::run,
+    },
+    Chapter {
+        book: "Proverbs",
+        number: 24,
+        title: "Don’t be envious of evil men, neither desire to…",
+        verses: 34,
+        run: ch24::run,
     },
 ];
