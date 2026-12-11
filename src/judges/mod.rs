@@ -11,6 +11,7 @@ mod ch07;
 mod ch08;
 mod ch09;
 mod ch10;
+mod ch11;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -83,5 +84,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Tola, Jair, and renewed oppression",
         verses: 18,
         run: ch10::run,
+    },
+    Chapter {
+        book: "Judges",
+        number: 11,
+        title: "Jephthah's commission and vow",
+        verses: 40,
+        run: ch11::run,
     },
 ];
