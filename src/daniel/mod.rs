@@ -9,6 +9,7 @@ mod ch05;
 mod ch06;
 mod ch07;
 mod ch08;
+mod ch09;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -67,5 +68,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The vision of the ram and the goat",
         verses: 27,
         run: ch08::run,
+    },
+    Chapter {
+        book: "Daniel",
+        number: 9,
+        title: "Daniel prays over Jeremiah's written years",
+        verses: 27,
+        run: ch09::run,
     },
 ];
