@@ -26,6 +26,7 @@ mod ch23;
 mod ch24;
 mod ch25;
 mod ch26;
+mod ch27;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -210,5 +211,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The supper, arrest, and trial",
         verses: 75,
         run: ch26::run,
+    },
+    Chapter {
+        book: "Matthew",
+        number: 27,
+        title: "The crucifixion and burial",
+        verses: 66,
+        run: ch27::run,
     },
 ];
