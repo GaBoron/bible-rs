@@ -1,3 +1,4 @@
+use bible_core::abraham::LabanServiceReport;
 use crate::{Structure, Trace, World};
 
 pub fn run(w: &mut World, t: &mut Trace) {
@@ -137,6 +138,11 @@ pub fn run(w: &mut World, t: &mut Trace) {
         "He describes heat by day, frost at night, and lost sleep.",
     );
     let marriage_years = w.jacob_service_years;
+    // The speaker reports serial changes; the first agreement is not replaced
+    // by a fictitious final rate or ten invented amendments.
+    w.jacob_laban_service_report = Some(LabanServiceReport {
+        household_service_years: 14, flock_service_years: 6, wage_changes_reported: 10,
+    });
     w.jacob_service_years += 6;
     t.note(41,format!("Jacob counts {marriage_years} years for the two marriages and six for the flock, {} in all, with ten changes of wages.",w.jacob_service_years));
     t.note(42,"He says God saw his affliction and work and rebuked Laban, who would otherwise have sent him away empty.");

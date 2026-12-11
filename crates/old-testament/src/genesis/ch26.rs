@@ -38,6 +38,7 @@ pub fn run(w: &mut World, t: &mut Trace) {
         "Abimelech warns everyone not to harm Isaac or his wife.",
     );
     w.possessions("Isaac", &["harvest"]);
+    w.isaac_gerar_harvest_multiple = Some(100);
     t.note(
         12,
         "Isaac sows and reaps a hundred times what he sowed that year; the LORD blesses him.",

@@ -176,3 +176,48 @@ pub struct BirthrightTransfer {
     pub to: Id,
     pub received_food: [&'static str; 2],
 }
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum FlockSpecies {
+    Sheep,
+    Goat,
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Coat {
+    Dark,
+    Speckled,
+    Spotted,
+    Streaked,
+    Plain,
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub struct FlockWage {
+    pub sheep: &'static [Coat],
+    pub goats: &'static [Coat],
+}
+
+impl FlockWage {
+    /// Classifies a candidate under the initial Genesis 30 agreement only.
+    /// Later reported changes do not prove that any particular animal was due.
+    pub fn accepts(self, animal: FlockSpecies, coat: Coat) -> bool {
+        match animal {
+            FlockSpecies::Sheep => self.sheep.contains(&coat),
+            FlockSpecies::Goat => self.goats.contains(&coat),
+        }
+    }
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub struct LabanServiceReport {
+    pub household_service_years: u8,
+    pub flock_service_years: u8,
+    pub wage_changes_reported: u8,
+}
+
+impl LabanServiceReport {
+    pub fn total_years(self) -> u16 {
+        u16::from(self.household_service_years) + u16::from(self.flock_service_years)
+    }
+}

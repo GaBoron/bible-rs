@@ -235,11 +235,22 @@ fn household_records_feed_the_next_generation_without_reassigning_parentage() {
             .contains("spotted goats")
     );
     assert!(
-        next.person("Laban")
+        !next
+            .person("Laban")
             .unwrap()
             .assets
             .contains("unmarked goats")
     );
+    use bible_rs::abraham::{Coat, FlockSpecies};
+    let initial = next.jacob_initial_flock_wage.unwrap();
+    assert!(initial.accepts(FlockSpecies::Goat, Coat::Speckled));
+    assert!(!initial.accepts(FlockSpecies::Goat, Coat::Plain));
+    let report = after(31);
+    assert_eq!(report.jacob_initial_flock_wage, Some(initial));
+    let service = report.jacob_laban_service_report.unwrap();
+    assert_eq!(service.total_years(), 20);
+    assert_eq!(service.wage_changes_reported, 10);
+    assert_eq!(after(26).isaac_gerar_harvest_multiple, Some(100));
 }
 
 #[test]

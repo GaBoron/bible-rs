@@ -10,6 +10,12 @@ Here begins the undertaking to make the Bible executable in Rust, from the first
 
 We proceed as every enterprise of truly unreasonable ambition must proceed: **one chapter, one module, one commit at a time.** The end of days is on the roadmap.
 
+All chapters are executable, but not every verse changes the world. The
+runtime models attested events, rules and selected literary structures;
+speech, imagery and uncertain details can remain text. The
+[semantic audit](docs/semantic-audit.md) records the reviewed scope and what
+the model deliberately does not infer.
+
 ## Contents
 
 - [The Census of the Canon](#the-census-of-the-canon)

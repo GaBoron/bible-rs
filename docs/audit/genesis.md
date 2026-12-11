@@ -32,3 +32,10 @@ are not included in this pass.
 | 23 | 23:16–20: the 400-shekel purchase, public title and actual burial are stored; Acts 7:16 can be queried next to this account and Joshua 24:32 without rewriting either owner or location. | No fabricated harmonization of the differently attributed purchases. |
 | 24 | 24:10, 18–20, 57–58, 67: ten camels in the embassy and ten watered, selection based on the earlier kinship and observations, Rebekah’s own consent and the later marriage. | Does not infer the unnamed servant’s identity or all of Abraham’s camels. |
 | 25 | 25:5–10, 29–34: estate and interment use the existing heirs and deed. Edom is an alias of Esau, and the sworn birthright exchange with food is distinct from the later blessing. | No amount for the earlier gifts to other sons is invented. |
+
+## Closeout fixes outside the continuous review
+
+| Chapter | Verified correction | Deliberate limit |
+| --- | --- | --- |
+| 26 | 26:12 records the hundredfold crop as a ratio, and 26:15–18, 20–22, 31–33 do not overwrite Abraham’s existing well and oath. | No total yield or individual old well names are inferred. |
+| 30–31 | 30:32–34 makes the initial coat rule callable without assigning a hypothetical unmarked goat to anyone. 31:7–8, 38–41 retain the reported 14 + 6 years and ten changes separately. | The sequence of amendments and animal counts are unrecorded. The model does not claim a mechanism of heredity from the narrative. |

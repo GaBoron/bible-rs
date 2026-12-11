@@ -487,6 +487,9 @@ pub struct World {
     pub joseph_bones_oath: bool,
     pub joseph_coffined_in_egypt: bool,
     pub jacob_inheritance_priority: Vec<Id>,
+    pub isaac_gerar_harvest_multiple: Option<u8>,
+    pub jacob_initial_flock_wage: Option<crate::abraham::FlockWage>,
+    pub jacob_laban_service_report: Option<crate::abraham::LabanServiceReport>,
     pub flock_terms: Option<(&'static str, &'static str)>,
 }
 

@@ -1,23 +1,11 @@
 use crate::{Trace, World};
 
-#[derive(Clone, Copy)]
-enum Flock {
-    Sheep,
-    Goats,
-}
-#[derive(Clone, Copy)]
-enum Coat {
-    Dark,
-    Spotted,
-    Plain,
-}
+use bible_core::abraham::{Coat, FlockWage};
 
-fn eligible(flock: Flock, coat: Coat) -> bool {
-    matches!(
-        (flock, coat),
-        (Flock::Sheep, Coat::Dark) | (Flock::Goats, Coat::Spotted)
-    )
-}
+const INITIAL_TERMS: FlockWage = FlockWage {
+    sheep: &[Coat::Dark],
+    goats: &[Coat::Speckled, Coat::Spotted],
+};
 
 pub fn run(w: &mut World, t: &mut Trace) {
     let rachel_childless = w.children_of("Rachel").next().is_none();
@@ -140,6 +128,7 @@ pub fn run(w: &mut World, t: &mut Trace) {
         format!("The wage is the {sheep} and {goats}, sorted out from the rest."),
     );
     t.note(33,"The coats serve as evidence: animals that lack the agreed marks in Jacob's flock count as stolen.");
+    w.jacob_initial_flock_wage = Some(INITIAL_TERMS);
     t.note(34, "Laban agrees to the terms.");
     t.note(
         35,
@@ -161,25 +150,9 @@ pub fn run(w: &mut World, t: &mut Trace) {
         39,
         "The account says the flocks produce streaked, speckled, and spotted young.",
     );
-    // This classifies the narrative's reported stock; no invented offspring
-    // counts or genetic simulation are derived from the branches.
-    for (flock, coat) in [
-        (Flock::Sheep, Coat::Dark),
-        (Flock::Goats, Coat::Spotted),
-        (Flock::Goats, Coat::Plain),
-    ] {
-        let owner = if eligible(flock, coat) {
-            "Jacob"
-        } else {
-            "Laban"
-        };
-        let stock = match (flock, coat) {
-            (Flock::Sheep, _) => "dark sheep",
-            (Flock::Goats, Coat::Spotted) => "spotted goats",
-            _ => "unmarked goats",
-        };
-        w.possessions(owner, &[stock]);
-    }
+    // The narrative reports the separated flocks, not a census of animals by coat.
+    w.possessions("Jacob", &["dark sheep", "spotted goats"]);
+    w.possessions("Laban", &["flocks"]);
     t.note(
         40,
         "Jacob separates the flocks and keeps his own droves apart from Laban's.",
@@ -197,8 +170,10 @@ pub fn run(w: &mut World, t: &mut Trace) {
 }
 
 #[test]
-fn unmarked_goats_do_not_count_as_jacobs_wages() {
-    assert!(!eligible(Flock::Goats, Coat::Plain));
-    assert!(eligible(Flock::Goats, Coat::Spotted));
-    assert!(eligible(Flock::Sheep, Coat::Dark));
+fn unmarked_goats_do_not_count_as_jacobs_initial_wages() {
+    use bible_core::abraham::FlockSpecies::*;
+    assert!(!INITIAL_TERMS.accepts(Goat, Coat::Plain));
+    assert!(INITIAL_TERMS.accepts(Goat, Coat::Speckled));
+    assert!(INITIAL_TERMS.accepts(Goat, Coat::Spotted));
+    assert!(INITIAL_TERMS.accepts(Sheep, Coat::Dark));
 }
