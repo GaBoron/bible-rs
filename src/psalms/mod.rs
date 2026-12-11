@@ -19,6 +19,7 @@ mod ch15;
 mod ch16;
 mod ch17;
 mod ch18;
+mod ch19;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -146,5 +147,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "For the Chief Musician. By David the servant of the LORD, who spoke to the LORD the words of this song in the day that the LORD delivered him from the hand of all his enemies, and from the hand of Saul. He said,",
         verses: 50,
         run: ch18::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 19,
+        title: "For the Chief Musician. A Psalm by David.",
+        verses: 14,
+        run: ch19::run,
     },
 ];
