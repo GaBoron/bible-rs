@@ -11,6 +11,7 @@ mod ch07;
 mod ch08;
 mod ch09;
 mod ch10;
+mod ch11;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -83,5 +84,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The signers and their commitments",
         verses: 39,
         run: ch10::run,
+    },
+    Chapter {
+        book: "Nehemiah",
+        number: 11,
+        title: "The inhabitants of Jerusalem and Judah",
+        verses: 36,
+        run: ch11::run,
     },
 ];
