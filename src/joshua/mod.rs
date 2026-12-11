@@ -14,6 +14,7 @@ mod ch10;
 mod ch11;
 mod ch12;
 mod ch13;
+mod ch14;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -107,5 +108,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The eastern inheritance and land still to come",
         verses: 33,
         run: ch13::run,
+    },
+    Chapter {
+        book: "Joshua",
+        number: 14,
+        title: "Caleb receives Hebron",
+        verses: 15,
+        run: ch14::run,
     },
 ];
