@@ -44,6 +44,7 @@ mod ch40;
 mod ch41;
 mod ch42;
 mod ch43;
+mod ch44;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -346,5 +347,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Vindicate me, God, and plead my cause against an ungodly…",
         verses: 5,
         run: ch43::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 44,
+        title: "For the Chief Musician. By the sons of Korah. A contemplative psalm.",
+        verses: 26,
+        run: ch44::run,
     },
 ];
