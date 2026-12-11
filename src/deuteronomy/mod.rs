@@ -32,6 +32,7 @@ mod ch28;
 mod ch29;
 mod ch30;
 mod ch31;
+mod ch32;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -251,5 +252,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The law and the song are entrusted; Joshua is charged",
         verses: 30,
         run: ch31::run,
+    },
+    Chapter {
+        book: "Deuteronomy",
+        number: 32,
+        title: "The song is recited and Moses is sent toward Nebo",
+        verses: 52,
+        run: ch32::run,
     },
 ];
