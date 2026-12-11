@@ -11,6 +11,7 @@ mod ch07;
 mod ch08;
 mod ch09;
 mod ch10;
+mod ch11;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -82,5 +83,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Why do you stand far off, LORD? Why do you…",
         verses: 18,
         run: ch10::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 11,
+        title: "For the Chief Musician. By David.",
+        verses: 7,
+        run: ch11::run,
     },
 ];
