@@ -7,6 +7,7 @@ mod ch03;
 mod ch04;
 mod ch05;
 mod ch06;
+mod ch07;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -50,5 +51,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The garden and the beloved",
         verses: 13,
         run: ch06::run,
+    },
+    Chapter {
+        book: "Song of Solomon",
+        number: 7,
+        title: "The song of delight",
+        verses: 13,
+        run: ch07::run,
     },
 ];
