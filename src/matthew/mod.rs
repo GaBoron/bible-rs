@@ -13,6 +13,7 @@ mod ch10;
 mod ch11;
 mod ch12;
 mod ch13;
+mod ch14;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -106,5 +107,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "On that day Jesus went out of the house and sat…",
         verses: 58,
         run: ch13::run,
+    },
+    Chapter {
+        book: "Matthew",
+        number: 14,
+        title: "The death of John and the feeding of the crowd",
+        verses: 36,
+        run: ch14::run,
     },
 ];

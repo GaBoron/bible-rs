@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 942 | 79.23% |
+| **The entire Bible (66 books)** | 1,189 | 943 | 79.31% |
 | Old Testament (39 books) | 929 | 929 | 100.00% |
-| New Testament (27 books) | 260 | 13 | 5.00% |
+| New Testament (27 books) | 260 | 14 | 5.38% |
 
-The chronicle has reached Matthew 13.
+The chronicle has reached Matthew 14.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -77,7 +77,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Haggai](src/haggai/)** | 2 | 2 | 100.00% |
 | **[Zechariah](src/zechariah/)** | 14 | 14 | 100.00% |
 | **[Malachi](src/malachi/)** | 4 | 4 | 100.00% |
-| **[Matthew](src/matthew/)** | 28 | 13 | 46.43% |
+| **[Matthew](src/matthew/)** | 28 | 14 | 50.00% |
 
 <details>
 <summary>The remaining 26 books of the New Testament</summary>
