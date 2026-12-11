@@ -3,6 +3,7 @@ use crate::leviticus::trace_verses;
 
 mod ch01;
 mod ch02;
+mod ch03;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -18,5 +19,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The fall of Nineveh described",
         verses: 13,
         run: ch02::run,
+    },
+    Chapter {
+        book: "Nahum",
+        number: 3,
+        title: "A lament over Nineveh",
+        verses: 19,
+        run: ch03::run,
     },
 ];
