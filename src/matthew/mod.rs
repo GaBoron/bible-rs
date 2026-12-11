@@ -17,6 +17,7 @@ mod ch14;
 mod ch15;
 mod ch16;
 mod ch17;
+mod ch18;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -138,5 +139,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The transfiguration",
         verses: 27,
         run: ch17::run,
+    },
+    Chapter {
+        book: "Matthew",
+        number: 18,
+        title: "In that hour the disciples came to Jesus, saying, “Who then…",
+        verses: 35,
+        run: ch18::run,
     },
 ];
