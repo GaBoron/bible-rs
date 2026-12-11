@@ -6,6 +6,7 @@ mod ch03;
 mod ch04;
 mod ch05;
 mod ch06;
+mod ch07;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -50,5 +51,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Now on the second Sabbath after the first, he was going…",
         verses: 49,
         run: ch06::run,
+    },
+    Chapter {
+        book: "Luke",
+        number: 7,
+        title: "After he had finished speaking in the hearing of the people…",
+        verses: 50,
+        run: ch07::run,
     },
 ];
