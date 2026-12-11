@@ -12,6 +12,7 @@ mod ch08;
 mod ch09;
 mod ch10;
 mod ch11;
+mod ch12;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -91,5 +92,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Open your doors, Lebanon, that the fire may devour your cedars.",
         verses: 17,
         run: ch11::run,
+    },
+    Chapter {
+        book: "Zechariah",
+        number: 12,
+        title: "A revelation of the LORD’s word concerning Israel: The LORD, who…",
+        verses: 14,
+        run: ch12::run,
     },
 ];
