@@ -18,6 +18,7 @@ mod ch14;
 mod ch15;
 mod ch16;
 mod ch17;
+mod ch18;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -138,5 +139,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Better is a dry morsel with quietness, than a…",
         verses: 28,
         run: ch17::run,
+    },
+    Chapter {
+        book: "Proverbs",
+        number: 18,
+        title: "A man who isolates himself pursues selfishness, and defies…",
+        verses: 24,
+        run: ch18::run,
     },
 ];
