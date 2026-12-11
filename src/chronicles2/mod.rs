@@ -31,6 +31,7 @@ mod ch27;
 mod ch28;
 mod ch29;
 mod ch30;
+mod ch31;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -243,5 +244,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The Passover in the second month",
         verses: 27,
         run: ch30::run,
+    },
+    Chapter {
+        book: "2 Chronicles",
+        number: 31,
+        title: "The contributions and storehouses",
+        verses: 21,
+        run: ch31::run,
     },
 ];
