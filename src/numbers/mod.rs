@@ -36,6 +36,7 @@ mod ch32;
 mod ch33;
 mod ch34;
 mod ch35;
+mod ch36;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -283,5 +284,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Refuge cities and a term governed by the high priest",
         verses: 34,
         run: ch35::run,
+    },
+    Chapter {
+        book: "Numbers",
+        number: 36,
+        title: "The daughters keep their inheritance in Manasseh",
+        verses: 13,
+        run: ch36::run,
     },
 ];

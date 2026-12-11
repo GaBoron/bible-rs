@@ -190,3 +190,55 @@ fn a_third_blessing_and_phinehas_use_the_existing_identifiers() {
     assert!(after.numbers.phinehas_priesthood_covenant);
     assert_eq!(after.numbers.recorded_plague_deaths["Baal Peor"], 24_000);
 }
+
+#[test]
+fn the_tallies_are_computed_and_the_itinerary_never_replays_a_death() {
+    use bible_rs::Life;
+    let w = world("Numbers", 31);
+    assert_eq!(w.numbers.midian_campaign_contingent, Some(12_000));
+    assert_eq!(w.numbers.midian_priest_share.unwrap().sheep, 675);
+    assert_eq!(w.numbers.midian_priest_share.unwrap().captives, 32);
+    assert_eq!(w.numbers.midian_levite_share.unwrap().cattle, 720);
+    assert_eq!(w.numbers.midian_levite_share.unwrap().captives, 320);
+    assert_eq!(w.person("Balaam").unwrap().life, Life::Dead);
+    let before = world("Numbers", 32);
+    let after = world("Numbers", 33);
+    assert_eq!(before.exodus.camp, after.exodus.camp);
+    assert_eq!(before.leviticus, after.leviticus);
+    assert_eq!(after.leviticus.high_priest_in_service, Some("Eleazar"));
+    assert_eq!(after.person("Aaron").unwrap().life, Life::Dead);
+    assert_eq!(after.person("Aaron").unwrap().lifespan, Some(123));
+    assert_eq!(after.numbers.aaron_death_date, Some((40, 5, 1)));
+    assert_eq!(after.numbers.retrospective_itinerary.len(), 41);
+    assert_eq!(
+        after.numbers.retrospective_itinerary.last().unwrap().1,
+        after.exodus.camp.unwrap()
+    );
+}
+
+#[test]
+fn the_book_ends_with_the_planned_allotment_not_an_early_crossing() {
+    let w = world("Numbers", 36);
+    assert!(w.numbers.eastern_service_pledged);
+    assert!(!w.numbers.eastern_service_fulfilled);
+    assert_eq!(w.numbers.eastern_grant_tribes.len(), 3);
+    assert_eq!(
+        w.numbers
+            .allotment_overseers
+            .iter()
+            .copied()
+            .collect::<Vec<_>>(),
+        ["Eleazar", "Joshua"]
+    );
+    assert_eq!(w.numbers.levite_city_total(), Some(48));
+    assert_eq!(
+        w.numbers.within_inherited_tribe("Manasseh", "Gad"),
+        Some(false)
+    );
+    assert!(w.numbers.daughters_remained_in_manasseh);
+    assert!(w.numbers.closes_on_plains_of_moab);
+    assert_eq!(
+        w.exodus.camp,
+        Some("plains of Moab by the Jordan at Jericho")
+    );
+}

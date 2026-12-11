@@ -25,11 +25,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 152 | 12.78% |
-| Old Testament (39 books) | 929 | 152 | 16.36% |
+| **The entire Bible (66 books)** | 1,189 | 153 | 12.87% |
+| Old Testament (39 books) | 929 | 153 | 16.47% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-Genesis, Exodus, and Leviticus are complete. The host has entered the wilderness of Numbers.
+Genesis, Exodus, Leviticus, and Numbers are complete. The host has crossed the wilderness and stands on the plains of Moab. The Jordan has yet to be crossed.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -40,7 +40,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Genesis](src/genesis/)** | 50 | 50 | 100.00% |
 | **[Exodus](src/exodus/)** | 40 | 40 | 100.00% |
 | **[Leviticus](src/leviticus/)** | 27 | 27 | 100.00% |
-| **[Numbers](src/numbers/)** | 36 | 35 | 97.22% |
+| **[Numbers](src/numbers/)** | 36 | 36 | 100.00% |
 
 <details>
 <summary>The remaining 35 books of the Old Testament</summary>
@@ -129,7 +129,7 @@ cargo run -- --list
 cargo run -- Genesis 1
 cargo run -- Exodus 14
 cargo run -- Leviticus 27
-cargo run -- Numbers 1
+cargo run -- Numbers 36
 cargo test --locked
 ~~~
 
