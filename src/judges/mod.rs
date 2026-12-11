@@ -19,6 +19,7 @@ mod ch15;
 mod ch16;
 mod ch17;
 mod ch18;
+mod ch19;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -147,5 +148,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The Danites take the shrine to Laish",
         verses: 31,
         run: ch18::run,
+    },
+    Chapter {
+        book: "Judges",
+        number: 19,
+        title: "The outrage at Gibeah",
+        verses: 30,
+        run: ch19::run,
     },
 ];
