@@ -39,6 +39,7 @@ mod ch35;
 mod ch36;
 mod ch37;
 mod ch38;
+mod ch39;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -307,5 +308,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The LORD’s word came to me, saying",
         verses: 23,
         run: ch38::run,
+    },
+    Chapter {
+        book: "Ezekiel",
+        number: 39,
+        title: "“You, son of man, prophesy against Gog, and say, ‘The Lord…",
+        verses: 29,
+        run: ch39::run,
     },
 ];
