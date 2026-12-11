@@ -50,6 +50,7 @@ mod ch46;
 mod ch47;
 mod ch48;
 mod ch49;
+mod ch50;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -395,5 +396,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Of the children of Ammon. The LORD says: “Has Israel no…",
         verses: 39,
         run: ch49::run,
+    },
+    Chapter {
+        book: "Jeremiah",
+        number: 50,
+        title: "The word that the LORD spoke concerning Babylon, concerning the land…",
+        verses: 46,
+        run: ch50::run,
     },
 ];
