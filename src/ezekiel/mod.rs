@@ -47,6 +47,7 @@ mod ch43;
 mod ch44;
 mod ch45;
 mod ch46;
+mod ch47;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -371,5 +372,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "“‘The Lord GOD says: “The gate of the inner court that…",
         verses: 24,
         run: ch46::run,
+    },
+    Chapter {
+        book: "Ezekiel",
+        number: 47,
+        title: "The river and the boundaries of the vision",
+        verses: 23,
+        run: ch47::run,
     },
 ];
