@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 628 | 52.82% |
-| Old Testament (39 books) | 929 | 628 | 67.60% |
+| **The entire Bible (66 books)** | 1,189 | 629 | 52.90% |
+| Old Testament (39 books) | 929 | 629 | 67.71% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Psalms 150. The songs have their voices and headings. They do not send the world back into the events they remember.
+The chronicle has reached Proverbs 1.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -57,13 +57,13 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Esther](src/esther/)** | 10 | 10 | 100.00% |
 | **[Job](src/job/)** | 42 | 42 | 100.00% |
 | **[Psalms](src/psalms/)** | 150 | 150 | 100.00% |
+| **[Proverbs](src/proverbs/)** | 31 | 1 | 3.23% |
 
 <details>
-<summary>The remaining 20 books of the Old Testament</summary>
+<summary>The remaining 19 books of the Old Testament</summary>
 
 | Book | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| Proverbs | 31 | 0 | 0.00% |
 | Ecclesiastes | 12 | 0 | 0.00% |
 | Song of Solomon | 8 | 0 | 0.00% |
 | Isaiah | 66 | 0 | 0.00% |
