@@ -4,6 +4,7 @@ mod ch01;
 mod ch02;
 mod ch03;
 mod ch04;
+mod ch05;
 pub mod state;
 
 /// Preserve the speech of the lawgiver while running distinct state transitions.
@@ -44,5 +45,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Sin offerings vary by the responsible party",
         verses: 35,
         run: ch04::run,
+    },
+    Chapter {
+        book: "Leviticus",
+        number: 5,
+        title: "Confession, means-based offerings, and repayment of holy property",
+        verses: 19,
+        run: ch05::run,
     },
 ];
