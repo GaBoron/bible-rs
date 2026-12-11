@@ -30,6 +30,7 @@ mod ch114;
 mod ch115;
 mod ch116;
 mod ch117;
+mod ch118;
 mod ch12;
 mod ch13;
 mod ch14;
@@ -938,5 +939,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Praise the LORD, all you nations! Extol him, all you…",
         verses: 2,
         run: ch117::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 118,
+        title: "Give thanks to the LORD, for he is good, for…",
+        verses: 29,
+        run: ch118::run,
     },
 ];
