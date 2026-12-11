@@ -20,6 +20,7 @@ mod ch16;
 mod ch17;
 mod ch18;
 mod ch19;
+mod ch20;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -155,5 +156,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Purification marks the third and seventh days",
         verses: 22,
         run: ch19::run,
+    },
+    Chapter {
+        book: "Numbers",
+        number: 20,
+        title: "Miriam dies; Meribah and Mount Hor change the leadership",
+        verses: 29,
+        run: ch20::run,
     },
 ];

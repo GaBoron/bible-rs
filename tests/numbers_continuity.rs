@@ -77,3 +77,59 @@ fn transport_and_passover_use_earlier_book_state_without_resetting_dates() {
         ]
     );
 }
+
+#[test]
+fn the_scouts_report_changes_their_futures_but_not_the_previous_census() {
+    use bible_rs::Life;
+    let before = world("Numbers", 13);
+    let after = world("Numbers", 14);
+    assert_eq!(
+        before.person("Joshua").unwrap().parents,
+        world("Exodus", 40).person("Joshua").unwrap().parents
+    );
+    assert_eq!(before.numbers.scouts.len(), 12);
+    for id in after.numbers.scouts.values() {
+        let expected = if matches!(*id, "Joshua" | "Caleb") {
+            Life::Alive
+        } else {
+            Life::Dead
+        };
+        assert_eq!(after.person(id).unwrap().life, expected);
+    }
+    assert_eq!(
+        after.numbers.wandering_years_declared,
+        before.numbers.scout_trip_days
+    );
+    assert_eq!(
+        after.numbers.sinai_enrollment,
+        before.numbers.sinai_enrollment
+    );
+    assert!(after.numbers.moab_enrollment.is_none());
+}
+
+#[test]
+fn eleazar_succeeds_aaron_and_earlier_memorials_survive() {
+    use bible_rs::Life;
+    let before = world("Numbers", 19);
+    let after = world("Numbers", 20);
+    assert_eq!(before.leviticus.high_priest_in_service, Some("Aaron"));
+    assert!(before.numbers.aaron_rod_stored);
+    assert_eq!(before.numbers.corpse_cleansing_days, Some((3, 7)));
+    assert_eq!(after.leviticus.high_priest_in_service, Some("Eleazar"));
+    assert_eq!(after.numbers.levites_under_priest, Some("Eleazar"));
+    assert_eq!(after.person("Aaron").unwrap().life, Life::Dead);
+    assert_eq!(after.person("Moses’s sister").unwrap().life, Life::Dead);
+    assert_eq!(after.person("Moses’s sister").unwrap().name, "Miriam");
+    assert!(after.person("Miriam").is_none());
+    assert_eq!(
+        after.person("Moses’s sister").unwrap().parents,
+        world("Exodus", 40)
+            .person("Moses’s sister")
+            .unwrap()
+            .parents
+    );
+    assert_eq!(after.numbers.miriam_buried_at, Some("Kadesh"));
+    assert!(after.numbers.meribah_leaders_barred.contains("Moses"));
+    assert!(after.numbers.aaron_rod_stored);
+    assert_eq!(after.numbers.aaron_death_date, None); // ch. 33 gives the date retrospectively.
+}
