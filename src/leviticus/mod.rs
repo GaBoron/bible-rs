@@ -26,6 +26,7 @@ mod ch23;
 mod ch24;
 mod ch25;
 mod ch26;
+mod ch27;
 pub mod state;
 
 /// Preserve the speech of the lawgiver while running distinct state transitions.
@@ -220,5 +221,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Conditional blessings, warnings, and remembrance of the covenant",
         verses: 46,
         run: ch26::run,
+    },
+    Chapter {
+        book: "Leviticus",
+        number: 27,
+        title: "Vow valuations, Jubilee adjustments, and tithes close the book",
+        verses: 34,
+        run: ch27::run,
     },
 ];

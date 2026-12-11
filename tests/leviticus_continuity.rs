@@ -252,3 +252,62 @@ fn the_case_resolves_and_bread_uses_the_existing_tabernacle() {
     assert_eq!(after.leviticus.blasphemy_case, Some(Verdict::CarriedOut));
     assert!(!after.captives.contains(id));
 }
+
+#[test]
+fn jubilee_preserves_different_estates_and_redeems_unserved_years() {
+    use bible_rs::levitical::{Estate, JubileeTreatment};
+    let before = world("Leviticus", 24);
+    let after = world("Leviticus", 25);
+    let law = &after.leviticus;
+    let rule = law.jubilee.unwrap();
+    assert_eq!(
+        Some(rule.land_sabbath_years),
+        before.exodus.fallow_every_years
+    );
+    assert_eq!(rule.jubilee_year, rule.land_sabbath_years * rule.cycles + 1);
+    assert_eq!(
+        law.jubilee_proclamation,
+        before.leviticus.feasts.get("Day of Atonement").copied()
+    );
+    assert_eq!(
+        law.jubilee_treatment(Estate::Field),
+        Some(JubileeTreatment::Returns)
+    );
+    assert_eq!(
+        law.jubilee_treatment(Estate::WalledHouse),
+        Some(JubileeTreatment::DoesNotReturn)
+    );
+    assert_eq!(
+        law.jubilee_treatment(Estate::LeviteHouse),
+        Some(JubileeTreatment::Returns)
+    );
+    assert_eq!(
+        law.jubilee_treatment(Estate::LevitePasture),
+        Some(JubileeTreatment::MayNotBeSold)
+    );
+    assert_eq!(law.service_redemption(280, 7, 2), Some((560, 7)));
+    assert_eq!(law.service_redemption(280, 7, 8), None);
+    assert_eq!(after.people(), before.people());
+    assert_eq!(after.buildings, before.buildings);
+}
+
+#[test]
+fn closing_rules_do_exact_arithmetic_without_executing_the_future() {
+    use bible_rs::levitical::VowSchedule;
+    let exodus = world("Exodus", 40);
+    let before = world("Leviticus", 24);
+    let after = world("Leviticus", 27);
+    let law = &after.leviticus;
+    assert_eq!(before.people(), after.people());
+    assert_eq!(after.exodus, exodus.exodus);
+    assert_eq!(after.covenants, before.covenants);
+    assert_eq!(law.covenant_remembrance_promised_for.len(), 3);
+    assert_eq!(law.standard_vow_gerahs(59, VowSchedule::Female), Some(60));
+    assert_eq!(law.standard_vow_gerahs(60, VowSchedule::Female), Some(200));
+    assert_eq!(law.standard_vow_gerahs(240, VowSchedule::Male), Some(1000));
+    assert_eq!(law.standard_vow_gerahs(720, VowSchedule::Male), Some(300));
+    assert_eq!(law.standard_vow_gerahs(0, VowSchedule::Male), None);
+    assert_eq!(law.redemption_gerahs(13), Some(312));
+    assert_eq!(law.livestock_tithe(1..24), Some(vec![10, 20]));
+    assert!(law.commands_concluded_at_sinai);
+}
