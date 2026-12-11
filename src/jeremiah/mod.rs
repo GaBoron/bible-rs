@@ -35,6 +35,7 @@ mod ch31;
 mod ch32;
 mod ch33;
 mod ch34;
+mod ch35;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -275,5 +276,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The word which came to Jeremiah from the LORD, when Nebuchadnezzar…",
         verses: 22,
         run: ch34::run,
+    },
+    Chapter {
+        book: "Jeremiah",
+        number: 35,
+        title: "The word which came to Jeremiah from the LORD in the…",
+        verses: 19,
+        run: ch35::run,
     },
 ];
