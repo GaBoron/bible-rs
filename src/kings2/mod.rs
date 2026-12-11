@@ -19,6 +19,7 @@ mod ch15;
 mod ch16;
 mod ch17;
 mod ch18;
+mod ch19;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -147,5 +148,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Hezekiah and the Assyrian threat",
         verses: 37,
         run: ch18::run,
+    },
+    Chapter {
+        book: "2 Kings",
+        number: 19,
+        title: "Jerusalem is spared",
+        verses: 37,
+        run: ch19::run,
     },
 ];
