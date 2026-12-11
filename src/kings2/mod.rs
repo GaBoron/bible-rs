@@ -9,6 +9,7 @@ mod ch05;
 mod ch06;
 mod ch07;
 mod ch08;
+mod ch09;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -67,5 +68,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The Shunammite estate and successions in Aram and Judah",
         verses: 29,
         run: ch08::run,
+    },
+    Chapter {
+        book: "2 Kings",
+        number: 9,
+        title: "Jehu rises and the house of Ahab falls",
+        verses: 37,
+        run: ch09::run,
     },
 ];
