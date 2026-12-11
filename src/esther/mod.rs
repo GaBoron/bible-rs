@@ -9,6 +9,7 @@ mod ch05;
 mod ch06;
 mod ch07;
 mod ch08;
+mod ch09;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -67,5 +68,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The sealed counter-decree goes out",
         verses: 17,
         run: ch08::run,
+    },
+    Chapter {
+        book: "Esther",
+        number: 9,
+        title: "The days of Purim are established",
+        verses: 32,
+        run: ch09::run,
     },
 ];
