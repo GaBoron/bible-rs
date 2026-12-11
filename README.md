@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 1018 | 85.62% |
+| **The entire Bible (66 books)** | 1,189 | 1019 | 85.70% |
 | Old Testament (39 books) | 929 | 929 | 100.00% |
-| New Testament (27 books) | 260 | 89 | 34.23% |
+| New Testament (27 books) | 260 | 90 | 34.62% |
 
-The chronicle has reached John 21. Thomas and Peter add their testimony without replaying the same crucifixion.
+The chronicle has reached Acts 1.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -81,13 +81,13 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Mark](src/mark/)** | 16 | 16 | 100.00% |
 | **[Luke](src/luke/)** | 24 | 24 | 100.00% |
 | **[John](src/john/)** | 21 | 21 | 100.00% |
+| **[Acts](src/acts/)** | 28 | 1 | 3.57% |
 
 <details>
-<summary>The remaining 23 books of the New Testament</summary>
+<summary>The remaining 22 books of the New Testament</summary>
 
 | Book | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| Acts | 28 | 0 | 0.00% |
 | Romans | 16 | 0 | 0.00% |
 | 1 Corinthians | 16 | 0 | 0.00% |
 | 2 Corinthians | 13 | 0 | 0.00% |
