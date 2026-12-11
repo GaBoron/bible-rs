@@ -19,6 +19,7 @@ mod ch15;
 mod ch16;
 mod ch17;
 mod ch18;
+mod ch19;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -147,5 +148,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Jonathan's covenant and David's marriage to Michal",
         verses: 30,
         run: ch18::run,
+    },
+    Chapter {
+        book: "1 Samuel",
+        number: 19,
+        title: "Michal helps David escape to Samuel",
+        verses: 24,
+        run: ch19::run,
     },
 ];
