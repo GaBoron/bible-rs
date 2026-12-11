@@ -17,6 +17,7 @@ mod ch13;
 mod ch14;
 mod ch15;
 mod ch16;
+mod ch17;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -131,5 +132,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Asa turns to Aram and dies",
         verses: 14,
         run: ch16::run,
+    },
+    Chapter {
+        book: "2 Chronicles",
+        number: 17,
+        title: "Jehoshaphat sends teachers through Judah",
+        verses: 19,
+        run: ch17::run,
     },
 ];
