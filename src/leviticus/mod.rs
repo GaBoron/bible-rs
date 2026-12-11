@@ -1,6 +1,7 @@
 use crate::{Chapter, Trace};
 
 mod ch01;
+mod ch02;
 pub mod state;
 
 /// Preserve the speech of the lawgiver while running distinct state transitions.
@@ -13,10 +14,19 @@ fn trace_verses(source: &str, t: &mut Trace, mut act: impl FnMut(u16)) {
     }
 }
 
-pub const CHAPTERS: &[Chapter] = &[Chapter {
-    book: "Leviticus",
-    number: 1,
-    title: "Burnt offerings are prescribed at the Tent of Meeting",
-    verses: 17,
-    run: ch01::run,
-}];
+pub const CHAPTERS: &[Chapter] = &[
+    Chapter {
+        book: "Leviticus",
+        number: 1,
+        title: "Burnt offerings are prescribed at the Tent of Meeting",
+        verses: 17,
+        run: ch01::run,
+    },
+    Chapter {
+        book: "Leviticus",
+        number: 2,
+        title: "Grain offerings and the salt of the covenant",
+        verses: 16,
+        run: ch02::run,
+    },
+];
