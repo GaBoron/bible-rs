@@ -5,7 +5,7 @@ pub fn run(w: &mut World, t: &mut Trace) {
         7 => w.samuel2.nathan_confronted_david = true,
         18 => w.die("first child of David and Bathsheba"),
         24 => w.born("Solomon", "Solomon", &["David", "Bathsheba"]),
-        25 => w.possessions("Solomon", &["name given by Nathan: Jedidiah"]),
+        25 => w.rename("Solomon", "Jedidiah"),
         _ => {}
     });
 }

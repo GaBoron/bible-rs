@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 290 | 24.39% |
-| Old Testament (39 books) | 929 | 290 | 31.22% |
+| **The entire Bible (66 books)** | 1,189 | 291 | 24.47% |
+| Old Testament (39 books) | 929 | 291 | 31.32% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached 2 Samuel 23.
+The chronicle has reached 2 Samuel 24. David's altar stands on purchased ground. The chronicle has not opened Kings.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -47,7 +47,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Judges](src/judges/)** | 21 | 21 | 100.00% |
 | **[Ruth](src/ruth/)** | 4 | 4 | 100.00% |
 | **[1 Samuel](src/samuel1/)** | 31 | 31 | 100.00% |
-| **[2 Samuel](src/samuel2/)** | 24 | 23 | 95.83% |
+| **[2 Samuel](src/samuel2/)** | 24 | 24 | 100.00% |
 
 <details>
 <summary>The remaining 29 books of the Old Testament</summary>
@@ -136,6 +136,7 @@ cargo run -- "Joshua" 24
 cargo run -- "Judges" 21
 cargo run -- "Ruth" 4
 cargo run -- "1 Samuel" 31
+cargo run -- "2 Samuel" 24
 cargo test --locked
 ~~~
 
