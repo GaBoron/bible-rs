@@ -23,6 +23,7 @@ mod ch19;
 mod ch20;
 mod ch21;
 mod ch22;
+mod ch23;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -179,5 +180,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Ahaziah and Athaliah; Joash is hidden",
         verses: 12,
         run: ch22::run,
+    },
+    Chapter {
+        book: "2 Chronicles",
+        number: 23,
+        title: "Jehoiada restores the line of David",
+        verses: 21,
+        run: ch23::run,
     },
 ];
