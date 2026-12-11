@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 895 | 75.27% |
-| Old Testament (39 books) | 929 | 895 | 96.34% |
+| **The entire Bible (66 books)** | 1,189 | 896 | 75.36% |
+| Old Testament (39 books) | 929 | 896 | 96.45% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Micah 2.
+The chronicle has reached Micah 3.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -70,7 +70,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Amos](src/amos/)** | 9 | 9 | 100.00% |
 | **[Obadiah](src/obadiah/)** | 1 | 1 | 100.00% |
 | **[Jonah](src/jonah/)** | 4 | 4 | 100.00% |
-| **[Micah](src/micah/)** | 7 | 2 | 28.57% |
+| **[Micah](src/micah/)** | 7 | 3 | 42.86% |
 
 <details>
 <summary>The remaining 6 books of the Old Testament</summary>
