@@ -51,6 +51,7 @@ mod ch47;
 mod ch48;
 mod ch49;
 mod ch50;
+mod ch51;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -402,5 +403,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "A Psalm by Asaph.",
         verses: 23,
         run: ch50::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 51,
+        title: "For the Chief Musician. A Psalm by David, when Nathan the prophet came to him, after he had gone in to Bathsheba.",
+        verses: 19,
+        run: ch51::run,
     },
 ];
