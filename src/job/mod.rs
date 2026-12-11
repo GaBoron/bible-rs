@@ -14,6 +14,7 @@ mod ch10;
 mod ch11;
 mod ch12;
 mod ch13;
+mod ch14;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -107,5 +108,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Job asks to argue his case",
         verses: 28,
         run: ch13::run,
+    },
+    Chapter {
+        book: "Job",
+        number: 14,
+        title: "Job considers the days of a mortal",
+        verses: 22,
+        run: ch14::run,
     },
 ];
