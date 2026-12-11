@@ -30,6 +30,7 @@ mod ch26;
 mod ch27;
 mod ch28;
 mod ch29;
+mod ch30;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -235,5 +236,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Hezekiah opens the Temple doors",
         verses: 36,
         run: ch29::run,
+    },
+    Chapter {
+        book: "2 Chronicles",
+        number: 30,
+        title: "The Passover in the second month",
+        verses: 27,
+        run: ch30::run,
     },
 ];
