@@ -6,6 +6,7 @@ mod ch02;
 mod ch03;
 mod ch04;
 mod ch05;
+mod ch06;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -42,5 +43,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Bethlehem and the promised ruler",
         verses: 15,
         run: ch05::run,
+    },
+    Chapter {
+        book: "Micah",
+        number: 6,
+        title: "The case brought before the mountains",
+        verses: 16,
+        run: ch06::run,
     },
 ];
