@@ -1,11 +1,15 @@
 use super::trace_verses;
 use crate::{Trace, World};
+use bible_core::harvest::HarvestLaw;
 
 pub fn run(w: &mut World, t: &mut Trace) {
     trace_verses(VERSES, t, |verse| match verse {
         10 => {
             w.leviticus.gleaning_for_poor_and_sojourner = true;
+            w.harvest.proclaim(HarvestLaw::FieldMargins);
+            w.harvest.proclaim(HarvestLaw::VineyardGleaning);
         }
+        25 => w.harvest.proclaim(HarvestLaw::Orchard),
         34 => {
             w.leviticus.resident_neighbor_protected = true;
         }

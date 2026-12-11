@@ -6,7 +6,6 @@ pub use bible_core::{
     Tree, World,
 };
 
-pub use bible_core::acts_state;
 pub use bible_core::amos_state;
 pub use bible_core::chronicles1_state;
 pub use bible_core::chronicles2_state;
@@ -39,6 +38,7 @@ pub use bible_core::samuel1_state;
 pub use bible_core::samuel2_state;
 pub use bible_core::wilderness;
 pub use bible_core::zechariah_state;
+pub use bible_core::{acts_state, harvest};
 
 // Keep the runtime descriptor's existing public fields and inherent methods.
 // The testament crates only know about core definitions, not the full canon.

@@ -1,6 +1,7 @@
 //! Shared domain state and chapter execution primitives.
 //! This crate never depends on a testament or on an execution order.
 
+pub mod harvest;
 pub mod literary;
 pub mod passion;
 pub mod world;

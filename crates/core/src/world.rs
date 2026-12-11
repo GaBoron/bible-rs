@@ -351,6 +351,7 @@ impl ExodusState {
 pub struct World {
     pub creation: Creation,
     pub exodus: ExodusState,
+    pub harvest: crate::harvest::HarvestLaws,
     pub leviticus: crate::levitical::LeviticusState,
     pub numbers: crate::wilderness::NumbersState,
     pub deuteronomy: crate::deuteronomic::DeuteronomyState,

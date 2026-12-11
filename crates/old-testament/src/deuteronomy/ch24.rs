@@ -1,8 +1,12 @@
 use crate::{Trace, World};
+use bible_core::harvest::HarvestLaw;
 
 pub fn run(w: &mut World, t: &mut Trace) {
     super::trace_verses(VERSES, t, |verse| match verse {
         13 => w.deuteronomy.poor_borrower_pledge_return_at_sunset = true,
+        19 => w.harvest.proclaim(HarvestLaw::ForgottenSheaf),
+        20 => w.harvest.proclaim(HarvestLaw::OliveBranches),
+        21 => w.harvest.proclaim(HarvestLaw::VineyardSecondPass),
         _ => {}
     });
 }

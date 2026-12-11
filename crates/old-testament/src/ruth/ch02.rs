@@ -1,9 +1,15 @@
 use crate::{Trace, World};
+use bible_core::ruth_state::HarvestSeason;
 
 pub fn run(w: &mut World, t: &mut Trace) {
     super::trace_verses(VERSES, t, |v| match v {
         1 => bible_core::judges_state::alive(w, "Boaz"),
+        3 => w.ruth.gleaning_fieldholder = Some("Boaz"),
+        9 => w.ruth.fieldholder_protected_ruth = true,
+        15 => w.ruth.gleaning_among_sheaves_allowed = true,
+        16 => w.ruth.grain_from_bundles_ordered = true,
         17 => w.ruth.first_gleaning_about_ephah = Some(1),
+        23 => w.ruth.harvests_gleaned_through.extend([HarvestSeason::Barley, HarvestSeason::Wheat]),
         _ => {}
     });
 }
