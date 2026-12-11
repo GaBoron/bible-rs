@@ -46,6 +46,7 @@ mod ch42;
 mod ch43;
 mod ch44;
 mod ch45;
+mod ch46;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -363,5 +364,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "“‘“Moreover, when you divide by lot the land for inheritance, you…",
         verses: 25,
         run: ch45::run,
+    },
+    Chapter {
+        book: "Ezekiel",
+        number: 46,
+        title: "“‘The Lord GOD says: “The gate of the inner court that…",
+        verses: 24,
+        run: ch46::run,
     },
 ];
