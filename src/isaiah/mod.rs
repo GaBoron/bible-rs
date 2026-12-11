@@ -11,6 +11,7 @@ mod ch07;
 mod ch08;
 mod ch09;
 mod ch10;
+mod ch11;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -83,5 +84,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Woe to those who decree unrighteous decrees, and to the writers…",
         verses: 34,
         run: ch10::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 11,
+        title: "A shoot will come out of the stock of Jesse, and…",
+        verses: 16,
+        run: ch11::run,
     },
 ];
