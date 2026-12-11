@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 801 | 67.37% |
-| Old Testament (39 books) | 929 | 801 | 86.22% |
+| **The entire Bible (66 books)** | 1,189 | 802 | 67.45% |
+| Old Testament (39 books) | 929 | 802 | 86.33% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Lamentations 4.
+The chronicle has reached Lamentations 5. The laments recall the fall of Jerusalem without undoing its later return and rebuilding.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -62,7 +62,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Song of Solomon](src/song/)** | 8 | 8 | 100.00% |
 | **[Isaiah](src/isaiah/)** | 66 | 66 | 100.00% |
 | **[Jeremiah](src/jeremiah/)** | 52 | 52 | 100.00% |
-| **[Lamentations](src/lamentations/)** | 5 | 4 | 80.00% |
+| **[Lamentations](src/lamentations/)** | 5 | 5 | 100.00% |
 
 <details>
 <summary>The remaining 14 books of the Old Testament</summary>
@@ -151,6 +151,7 @@ cargo run -- "Ecclesiastes" 12
 cargo run -- "Song of Solomon" 8
 cargo run -- "Isaiah" 66
 cargo run -- "Jeremiah" 52
+cargo run -- "Lamentations" 5
 cargo test --locked
 ~~~
 
