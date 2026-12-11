@@ -10,6 +10,7 @@ mod ch06;
 mod ch07;
 mod ch08;
 mod ch09;
+mod ch10;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -75,5 +76,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Oh that my head were waters, and my eyes a spring…",
         verses: 26,
         run: ch09::run,
+    },
+    Chapter {
+        book: "Jeremiah",
+        number: 10,
+        title: "Hear the word which the LORD speaks to you, house of…",
+        verses: 25,
+        run: ch10::run,
     },
 ];
