@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 1156 | 97.22% |
+| **The entire Bible (66 books)** | 1,189 | 1157 | 97.31% |
 | Old Testament (39 books) | 929 | 929 | 100.00% |
-| New Testament (27 books) | 260 | 227 | 87.31% |
+| New Testament (27 books) | 260 | 228 | 87.69% |
 
-The chronicle has reached 1 Peter 5. The letter preserves its claims, counsel, and greetings without executing them as later events.
+The chronicle has reached 2 Peter 1.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -98,13 +98,13 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Hebrews](src/hebrews/)** | 13 | 13 | 100.00% |
 | **[James](src/james/)** | 5 | 5 | 100.00% |
 | **[1 Peter](src/peter1/)** | 5 | 5 | 100.00% |
+| **[2 Peter](src/peter2/)** | 3 | 1 | 33.33% |
 
 <details>
-<summary>The remaining 6 books of the New Testament</summary>
+<summary>The remaining 5 books of the New Testament</summary>
 
 | Book | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| 2 Peter | 3 | 0 | 0.00% |
 | 1 John | 5 | 0 | 0.00% |
 | 2 John | 1 | 0 | 0.00% |
 | 3 John | 1 | 0 | 0.00% |
