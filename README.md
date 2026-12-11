@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 277 | 23.30% |
-| Old Testament (39 books) | 929 | 277 | 29.82% |
+| **The entire Bible (66 books)** | 1,189 | 278 | 23.38% |
+| Old Testament (39 books) | 929 | 278 | 29.92% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached 2 Samuel 10.
+The chronicle has reached 2 Samuel 11.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -47,7 +47,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Judges](src/judges/)** | 21 | 21 | 100.00% |
 | **[Ruth](src/ruth/)** | 4 | 4 | 100.00% |
 | **[1 Samuel](src/samuel1/)** | 31 | 31 | 100.00% |
-| **[2 Samuel](src/samuel2/)** | 24 | 10 | 41.67% |
+| **[2 Samuel](src/samuel2/)** | 24 | 11 | 45.83% |
 
 <details>
 <summary>The remaining 29 books of the Old Testament</summary>
