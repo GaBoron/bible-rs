@@ -66,6 +66,7 @@ mod ch147;
 mod ch148;
 mod ch149;
 mod ch15;
+mod ch150;
 mod ch16;
 mod ch17;
 mod ch18;
@@ -1194,5 +1195,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Praise the LORD! Sing to the LORD a new song…",
         verses: 9,
         run: ch149::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 150,
+        title: "Praise the LORD! Praise God in his sanctuary! Praise him…",
+        verses: 6,
+        run: ch150::run,
     },
 ];
