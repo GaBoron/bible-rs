@@ -3,6 +3,7 @@ use crate::leviticus::trace_verses;
 
 mod ch01;
 mod ch02;
+mod ch03;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -18,5 +19,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Warnings to Judah and the nations",
         verses: 15,
         run: ch02::run,
+    },
+    Chapter {
+        book: "Zephaniah",
+        number: 3,
+        title: "Jerusalem's judgment and promised return",
+        verses: 20,
+        run: ch03::run,
     },
 ];
