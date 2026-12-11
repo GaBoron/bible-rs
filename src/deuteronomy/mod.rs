@@ -22,6 +22,7 @@ mod ch18;
 mod ch19;
 mod ch20;
 mod ch21;
+mod ch22;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -171,5 +172,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Unsolved deaths and obligations within the household",
         verses: 23,
         run: ch21::run,
+    },
+    Chapter {
+        book: "Deuteronomy",
+        number: 22,
+        title: "Found property, roofs, and household judgments",
+        verses: 30,
+        run: ch22::run,
     },
 ];
