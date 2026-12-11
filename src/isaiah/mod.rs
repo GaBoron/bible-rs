@@ -3,6 +3,7 @@ use crate::leviticus::trace_verses;
 
 mod ch01;
 mod ch02;
+mod ch03;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -19,5 +20,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "This is what Isaiah the son of Amoz saw concerning Judah…",
         verses: 22,
         run: ch02::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 3,
+        title: "For, behold, the Lord, GOD of Armies, takes away from Jerusalem…",
+        verses: 26,
+        run: ch03::run,
     },
 ];
