@@ -14,6 +14,7 @@ mod ch10;
 mod ch11;
 mod ch12;
 mod ch13;
+mod ch14;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -107,5 +108,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The linen belt as a sign",
         verses: 27,
         run: ch13::run,
+    },
+    Chapter {
+        book: "Jeremiah",
+        number: 14,
+        title: "This is the LORD’s word that came to Jeremiah concerning the…",
+        verses: 22,
+        run: ch14::run,
     },
 ];
