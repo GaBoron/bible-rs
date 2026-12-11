@@ -11,6 +11,7 @@ mod ch08;
 mod ch09;
 mod ch10;
 mod ch11;
+mod ch12;
 pub mod state;
 
 /// Preserve the speech of the lawgiver while running distinct state transitions.
@@ -100,5 +101,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Ritual distinctions among animals and their carcasses",
         verses: 47,
         run: ch11::run,
+    },
+    Chapter {
+        book: "Leviticus",
+        number: 12,
+        title: "Two postpartum periods and an affordable offering",
+        verses: 8,
+        run: ch12::run,
     },
 ];
