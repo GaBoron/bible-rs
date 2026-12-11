@@ -18,6 +18,7 @@ mod ch14;
 mod ch15;
 mod ch16;
 mod ch17;
+mod ch18;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -139,5 +140,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "David and Goliath in the valley of Elah",
         verses: 58,
         run: ch17::run,
+    },
+    Chapter {
+        book: "1 Samuel",
+        number: 18,
+        title: "Jonathan's covenant and David's marriage to Michal",
+        verses: 30,
+        run: ch18::run,
     },
 ];
