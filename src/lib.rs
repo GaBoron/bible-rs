@@ -49,6 +49,8 @@ mod haggai;
 pub use haggai::state as haggai_state;
 mod zechariah;
 pub use zechariah::state as zechariah_state;
+mod matthew;
+pub use matthew::state as matthew_state;
 mod exodus;
 mod genesis;
 mod habakkuk;
@@ -66,6 +68,8 @@ mod song;
 mod zephaniah;
 pub use leviticus::state as levitical;
 pub use numbers::state as wilderness;
+mod literary;
+pub use literary::{PassageKind, PassageSpan};
 mod world;
 pub use world::TabletState;
 pub use world::{ArkStage, Heir, Life, Person, Structure, Tree, World};
@@ -81,6 +85,7 @@ pub struct Entry {
 #[derive(Default, Debug)]
 pub struct Trace {
     entries: Vec<Entry>,
+    passages: Vec<PassageSpan>,
     silent: bool,
 }
 
@@ -93,6 +98,10 @@ impl Trace {
             verse,
             line: line.into(),
         });
+    }
+
+    pub fn passages(&self) -> &[PassageSpan] {
+        &self.passages
     }
 
     pub fn entries(&self) -> &[Entry] {
@@ -148,7 +157,8 @@ const CHAPTER_COUNT: usize = genesis::CHAPTERS.len()
     + zephaniah::CHAPTERS.len()
     + haggai::CHAPTERS.len()
     + zechariah::CHAPTERS.len()
-    + malachi::CHAPTERS.len();
+    + malachi::CHAPTERS.len()
+    + matthew::CHAPTERS.len();
 pub static CHAPTERS: &[Chapter] = &{
     let mut chapters = [genesis::CHAPTERS[0]; CHAPTER_COUNT];
     let mut i = 0;
@@ -1052,6 +1062,50 @@ pub static CHAPTERS: &[Chapter] = &{
             + count_zechariah
             + count_malachi] = malachi::CHAPTERS[count_malachi];
         count_malachi += 1;
+    }
+    let mut count_matthew = 0;
+    while count_matthew < matthew::CHAPTERS.len() {
+        chapters[i
+            + j
+            + k
+            + l
+            + m
+            + count_joshua
+            + count_judges
+            + count_ruth
+            + count_samuel1
+            + count_samuel2
+            + count_kings1
+            + count_kings2
+            + count_chronicles1
+            + count_chronicles2
+            + count_ezra
+            + count_nehemiah
+            + count_esther
+            + count_job
+            + count_psalms
+            + count_proverbs
+            + count_ecclesiastes
+            + count_song
+            + count_isaiah
+            + count_jeremiah
+            + count_lamentations
+            + count_ezekiel
+            + count_daniel
+            + count_hosea
+            + count_joel
+            + count_amos
+            + count_obadiah
+            + count_jonah
+            + count_micah
+            + count_nahum
+            + count_habakkuk
+            + count_zephaniah
+            + count_haggai
+            + count_zechariah
+            + count_malachi
+            + count_matthew] = matthew::CHAPTERS[count_matthew];
+        count_matthew += 1;
     }
     chapters
 };
