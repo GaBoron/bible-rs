@@ -382,6 +382,7 @@ pub struct World {
     pub john: crate::john_state::JohnState,
     pub acts: crate::acts_state::ActsState,
     pub philemon: crate::philemon_state::PhilemonState,
+    pub revelation: crate::revelation_state::RevelationState,
     pub eden: Eden,
     pub ark: Ark,
     pub covenants: Covenants,
