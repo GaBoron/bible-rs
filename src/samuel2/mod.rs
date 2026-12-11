@@ -20,6 +20,7 @@ mod ch16;
 mod ch17;
 mod ch18;
 mod ch19;
+mod ch20;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -155,5 +156,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "David returns; the estate order changes",
         verses: 43,
         run: ch19::run,
+    },
+    Chapter {
+        book: "2 Samuel",
+        number: 20,
+        title: "Sheba's revolt ends at Abel",
+        verses: 26,
+        run: ch20::run,
     },
 ];
