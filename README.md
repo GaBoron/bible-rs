@@ -13,7 +13,7 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 All chapters are executable, but not every verse changes the world. The
 runtime models attested events, rules and selected literary structures;
 speech, imagery and uncertain details can remain text. The
-[semantic audit](docs/semantic-audit.md) records the reviewed scope and what
+[semantic audit](#semantic-audit) records the reviewed scope and what
 the model deliberately does not infer.
 
 ## Contents
@@ -24,6 +24,8 @@ the model deliberately does not infer.
 - [Let There Be Cargo](#let-there-be-cargo)
 - [The Council of Crates](#the-council-of-crates)
 - [The World Shall Remember](#the-world-shall-remember)
+- [Semantic Audit](#semantic-audit)
+- [Performance](#performance)
 - [The Text Beneath the Code](#the-text-beneath-the-code)
 - [License](#license)
 
@@ -117,74 +119,12 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 Requires Rust 1.85 or newer. From the repository root:
 
 ~~~sh
-cargo run -- --list
-cargo run -- Genesis 1
-cargo run -- Exodus 14
-cargo run -- Leviticus 27
-cargo run -- Numbers 36
-cargo run -- Deuteronomy 34
-cargo run -- "Joshua" 24
-cargo run -- "Judges" 21
-cargo run -- "Ruth" 4
-cargo run -- "1 Samuel" 31
-cargo run -- "2 Samuel" 24
-cargo run -- "1 Kings" 22
-cargo run -- "2 Kings" 25
-cargo run -- "1 Chronicles" 29
-cargo run -- "2 Chronicles" 36
-cargo run -- "Ezra" 10
-cargo run -- "Nehemiah" 13
-cargo run -- "Esther" 10
-cargo run -- "Job" 42
-cargo run -- "Psalms" 150
-cargo run -- "Proverbs" 31
-cargo run -- "Ecclesiastes" 12
-cargo run -- "Song of Solomon" 8
-cargo run -- "Isaiah" 66
-cargo run -- "Jeremiah" 52
-cargo run -- "Lamentations" 5
-cargo run -- "Ezekiel" 48
-cargo run -- "Daniel" 12
-cargo run -- "Hosea" 14
-cargo run -- "Joel" 3
-cargo run -- "Amos" 9
-cargo run -- "Obadiah" 1
-cargo run -- "Jonah" 4
-cargo run -- "Micah" 7
-cargo run -- "Nahum" 3
-cargo run -- "Habakkuk" 3
-cargo run -- "Zephaniah" 3
-cargo run -- "Haggai" 2
-cargo run -- "Zechariah" 14
-cargo run -- "Malachi" 4
-cargo run -- "Matthew" 28
-cargo run -- "Mark" 16
-cargo run -- "Luke" 24
-cargo run -- "John" 21
-cargo run -- "Acts" 28
-cargo run -- "Romans" 16
-cargo run -- "1 Corinthians" 16
-cargo run -- "2 Corinthians" 13
-cargo run -- "Galatians" 6
-cargo run -- "Ephesians" 6
-cargo run -- "Philippians" 4
-cargo run -- "Colossians" 4
-cargo run -- "1 Thessalonians" 5
-cargo run -- "2 Thessalonians" 3
-cargo run -- "1 Timothy" 6
-cargo run -- "2 Timothy" 4
-cargo run -- "Titus" 3
-cargo run -- "Philemon" 1
-cargo run -- "Hebrews" 13
-cargo run -- "James" 5
-cargo run -- "1 Peter" 5
-cargo run -- "2 Peter" 3
-cargo run -- "1 John" 5
-cargo run -- "2 John" 1
-cargo run -- "3 John" 1
-cargo run -- "Jude" 1
-cargo run -- "Revelation" 22
-cargo test --locked
+cargo run --locked -- --list
+cargo run --locked -- Genesis 1
+cargo run --locked -- Exodus 14
+cargo run --locked -- "1 Samuel" 31
+cargo run --locked -- Revelation 22
+cargo test --locked --workspace
 ~~~
 
 The CLI prints the requested chapter as a verse-numbered trace. No need to read 186 chapters of terminal output before reaching Nebo; the runtime bears that burden in silence.
@@ -197,6 +137,10 @@ their own crate and depend only on that core. Neither imports chapters
 from the other. The root `bible-rs` crate joins both ordered registries,
 runs them against **one** world, and keeps the library and CLI entry points.
 A testament boundary is a change of book, not the end of the universe.
+
+The separate `bible-audit-web` crate reads the pinned WEB archive and checks
+canonical order, verse coverage and text differences. Its dependencies do
+not enter the Bible runtime.
 
 Run `cargo test --locked --workspace` to test the whole council.
 
@@ -212,8 +156,176 @@ Leviticus keeps the law distinct from its execution. A Jubilee proclaimed is not
 
 Deuteronomy remembers the victories and grants east of the Jordan without executing them a second time. The covenant in Moab is recorded beside, not in place of, Sinai. Joshua inherits the people’s allegiance, not a completed crossing.
 
-The canon can also be interrogated: see the [semantic audit](docs/semantic-audit.md)
-for the query CLI and the Rust-based source audit, or the [performance notes](docs/performance.md) for replay benchmarks.
+The canon can also be interrogated with the query CLI below.
+
+## Semantic Audit
+
+The initial 66-book edition is the baseline for chapter coverage, not for
+semantic completeness. A preserved trace verifies continuity of presentation;
+it does not by itself verify the event, rule, or literary structure it presents.
+
+The major development work closes with full canonical execution and targeted
+semantic repairs. Coverage is not a claim that all 1,189 chapters received a
+verse-by-verse semantic reconstruction. Workspace layout and Replay behavior
+are preserved. The detailed review below records evidenced work rather than a completion
+percentage.
+
+- **Narrative:** The World carries selected attested relationships, quantities
+  and changes. Untabulated historical details and many unique episodes remain
+  in the trace. Related accounts can add evidence without reapplying modeled
+  events. This is not a general solution to every parallel account or to
+  ambiguous personal names and chronology.
+- **Rules:** Callable provisions cover the stated inputs and selected cases.
+  They do not apply every rule of the source, fill silence with a default
+  verdict, or describe present-day law.
+- **Literary and prophetic text:** Some source structures and references are
+  independently accessible. Poetry, letters, visions and quotations are not
+  generally reducible to event transitions. Additional markup and
+  uninterpreted or disputed textual relationships can remain text.
+- **Coverage:** All 66 books, 1,189 chapters and 31,103 verse positions were
+  checked against the pinned WEB edition. Genesis and Exodus retain adapted
+  narrative prose. That structural check, compile/test results, and the
+  chapter-by-chapter CLI run do not certify the interpretation of every verse.
+
+### Verified slices
+
+<details>
+<summary>Reviewed models, source references and remaining limits</summary>
+
+| Slice | Evidence and behavior | Still open |
+| --- | --- | --- |
+| Workspace migration | Original and migrated CLI bytes match for every chapter. Per-chapter World/Trace fingerprints match the initial revision before semantic changes. | This validates preservation, not the quality of inherited models. |
+| Canon replay | A borrowed forward cursor runs the same transitions as one-off access and retains no per-chapter world snapshots. Rewinding replays from an empty world; unrecognized references leave the cursor alone. | Benchmark cold builds and mixed random access separately. |
+| Passion (selected events) | Matthew 27:26,50,60 and 28:6,9; Mark 15:15,37,46 and 16:6; Luke 23:25,46,53 and 24:6,31; John 19:30,42 and 20:16. Death, burial, resurrection and release each have one canonical transition and preserved source citations. Announcements alone do not enact the events. | Remaining shared Gospel events, locally distinct details, dialogue and legal proceedings; do not force timings or witnesses into a single harmonization. |
+| Ascension | Mark 16:19 (as printed in the pinned WEB), Luke 24:50–51 and Acts 1:3,9,12 share one transition. The right-hand description, Bethany departure setting, forty-day appearance period, cloud, and return from Olivet retain separate verse citations. | Canonical playback point is not a historical date; no harmonized route, time, or judgment about textual variants is asserted. |
+| Arrest across four Gospels | Matthew 26:50, Mark 14:46, Luke 22:54 and John 18:12 apply custody once. Source-linked details keep the settings and each account’s sequence separate; later reading cannot restart custody after death and resurrection. | No harmonized timeline or identification of differently named locations is asserted. |
+| Harvest laws and Ruth | Leviticus 19:9–10,23–25 and Deuteronomy 24:19–21 expose distinct reserve and orchard rules; Ruth 2 records Boaz’s instructions and what Ruth actually gathers, without treating a statute as an executed harvest. | Other prescriptions and harvest references remain unaudited. |
+| Sinai civil ordinances | Exodus 21:33–36 and 22:1,4,10–15 yield callable remedies for pits, two oxen, theft, custody and borrowing. Missing oath/evidence or an unstated restitution rate does not acquire a default verdict. Evaluating a case does not create an injury, lawsuit or transfer. | Other penalties and ordinances in Exodus 21–23 still need individual source review. |
+| Psalm 119 | All 22 WEB stanza headings with eight verses per stanza; exposes heading-to-verse boundaries without writing historical state, and preserves verse rendering. | Other acrostics and poetic structures not yet verified. |
+| Lamentations 1–5 | Recovers 460 marked lines across all 154 verses from the pinned WEB (indentation and blank-line boundaries), with line-group queries and separate poetic rendering. The ordinary CLI keeps the same verse text and the laments do not advance World. | The edition’s English layout is not evidence for Hebrew metre or acrostic order; finer-grained voices and rhetorical shifts remain unaudited. |
+| Philemon | Audits the complete letter: sender and co-sender, addressed persons and household assembly, conditional reception and repayment, voluntary consent, greetings, and guest-room request. The runtime records neither an invented debt nor a payment, manumission or trip. | Legal ownership, fulfillment, and the amount of any debt are unspecified. |
+| Cross-testament citations | Matthew 2 preserves quoted recollection and lament as such, even when Matthew calls them fulfillment, and leaves the Nazareth source unresolved. Hebrews 8 links the tabernacle instructions and new-covenant promise without replaying history. | Remaining allusions and prophecy/fulfillment cases require individual evidence. |
+| Numbers 7 | Restores the full verse wording and computes altar dedication totals from twelve recorded gifts. Reported 7:84–88 totals are kept separately from calculated totals. Earlier sanctuary erection remains a recollection; the census is not the count of gifts. | Remaining Numbers/Leviticus narrative structure; text abbreviations were repaired later in this work. |
+| Ezra 1 | Models the release, handover, transport and itemized temple vessel counts. The six lines sum to 2,499, but 1:11 reports 5,400; both remain queryable, without a fabricated explanation or conflation with Ezra 8. | Other reported inventories, parallel records and historical identifiers. |
+
+</details>
+
+<details>
+<summary>Genesis chapter audit (1–25 and targeted closeout fixes)</summary>
+
+Sources are chapter/verse positions in the pinned World English Bible.
+A row is an evidence review of the noted models, not a guarantee that every
+action or every nuance in the chapter has been modeled. Unlisted chapters
+are not included in this pass.
+
+| Chapter | Reviewed evidence and state | Remaining limits |
+| --- | --- | --- |
+| 1 | 1:3–5, 9–13, 14–19 and 20–31: distinct stages, lights, plants and habitats; no dated chronology inferred. | Food assignments in 1:29–30 still presentation, not a comprehensive earlier dietary model. |
+| 2 | 2:8–17: garden, rivers, access rule, and Adam's assignment to cultivate and keep it are separate. | Exact river routes and identifications are not asserted. |
+| 3 | 3:6–7, 21–24: violation, clothing changes, removal and guarded access. Garden duty ends on expulsion; the sentence about mortality is not an immediate death. | Preserve the speech of 3:14–19 without fabricating outcomes. |
+| 4 | 4:8, 15, 17–18, 23–24: Abel's death, Cain's sign, a city named for his son, and both parents of Enoch retained. Cain's wife has no invented given name or parents; Lamech's speech is not proof of a second grant or an identified victim. | The offerings and the activities associated with descendants are not yet itemized. |
+| 5 | 5:3–32: named births and calculated lifespans; Enoch is taken, not recorded as dying. Cain's and Seth's Enoch and Lamech remain distinct people. | A genealogical heading does not give an exact birth date of each of Noah's three sons. |
+| 6 | 6:14–22: one ark, with material, finish, coating, levels and side door; the covenant is promised, not yet established. | The text does not specify capacity or quantities of food; no structural or engineering simulation. |
+| 7 | 7:2–3, 7–17, 24: requirements per animal kind, eight named or role-identified human passengers, onset date, rain duration and prevailing waters remain separate. | No grand animal total or absolute calendar is inferred. |
+| 8 | 8:4–14, 16–22: resting, mountain tops, three relative dove observations, two distinct dryness reports, and actual disembarkation. Receding water is not permission to leave. | No absolute dove-flight dates, named animals or speculative hydrological model. |
+| 9 | 9:3–4, 8–17, 20–29: callable food rule, covenant sign and scope; Noah's speech over Canaan is not executed as a social condition. | Tent incident details and different kinds of speech still need a richer model. |
+| 10 | 10:8–12, 21–32: Nimrod has a personal parent relationship and his four original seats, distinct from the named Assyrian works in this edition. The table of peoples does not materialize a population. | No historical map or independent judgment about alternative translations of 10:11. |
+| 11 | 11:2–9, 10–32: shared project material and intended city/tower, separate halt and scattering with no finished tower; numbers in Shem's lineage and the two Nahors remain distinct. | Speech groups are not synthesized; a later migration warrants a linked route rather than an inferred date. |
+| 12 | 12:15–20: Sarai is taken, Pharaoh’s claim is preserved as a claim, the palace affliction and escorted departure are recorded; seven categories of benefits carry no invented quantity. | The Pharaoh is unnamed. His claim does not generate an enduring marriage record. |
+| 13 | 13:5–12: the households separate. Lot’s tents reaching Sodom are distinct from his 14:12 residence in the city. | No precise pasture area is inferred. |
+| 14 | 14:12–24: capture, message and release; 318 trained household men, three named allies, and the separate bread, wine and tenth at Salem’s encounter. Hebrews 7 cites this narrative rather than reenacting it. | A fraction is known, not the full value of the goods or the shares. |
+| 15 | 15:13–16: a spoken promise specifies 400 years and the fourth generation, without setting a date or enforcing a second timer over Exodus. | Exact fulfillment chronology and the vision’s theological interpretation are not fixed by the runtime. |
+| 16 | 16:1–3, 6–15: Hagar is Egyptian and attached to Sarai’s household; ten years in Canaan precede her marriage to Abram. The model does not infer where or when she joined that household. | The return command does not create a separately dated journey. |
+| 17 | 17:10–14, 23–27: the recorded minimum and household eligibility are callable; observance by both groups and the named men is retained separately from the rule. | No headcount or Gregorian conversion appears in the source. |
+| 18 | 18:23–32: all six agreed thresholds preserved in order. The callable condition answers a hypothetical, not how many righteous people were actually found. | The guests are not given invented personal names or a common identity with every visitor in the next account. |
+| 19 | 19:16–24, 26, 30: four led out, changed refuge from the mountains to Zoar, Lot named at arrival, destruction after arrival, then the cave. | No invented fate or population count for the city or Lot’s unrecorded relatives. |
+| 20 | 20:2, 7, 14–18: the Gerar episode is separate from Egypt; the order to restore Sarah, her actual return, a thousand silver pieces, and the household healing are distinct. | The exact weight of a piece and a more specific condition are not given. |
+| 21 | 21:14–19, 25–32: Hagar’s water supply runs out and is refilled, independently of the later Beersheba well dispute. Seven lambs are testimony for the claim, not a purchase price. | The well Hagar saw is not identified with Abraham’s well. |
+| 22 | 22:9–14, 19–24: the substitute and spared person have a durable outcome. The returning named party does not prove Isaac’s route; the family report keeps Nahor’s branch distinct. | No new geographic identification of the mountain or date inferred. |
+| 23 | 23:16–20: the 400-shekel purchase, public title and actual burial are stored; Acts 7:16 can be queried next to this account and Joshua 24:32 without rewriting either owner or location. | No fabricated harmonization of the differently attributed purchases. |
+| 24 | 24:10, 18–20, 57–58, 67: ten camels in the embassy and ten watered, selection based on the earlier kinship and observations, Rebekah’s own consent and the later marriage. | Does not infer the unnamed servant’s identity or all of Abraham’s camels. |
+| 25 | 25:5–10, 29–34: estate and interment use the existing heirs and deed. Edom is an alias of Esau, and the sworn birthright exchange with food is distinct from the later blessing. | No amount for the earlier gifts to other sons is invented. |
+
+**Closeout fixes outside the continuous review**
+
+| Chapter | Verified correction | Deliberate limit |
+| --- | --- | --- |
+| 26 | 26:12 records the hundredfold crop as a ratio, and 26:15–18, 20–22, 31–33 do not overwrite Abraham’s existing well and oath. | No total yield or individual old well names are inferred. |
+| 30–31 | 30:32–34 makes the initial coat rule callable without assigning a hypothetical unmarked goat to anyone. 31:7–8, 38–41 retain the reported 14 + 6 years and ten changes separately. | The sequence of amendments and animal counts are unrecorded. The model does not claim a mechanism of heredity from the narrative. |
+
+</details>
+
+### Queries and reproducible checks
+
+Run `cargo test --locked --workspace`. The core comparison tests each chapter
+against standalone replay, including its resulting state and trace. The Action
+also executes every chapter through the public CLI.
+
+```sh
+cargo run --locked -- --event John 20 jesus-died
+cargo run --locked -- --event John 18 jesus-arrested
+cargo run --locked -- --event Acts 1 jesus-ascended
+cargo run --locked -- --person Genesis 50 Joseph
+cargo run --locked -- --passages John 20
+cargo run --locked -- --poem Lamentations 1
+cargo run --locked -- --letter Philemon 1
+cargo run --locked -- --references Matthew 2
+cargo run --locked -- --world Genesis 2
+```
+
+The event query lists the first applied citation and all witnesses **through
+the requested chapter**. The person query returns all exact, case-insensitive
+matches by canonical ID, alias or current display name and does not guess when two
+people share a name. Passage boundaries, when present, are presentation
+metadata; the domain models and event records carry executable semantics.
+
+### Full-edition source check
+
+With the pinned WEB USFM archive, build the CLI and run the Rust audit tool:
+
+```sh
+cargo build --locked --bin bible-rs
+cargo run --locked -p bible-audit-web -- /path/to/engwebp_usfm.zip --details
+```
+
+Use `--binary` to select another built CLI. The audit tool checks the exact registry order and verse references, then reports
+which literals differ after removing markup and normalizing whitespace.
+Do not equate a difference with an error: Genesis and Exodus deliberately
+render an adaptation. Use `--strict-text` when validating an exact edition.
+
+The initial audit found all 66 books, 1,189 chapters and 31,103 verse positions.
+There were no numbering or ordering differences. The text comparison found
+2,825 differences: 2,746 in the Genesis/Exodus adaptation and 79 in
+Leviticus/Numbers. Restoring Numbers 7 removed 25 of those differences,
+leaving 54 in those two books. The subsequent source reconciliation restores
+all 54, including the end of Leviticus 16:34 and the named leader in Numbers
+1:5. The remaining text differences belong to the Genesis/Exodus adaptation.
+This comparison does not certify the historical model or literary coverage.
+
+## Performance
+
+Use one `Replay` when requesting more than one chapter in the same process.
+The forward cursor keeps one World rather than copying a snapshot for every
+chapter. A backwards seek starts over; it never applies a historical event a
+second time to a later World. An isolated chapter still pays for prerequisites.
+
+```sh
+cargo run --release --locked --example replay_bench
+```
+
+An initial cloud Linux test (Rust 1.100.1, release, medians of five in-process
+runs) measured 782 ms to independently reconstruct all 1,189 chapters vs
+1.92 ms for one canonical sweep. Across the same deterministic 256 mixed
+requests, independent reconstruction took 175 ms vs 95 ms with one cursor.
+This does not measure process startup, and it does not claim a comparable
+speedup for one random chapter. No semantically significant step is skipped.
+
+One clean release-build sample of the initial edition and post-migration
+Numbers/Leviticus reconciliation measured 8.75 s and 7.39 s, respectively.
+Stripped binaries were 6,846,456 and 6,982,392 bytes: about 2% larger, not a
+size win. These are single cold-build samples, not a stable compile-time
+regression threshold. Peak RSS, clean-build variability, incremental builds,
+and long random-access runs should be profiled separately before tuning.
 
 ## The Text Beneath the Code
 
