@@ -10,6 +10,7 @@ mod ch06;
 mod ch07;
 mod ch08;
 mod ch09;
+mod ch10;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -75,5 +76,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Job asks how to answer God",
         verses: 35,
         run: ch09::run,
+    },
+    Chapter {
+        book: "Job",
+        number: 10,
+        title: "Job asks why he was formed",
+        verses: 22,
+        run: ch10::run,
     },
 ];
