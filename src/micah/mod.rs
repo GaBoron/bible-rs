@@ -4,6 +4,7 @@ use crate::leviticus::trace_verses;
 mod ch01;
 mod ch02;
 mod ch03;
+mod ch04;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -26,5 +27,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "I said, “Please listen, you heads of Jacob, and rulers of…",
         verses: 12,
         run: ch03::run,
+    },
+    Chapter {
+        book: "Micah",
+        number: 4,
+        title: "The mountain and the peace of nations",
+        verses: 13,
+        run: ch04::run,
     },
 ];
