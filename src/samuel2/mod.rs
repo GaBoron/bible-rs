@@ -3,6 +3,7 @@ use crate::leviticus::trace_verses;
 
 mod ch01;
 mod ch02;
+mod ch03;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -19,5 +20,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Judah and Israel have different kings",
         verses: 32,
         run: ch02::run,
+    },
+    Chapter {
+        book: "2 Samuel",
+        number: 3,
+        title: "Abner changes sides and dies at Hebron",
+        verses: 39,
+        run: ch03::run,
     },
 ];
