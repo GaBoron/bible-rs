@@ -10,6 +10,7 @@ mod ch07;
 mod ch08;
 mod ch09;
 mod ch10;
+mod ch11;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -82,5 +83,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "He arose from there and came into the borders of Judea…",
         verses: 52,
         run: ch10::run,
+    },
+    Chapter {
+        book: "Mark",
+        number: 11,
+        title: "When they came near to Jerusalem, to Bethsphage and Bethany, at…",
+        verses: 33,
+        run: ch11::run,
     },
 ];
