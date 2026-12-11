@@ -25,11 +25,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 117 | 9.84% |
-| Old Testament (39 books) | 929 | 117 | 12.59% |
+| **The entire Bible (66 books)** | 1,189 | 118 | 9.92% |
+| Old Testament (39 books) | 929 | 118 | 12.70% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-Genesis, Exodus, and Leviticus are complete. We have reached the end of Leviticus. The wilderness beyond still awaits.
+Genesis, Exodus, and Leviticus are complete. The host has entered the wilderness of Numbers.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -40,13 +40,13 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Genesis](src/genesis/)** | 50 | 50 | 100.00% |
 | **[Exodus](src/exodus/)** | 40 | 40 | 100.00% |
 | **[Leviticus](src/leviticus/)** | 27 | 27 | 100.00% |
+| **[Numbers](src/numbers/)** | 36 | 1 | 2.78% |
 
 <details>
-<summary>The remaining 36 books of the Old Testament</summary>
+<summary>The remaining 35 books of the Old Testament</summary>
 
 | Book | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| Numbers | 36 | 0 | 0.00% |
 | Deuteronomy | 34 | 0 | 0.00% |
 | Joshua | 24 | 0 | 0.00% |
 | Judges | 21 | 0 | 0.00% |
@@ -129,6 +129,7 @@ cargo run -- --list
 cargo run -- Genesis 1
 cargo run -- Exodus 14
 cargo run -- Leviticus 27
+cargo run -- Numbers 1
 cargo test --locked
 ~~~
 
@@ -152,6 +153,6 @@ The source is the public-domain English [World English Bible (`engwebp`)](https:
 97241a139e4ef0f0e8e544b28eb56e2cf2f3ccfdb7f40856851eb333e5065c1a
 ~~~
 
-This is a software adaptation, not a new translation or a physical simulation. The trace preserves the verse numbers and leaves source footnotes out of the narrative. Leviticus retains much of the original English wording of the laws and recasts selected narrative verses; state transitions run independently of that prose.
+This is a software adaptation, not a new translation or a physical simulation. The trace preserves the verse numbers and leaves source footnotes out of the narrative. Leviticus and Numbers retain much of the original English wording of the laws and recasts selected narrative verses; state transitions run independently of that prose.
 
 And there was evening, and there was morning. And then came the next commit.

@@ -352,6 +352,7 @@ pub struct World {
     pub creation: Creation,
     pub exodus: ExodusState,
     pub leviticus: crate::levitical::LeviticusState,
+    pub numbers: crate::wilderness::NumbersState,
     pub eden: Eden,
     pub ark: Ark,
     pub covenants: Covenants,
