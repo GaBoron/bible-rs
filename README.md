@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 1162 | 97.73% |
+| **The entire Bible (66 books)** | 1,189 | 1163 | 97.81% |
 | Old Testament (39 books) | 929 | 929 | 100.00% |
-| New Testament (27 books) | 260 | 233 | 89.62% |
+| New Testament (27 books) | 260 | 234 | 90.00% |
 
-The chronicle has reached 1 John 3.
+The chronicle has reached 1 John 4.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -99,7 +99,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[James](src/james/)** | 5 | 5 | 100.00% |
 | **[1 Peter](src/peter1/)** | 5 | 5 | 100.00% |
 | **[2 Peter](src/peter2/)** | 3 | 3 | 100.00% |
-| **[1 John](src/john1/)** | 5 | 3 | 60.00% |
+| **[1 John](src/john1/)** | 5 | 4 | 80.00% |
 
 <details>
 <summary>The remaining 4 books of the New Testament</summary>
