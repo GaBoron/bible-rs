@@ -379,6 +379,7 @@ pub struct World {
     pub matthew: crate::matthew_state::MatthewState,
     pub mark: crate::mark_state::MarkState,
     pub luke: crate::luke_state::LukeState,
+    pub john: crate::john_state::JohnState,
     pub eden: Eden,
     pub ark: Ark,
     pub covenants: Covenants,
