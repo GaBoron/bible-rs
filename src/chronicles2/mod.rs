@@ -18,6 +18,7 @@ mod ch14;
 mod ch15;
 mod ch16;
 mod ch17;
+mod ch18;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -139,5 +140,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Jehoshaphat sends teachers through Judah",
         verses: 19,
         run: ch17::run,
+    },
+    Chapter {
+        book: "2 Chronicles",
+        number: 18,
+        title: "Jehoshaphat and Ahab hear Micaiah",
+        verses: 34,
+        run: ch18::run,
     },
 ];
