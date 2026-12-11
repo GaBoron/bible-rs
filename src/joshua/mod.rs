@@ -5,6 +5,7 @@ mod ch01;
 mod ch02;
 mod ch03;
 mod ch04;
+mod ch05;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -35,5 +36,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Twelve stones remember the crossing",
         verses: 24,
         run: ch04::run,
+    },
+    Chapter {
+        book: "Joshua",
+        number: 5,
+        title: "Passover at Gilgal and the end of manna",
+        verses: 15,
+        run: ch05::run,
     },
 ];
