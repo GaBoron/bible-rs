@@ -23,6 +23,7 @@ mod ch20;
 mod ch21;
 mod ch22;
 mod ch23;
+mod ch24;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -186,5 +187,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Paul is brought to Caesarea",
         verses: 35,
         run: ch23::run,
+    },
+    Chapter {
+        book: "Acts",
+        number: 24,
+        title: "The hearing before Felix",
+        verses: 27,
+        run: ch24::run,
     },
 ];
