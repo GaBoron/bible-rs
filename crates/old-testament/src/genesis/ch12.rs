@@ -1,3 +1,4 @@
+use bible_core::abraham::{EgyptEpisode, EgyptEpisodeStage, EgyptianBenefit};
 use crate::world::{ABRAHAM, SARAH};
 use crate::{Structure, Trace, World};
 
@@ -52,6 +53,16 @@ pub fn run(world: &mut World, t: &mut Trace) {
     );
     t.note(14, "In Egypt her beauty is noticed.");
     world.move_to(SARAH, "Pharaoh’s house");
+    let ruler = "Pharaoh (Abram)";
+    world.record(ruler, "Pharaoh");
+    world.sarai_in_egypt = Some(EgyptEpisode {
+        ruler,
+        woman: SARAH,
+        stage: EgyptEpisodeStage::SaraiTakenIntoPalace,
+        ruler_says_he_took_her_as_wife: false,
+        palace_affliction_reported: false,
+        benefits_to_abram: &[],
+    });
     t.note(
         15,
         "Pharaoh's officials praise her to him; she is taken into his house.",
@@ -60,11 +71,16 @@ pub fn run(world: &mut World, t: &mut Trace) {
         ABRAHAM,
         &["sheep", "cattle", "donkeys", "servants", "camels"],
     );
+    if let Some(episode) = &mut world.sarai_in_egypt {
+        use EgyptianBenefit::*;
+        episode.benefits_to_abram = &[Sheep, Cattle, MaleDonkeys, MaleServants, FemaleServants, FemaleDonkeys, Camels];
+    }
     t.note(
         16,
         "For her sake Abram receives livestock, donkeys, servants, and camels.",
     );
-    if world.person(SARAH).unwrap().place == Some("Pharaoh’s house") {
+    if let Some(episode) = &mut world.sarai_in_egypt {
+        episode.palace_affliction_reported = true;
         t.note(17, "The LORD afflicts Pharaoh and his household with plagues because of Sarai, Abram's wife.");
     }
     t.note(
@@ -72,11 +88,18 @@ pub fn run(world: &mut World, t: &mut Trace) {
         "Pharaoh summons Abram and asks why he did not disclose that she was his wife.",
     );
     // 12:19–20 ends the palace episode by reuniting the pair, then expelling them.
+    if let Some(episode) = &mut world.sarai_in_egypt {
+        episode.ruler_says_he_took_her_as_wife = true;
+        episode.stage = EgyptEpisodeStage::PharaohOrdersDeparture;
+    }
     world.move_to(SARAH, "Egypt");
     t.note(19, "Pharaoh asks why Abram claimed she was his sister, then tells him to take his wife and leave.");
     world.relocate(&[ABRAHAM, SARAH, "Lot"], "Out of Egypt");
+    if let Some(episode) = &mut world.sarai_in_egypt {
+        episode.stage = EgyptEpisodeStage::HouseholdEscortedOut;
+    }
     t.note(
         20,
-        "Pharaoh orders an escort for Abram, Sarai, and all their possessions.",
+        "Pharaoh orders an escort, and the men send Abram away with Sarai and all their possessions.",
     );
 }

@@ -1,3 +1,4 @@
+use bible_core::abraham::ExilePromise;
 use crate::world::ABRAHAM;
 use crate::{Heir, Trace, World};
 
@@ -93,6 +94,10 @@ pub fn run(world: &mut World, t: &mut Trace) {
         12,
         "At sunset Abram falls into deep sleep, and terror and darkness descend.",
     );
+    world.covenants.abraham_exile_promise = Some(ExilePromise {
+        recipient: ABRAHAM, years_of_affliction_stated: 400, generation_of_return_stated: 4,
+        service_in_other_land: true, leave_with_wealth: true,
+    });
     t.note(13,"God tells him his offspring will live in a foreign land and endure four hundred years of bondage and affliction.");
     t.note(14,"God will judge the nation they serve, after which the descendants will leave with much wealth.");
     t.note(

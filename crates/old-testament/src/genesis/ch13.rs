@@ -1,3 +1,4 @@
+use bible_core::abraham::LotResidence;
 use crate::world::{ABRAHAM, SARAH};
 use crate::{Structure, Trace, World};
 
@@ -50,6 +51,7 @@ pub fn run(world: &mut World, t: &mut Trace) {
         "Lot chooses the Jordan plain and travels east, separating from Abram.",
     );
     world.move_to("Lot", "Sodom");
+    world.lot_residence = Some(LotResidence::TentsTowardSodom);
     t.note(
         12,
         "Abram stays in Canaan while Lot camps near Sodom among the towns of the plain.",

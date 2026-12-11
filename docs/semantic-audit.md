@@ -6,7 +6,7 @@ it does not by itself verify the event, rule, or literary structure it presents.
 
 ## Verified slices
 See the [Genesis chapter audit](audit/genesis.md) for the scope and limits of the
-review through Genesis 11.
+review through Genesis 17.
 
 | Slice | Evidence and behavior | Still open |
 | --- | --- | --- |

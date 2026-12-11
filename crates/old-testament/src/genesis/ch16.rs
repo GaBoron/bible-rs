@@ -3,7 +3,9 @@ use crate::{Structure, Trace, World};
 
 pub fn run(world: &mut World, t: &mut Trace) {
     assert_eq!(world.children_of(SARAH).count(), 0);
-    world.born("Hagar", "Hagar", &[]);
+    world.record("Hagar", "Hagar").life = crate::Life::Alive;
+    world.hagar_origin = Some("Egypt");
+    world.hagar_served = Some(SARAH);
     world.move_to("Hagar", world.person(SARAH).unwrap().place.unwrap());
     t.note(
         1,
@@ -11,6 +13,7 @@ pub fn run(world: &mut World, t: &mut Trace) {
     );
     t.note(2,"Sarai says the LORD has kept her from bearing and asks Abram to have a child through Hagar; he agrees.");
     world.marry(ABRAHAM, "Hagar");
+    world.hagar_marriage_years_in_canaan = Some(10);
     t.note(
         3,
         "After ten years in Canaan, Sarai gives her servant Hagar to Abram as wife.",

@@ -1,3 +1,4 @@
+use bible_core::abraham::{LotResidence, LotRescue, RescueStage, SalemEncounter};
 use crate::world::ABRAHAM;
 use crate::{Trace, World};
 
@@ -47,6 +48,11 @@ pub fn run(world: &mut World, t: &mut Trace) {
     );
     // 14:12–16 changes the fate of a named captive as well as the captured property.
     assert_eq!(world.person("Lot").unwrap().place, Some("Sodom"));
+    world.lot_residence = Some(LotResidence::InSodom);
+    world.lot_rescue = Some(LotRescue {
+        captive: "Lot", rescuing_household: ABRAHAM, stage: RescueStage::Captured,
+        trained_household_members: None, neighbors_who_went: &ALLIES,
+    });
     world.capture("Lot");
     world.move_to("Lot", "Captivity");
     t.note(
@@ -56,6 +62,10 @@ pub fn run(world: &mut World, t: &mut Trace) {
     assert_eq!(world.person(ABRAHAM).unwrap().place, Some("Mamre"));
     t.note(13,"An escapee brings news to Abram the Hebrew at the oaks of Mamre, whose household allies include Eshcol and Aner.");
     assert!(world.captives.contains("Lot"));
+    if let Some(rescue) = &mut world.lot_rescue {
+        rescue.stage = RescueStage::NewsReceived;
+        rescue.trained_household_members = Some(318);
+    }
     t.note(
         14,
         "On hearing this, Abram leads his 318 trained household men in pursuit to Dan.",
@@ -65,6 +75,9 @@ pub fn run(world: &mut World, t: &mut Trace) {
         "Abram defeats the enemy and pursues them toward Hobah beyond Damascus.",
     );
     world.free("Lot");
+    if let Some(rescue) = &mut world.lot_rescue {
+        rescue.stage = RescueStage::Recovered;
+    }
     world.move_to("Lot", "Sodom");
     t.note(
         16,
@@ -74,6 +87,12 @@ pub fn run(world: &mut World, t: &mut Trace) {
         17,
         "The king of Sodom meets the returning Abram in Shaveh, the King's Valley.",
     );
+    world.record("Melchizedek", "Melchizedek");
+    world.places.insert("Salem");
+    world.salem_encounter = Some(SalemEncounter {
+        host: "Melchizedek", guest: ABRAHAM, host_city: "Salem",
+        food_brought: ["bread", "wine"], contribution_denominator: None,
+    });
     t.note(
         18,
         "Melchizedek, king of Salem and priest of God Most High, brings bread and wine.",
@@ -82,6 +101,9 @@ pub fn run(world: &mut World, t: &mut Trace) {
         19,
         "He blesses Abram by God Most High, possessor of heaven and earth.",
     );
+    if let Some(meeting) = &mut world.salem_encounter {
+        meeting.contribution_denominator = Some(10);
+    }
     t.note(
         20,
         "He blesses God for delivering the enemies into Abram's hand, and Abram gives him a tenth.",

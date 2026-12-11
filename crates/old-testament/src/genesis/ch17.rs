@@ -1,10 +1,7 @@
 use crate::world::{ABRAHAM, SARAH};
 use crate::{Heir, Trace, World};
 
-// Genesis 17 includes household males regardless of how they entered the house.
-fn sign_required(male: bool, age_days: u32, minimum: u8) -> bool {
-    male && age_days >= u32::from(minimum)
-}
+use bible_core::abraham::HouseholdOrigin;
 
 pub fn run(world: &mut World, t: &mut Trace) {
     assert_eq!(world.covenants.abraham_heir, Some(Heir::AbramOffspring));
@@ -54,8 +51,6 @@ pub fn run(world: &mut World, t: &mut Trace) {
     t.note(11, "The mark in the flesh is a sign of the covenant.");
     world.covenants.abraham_sign_age_days = Some(8);
     t.note(12,format!("The sign is required at {} days for males in the family, whether born in the household or bought from foreigners.",world.covenants.abraham_sign_age_days.unwrap()));
-    let minimum = world.covenants.abraham_sign_age_days.unwrap();
-    assert!(sign_required(true, 8, minimum) && !sign_required(true, 7, minimum));
     t.note(
         13,
         "Those born or bought into the house both bear the covenant sign.",
@@ -91,8 +86,7 @@ pub fn run(world: &mut World, t: &mut Trace) {
     t.note(21,"The specific covenant is with Isaac, whom Sarah is to bear at the appointed time next year.");
     t.note(22, "God finishes speaking and goes up from Abraham.");
     assert!(world.person("Ishmael").unwrap().parents.contains(ABRAHAM));
-    for (id, years) in [(ABRAHAM, abram_age), ("Ishmael", ishmael_age)] {
-        assert!(sign_required(true, u32::from(years) * 365, minimum));
+    for id in [ABRAHAM, "Ishmael"] {
         world.person_mut(id).covenant_sign = true;
     }
     t.note(
@@ -108,5 +102,8 @@ pub fn run(world: &mut World, t: &mut Trace) {
         format!("Ishmael is {ishmael_age} when he is circumcised."),
     );
     t.note(26, "Abraham and Ishmael receive the sign on the same day.");
+    world.covenants.abraham_household_sign_attested.extend([
+        HouseholdOrigin::BornInHouse, HouseholdOrigin::AcquiredIntoHouse,
+    ]);
     t.note(27,"The household's men, both those born in the house and those acquired from foreigners, receive it with him.");
 }

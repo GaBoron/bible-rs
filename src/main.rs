@@ -32,6 +32,18 @@ fn person(world: &World, name: &str) -> ExitCode {
 }
 
 fn event(world: &World, name: &str) -> ExitCode {
+    if name == "lot-rescued" {
+        if let Some(rescue) = &world.lot_rescue {
+            println!("Genesis 14:12–16: {} {:?}", rescue.captive, rescue.stage);
+            if let Some(count) = rescue.trained_household_members {
+                println!("Trained household members: {count}");
+            }
+            println!("Named allies: {}", rescue.neighbors_who_went.join(", "));
+            return ExitCode::SUCCESS;
+        }
+        eprintln!("No Lot rescue narrative recorded by this chapter.");
+        return ExitCode::FAILURE;
+    }
     let key = match name {
         "barabbas-released" => PassionEvent::BarabbasReleased,
         "jesus-died" => PassionEvent::JesusDied,
@@ -40,7 +52,7 @@ fn event(world: &World, name: &str) -> ExitCode {
         "jesus-ascended" => PassionEvent::JesusAscended,
         _ => {
             eprintln!(
-                "Choose: barabbas-released, jesus-died, jesus-buried, jesus-rose, jesus-ascended."
+                "Choose: lot-rescued, barabbas-released, jesus-died, jesus-buried, jesus-rose, jesus-ascended."
             );
             return ExitCode::from(2);
         }

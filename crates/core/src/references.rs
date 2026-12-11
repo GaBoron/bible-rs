@@ -37,6 +37,7 @@ pub enum SourceContext {
     Lament,
     Promise,
     Instruction,
+    NarratedEvent,
 }
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
@@ -52,6 +53,7 @@ pub enum ReferenceSource {
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum ReferenceRelation {
     Quotation,
+    ArgumentFromHistory,
     /// The receiving narrator says that the language is fulfilled here.
     /// This does not repurpose the earlier text into a historical state update.
     NarratorCallsFulfillment,
