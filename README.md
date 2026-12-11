@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 338 | 28.43% |
-| Old Testament (39 books) | 929 | 338 | 36.38% |
+| **The entire Bible (66 books)** | 1,189 | 339 | 28.51% |
+| Old Testament (39 books) | 929 | 339 | 36.49% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached 2 Kings 25. Samaria has fallen, Jerusalem's temple has burned, and Jehoiachin has a seat at the Babylonian table, not the throne in Jerusalem.
+The chronicle has reached 1 Chronicles 1.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -50,13 +50,13 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[2 Samuel](src/samuel2/)** | 24 | 24 | 100.00% |
 | **[1 Kings](src/kings1/)** | 22 | 22 | 100.00% |
 | **[2 Kings](src/kings2/)** | 25 | 25 | 100.00% |
+| **[1 Chronicles](src/chronicles1/)** | 29 | 1 | 3.45% |
 
 <details>
-<summary>The remaining 27 books of the Old Testament</summary>
+<summary>The remaining 26 books of the Old Testament</summary>
 
 | Book | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| 1 Chronicles | 29 | 0 | 0.00% |
 | 2 Chronicles | 36 | 0 | 0.00% |
 | Ezra | 10 | 0 | 0.00% |
 | Nehemiah | 13 | 0 | 0.00% |
