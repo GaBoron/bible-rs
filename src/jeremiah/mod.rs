@@ -15,6 +15,7 @@ mod ch11;
 mod ch12;
 mod ch13;
 mod ch14;
+mod ch15;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -115,5 +116,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "This is the LORD’s word that came to Jeremiah concerning the…",
         verses: 22,
         run: ch14::run,
+    },
+    Chapter {
+        book: "Jeremiah",
+        number: 15,
+        title: "Then the LORD said to me, “Though Moses and Samuel stood…",
+        verses: 21,
+        run: ch15::run,
     },
 ];
