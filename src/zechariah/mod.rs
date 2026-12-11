@@ -2,12 +2,22 @@ use crate::Chapter;
 use crate::leviticus::trace_verses;
 
 mod ch01;
+mod ch02;
 pub mod state;
 
-pub const CHAPTERS: &[Chapter] = &[Chapter {
-    book: "Zechariah",
-    number: 1,
-    title: "The summons to return and the horsemen",
-    verses: 21,
-    run: ch01::run,
-}];
+pub const CHAPTERS: &[Chapter] = &[
+    Chapter {
+        book: "Zechariah",
+        number: 1,
+        title: "The summons to return and the horsemen",
+        verses: 21,
+        run: ch01::run,
+    },
+    Chapter {
+        book: "Zechariah",
+        number: 2,
+        title: "I lifted up my eyes, and saw, and behold, a man…",
+        verses: 13,
+        run: ch02::run,
+    },
+];
