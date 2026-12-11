@@ -14,6 +14,7 @@ it does not by itself verify the event, rule, or literary structure it presents.
 | Harvest laws and Ruth | Leviticus 19:9–10,23–25 and Deuteronomy 24:19–21 expose distinct reserve and orchard rules; Ruth 2 records Boaz’s instructions and what Ruth actually gathers, without treating a statute as an executed harvest. | Other prescriptions and harvest references remain unaudited. |
 | Psalm 119 | All 22 WEB stanza headings with eight verses per stanza; exposes heading-to-verse boundaries without writing historical state, and preserves verse rendering. | Other acrostics and poetic structures not yet verified. |
 | Cross-testament citations | Matthew 2 preserves quoted recollection and lament as such, even when Matthew calls them fulfillment, and leaves the Nazareth source unresolved. Hebrews 8 links the tabernacle instructions and new-covenant promise without replaying history. | Remaining allusions and prophecy/fulfillment cases require individual evidence. |
+| Numbers 7 | Restores the full verse wording and computes altar dedication totals from twelve recorded gifts. Reported 7:84–88 totals are kept separately from calculated totals. Earlier sanctuary erection remains a recollection; the census is not the count of gifts. | Remaining abbreviated Numbers/Leviticus traces and narrative structure. |
 
 ## Reproducible checks
 
@@ -47,5 +48,6 @@ render an adaptation. Use `--strict-text` when validating an exact edition.
 The initial audit found all 66 books, 1,189 chapters and 31,103 verse positions.
 There were no numbering or ordering differences. The text comparison found
 2,825 differences: 2,746 in the Genesis/Exodus adaptation and 79 in
-Leviticus/Numbers that still need line-by-line review. This does not certify
+Leviticus/Numbers. Restoring Numbers 7 removed 25 of those differences,
+leaving 54 in those two books. This does not certify
 the historical model or the coverage of literary structure.

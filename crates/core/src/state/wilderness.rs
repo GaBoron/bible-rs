@@ -82,6 +82,63 @@ impl MidianInventory {
     }
 }
 
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
+pub struct DedicationAnimals {
+    pub bulls: u16,
+    pub rams: u16,
+    pub male_goats: u16,
+    pub yearling_male_lambs: u16,
+}
+
+impl DedicationAnimals {
+    pub const fn new(bulls: u16, rams: u16, male_goats: u16, yearling_male_lambs: u16) -> Self {
+        Self {
+            bulls,
+            rams,
+            male_goats,
+            yearling_male_lambs,
+        }
+    }
+
+    fn checked_add(self, other: Self) -> Option<Self> {
+        Some(Self {
+            bulls: self.bulls.checked_add(other.bulls)?,
+            rams: self.rams.checked_add(other.rams)?,
+            male_goats: self.male_goats.checked_add(other.male_goats)?,
+            yearling_male_lambs: self
+                .yearling_male_lambs
+                .checked_add(other.yearling_male_lambs)?,
+        })
+    }
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub struct DedicationGift {
+    pub day: u8,
+    pub prince: Id,
+    pub tribe: &'static str,
+    pub silver_platter_shekels: u16,
+    pub silver_bowl_shekels: u16,
+    pub gold_ladle_shekels: u16,
+    pub grain_offering_in_silver_vessels: bool,
+    pub incense_in_gold_ladle: bool,
+    pub burnt: DedicationAnimals,
+    pub sin: DedicationAnimals,
+    pub peace: DedicationAnimals,
+}
+
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
+pub struct DedicationTotals {
+    pub silver_platters: u16,
+    pub silver_bowls: u16,
+    pub gold_ladles: u16,
+    pub silver_shekels: u16,
+    pub gold_shekels: u16,
+    pub burnt: DedicationAnimals,
+    pub sin: DedicationAnimals,
+    pub peace: DedicationAnimals,
+}
+
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
 pub struct NumbersState {
     pub census_date: Option<(u8, u8, u8)>,
@@ -103,6 +160,8 @@ pub struct NumbersState {
     pub nazirite_rules_given: bool,
     pub priestly_blessing_entrusted_to: Option<Id>,
     pub altar_dedication_date: Option<(u8, u8, u8)>,
+    pub dedication_gifts: Vec<DedicationGift>,
+    pub dedication_reported_totals: Option<DedicationTotals>,
     pub dedication_silver_gold_shekels: Option<(u16, u16)>,
     pub levites_cleansed: bool,
     pub levites_serving: bool,
@@ -225,3 +284,28 @@ pub const DAUGHTERS: &[Id] = &[
     "Milcah (daughter of Zelophehad)",
     "Tirzah",
 ];
+
+impl NumbersState {
+    /// Sum what was offered rather than multiplying the number of census tribes.
+    pub fn dedication_calculated_totals(&self) -> Option<DedicationTotals> {
+        if self.dedication_gifts.is_empty() {
+            return None;
+        }
+        let mut totals = DedicationTotals::default();
+        // Numbers 7 supplies exactly twelve bounded, day-indexed receipts.
+        for g in &self.dedication_gifts {
+            totals.silver_platters = totals.silver_platters.checked_add(1)?;
+            totals.silver_bowls = totals.silver_bowls.checked_add(1)?;
+            totals.gold_ladles = totals.gold_ladles.checked_add(1)?;
+            totals.silver_shekels = totals
+                .silver_shekels
+                .checked_add(g.silver_platter_shekels)?
+                .checked_add(g.silver_bowl_shekels)?;
+            totals.gold_shekels = totals.gold_shekels.checked_add(g.gold_ladle_shekels)?;
+            totals.burnt = totals.burnt.checked_add(g.burnt)?;
+            totals.sin = totals.sin.checked_add(g.sin)?;
+            totals.peace = totals.peace.checked_add(g.peace)?;
+        }
+        Some(totals)
+    }
+}

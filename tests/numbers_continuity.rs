@@ -242,3 +242,33 @@ fn the_book_ends_with_the_planned_allotment_not_an_early_crossing() {
         Some("plains of Moab by the Jordan at Jericho")
     );
 }
+
+#[test]
+fn dedication_tallies_the_gifts_and_preserves_the_separate_reported_total() {
+    let state = world("Numbers", 7).numbers;
+    assert_eq!(state.dedication_gifts.len(), 12);
+    assert_eq!(state.dedication_gifts[0].prince, "Nahshon");
+    assert_eq!(state.dedication_gifts[11].prince, "Ahira");
+    assert_eq!(
+        state.dedication_calculated_totals(),
+        state.dedication_reported_totals
+    );
+    let mut without_census = state.clone();
+    without_census.sinai_enrollment = None;
+    assert_eq!(
+        without_census.dedication_calculated_totals(),
+        state.dedication_reported_totals
+    );
+    without_census.dedication_gifts.pop();
+    assert_eq!(
+        without_census
+            .dedication_calculated_totals()
+            .unwrap()
+            .silver_shekels,
+        2200
+    );
+    assert_eq!(
+        state.dedication_reported_totals.unwrap().silver_shekels,
+        2400
+    );
+}
