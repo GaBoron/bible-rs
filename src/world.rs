@@ -370,6 +370,7 @@ pub struct World {
     pub isaiah: crate::isaiah_state::IsaiahState,
     pub jeremiah: crate::jeremiah_state::JeremiahState,
     pub ezekiel: crate::ezekiel_state::EzekielState,
+    pub daniel: crate::daniel_state::DanielState,
     pub eden: Eden,
     pub ark: Ark,
     pub covenants: Covenants,
