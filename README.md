@@ -207,7 +207,7 @@ Leviticus keeps the law distinct from its execution. A Jubilee proclaimed is not
 Deuteronomy remembers the victories and grants east of the Jordan without executing them a second time. The covenant in Moab is recorded beside, not in place of, Sinai. Joshua inherits the people’s allegiance, not a completed crossing.
 
 The canon can also be interrogated: see the [semantic audit](docs/semantic-audit.md)
-for `--world`, `--person`, `--passages`, and source-linked event queries.
+for the query CLI, or the [performance notes](docs/performance.md) for replay benchmarks.
 
 ## The Text Beneath the Code
 
