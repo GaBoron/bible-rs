@@ -43,6 +43,7 @@ mod ch39;
 mod ch40;
 mod ch41;
 mod ch42;
+mod ch43;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -339,5 +340,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Then he brought me out into the outer court, the way…",
         verses: 20,
         run: ch42::run,
+    },
+    Chapter {
+        book: "Ezekiel",
+        number: 43,
+        title: "Afterward he brought me to the gate, even the gate that…",
+        verses: 27,
+        run: ch43::run,
     },
 ];
