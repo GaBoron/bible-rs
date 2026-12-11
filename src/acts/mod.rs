@@ -20,6 +20,7 @@ mod ch17;
 mod ch18;
 mod ch19;
 mod ch20;
+mod ch21;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -162,5 +163,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The farewell at Miletus",
         verses: 38,
         run: ch20::run,
+    },
+    Chapter {
+        book: "Acts",
+        number: 21,
+        title: "Paul comes to Jerusalem and is taken into custody",
+        verses: 40,
+        run: ch21::run,
     },
 ];
