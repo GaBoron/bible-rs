@@ -4,6 +4,7 @@ mod ch01;
 mod ch02;
 mod ch03;
 mod ch04;
+mod ch05;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -33,5 +34,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "So let a man think of us as Christ’s servants and…",
         verses: 21,
         run: ch04::run,
+    },
+    Chapter {
+        book: "1 Corinthians",
+        number: 5,
+        title: "It is actually reported that there is sexual immorality among you…",
+        verses: 13,
+        run: ch05::run,
     },
 ];
