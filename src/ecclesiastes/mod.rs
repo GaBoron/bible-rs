@@ -11,6 +11,7 @@ mod ch07;
 mod ch08;
 mod ch09;
 mod ch10;
+mod ch11;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -82,5 +83,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Folly and wise speech",
         verses: 20,
         run: ch10::run,
+    },
+    Chapter {
+        book: "Ecclesiastes",
+        number: 11,
+        title: "Cast bread upon the waters",
+        verses: 10,
+        run: ch11::run,
     },
 ];
