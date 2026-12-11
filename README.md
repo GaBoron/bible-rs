@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 312 | 26.24% |
-| Old Testament (39 books) | 929 | 312 | 33.58% |
+| **The entire Bible (66 books)** | 1,189 | 313 | 26.32% |
+| Old Testament (39 books) | 929 | 313 | 33.69% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached 1 Kings 21.
+The chronicle has reached 1 Kings 22. The kingdom remains divided; the temple stands in Jerusalem and Elisha has been called.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -48,7 +48,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Ruth](src/ruth/)** | 4 | 4 | 100.00% |
 | **[1 Samuel](src/samuel1/)** | 31 | 31 | 100.00% |
 | **[2 Samuel](src/samuel2/)** | 24 | 24 | 100.00% |
-| **[1 Kings](src/kings1/)** | 22 | 21 | 95.45% |
+| **[1 Kings](src/kings1/)** | 22 | 22 | 100.00% |
 
 <details>
 <summary>The remaining 28 books of the Old Testament</summary>
@@ -137,6 +137,7 @@ cargo run -- "Judges" 21
 cargo run -- "Ruth" 4
 cargo run -- "1 Samuel" 31
 cargo run -- "2 Samuel" 24
+cargo run -- "1 Kings" 22
 cargo test --locked
 ~~~
 

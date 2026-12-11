@@ -22,6 +22,7 @@ mod ch18;
 mod ch19;
 mod ch20;
 mod ch21;
+mod ch22;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -171,5 +172,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Naboth's vineyard and Ahab's judgment",
         verses: 29,
         run: ch21::run,
+    },
+    Chapter {
+        book: "1 Kings",
+        number: 22,
+        title: "Ahab falls and the two thrones pass on",
+        verses: 53,
+        run: ch22::run,
     },
 ];
