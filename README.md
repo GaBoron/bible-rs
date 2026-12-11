@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 266 | 22.37% |
-| Old Testament (39 books) | 929 | 266 | 28.63% |
+| **The entire Bible (66 books)** | 1,189 | 267 | 22.46% |
+| Old Testament (39 books) | 929 | 267 | 28.74% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached 1 Samuel 30.
+The chronicle has reached 1 Samuel 31. The throne is vacant; David's anointing has not been mistaken for a coronation.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -46,7 +46,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Joshua](src/joshua/)** | 24 | 24 | 100.00% |
 | **[Judges](src/judges/)** | 21 | 21 | 100.00% |
 | **[Ruth](src/ruth/)** | 4 | 4 | 100.00% |
-| **[1 Samuel](src/samuel1/)** | 31 | 30 | 96.77% |
+| **[1 Samuel](src/samuel1/)** | 31 | 31 | 100.00% |
 
 <details>
 <summary>The remaining 30 books of the Old Testament</summary>
@@ -135,6 +135,7 @@ cargo run -- Deuteronomy 34
 cargo run -- "Joshua" 24
 cargo run -- "Judges" 21
 cargo run -- "Ruth" 4
+cargo run -- "1 Samuel" 31
 cargo test --locked
 ~~~
 

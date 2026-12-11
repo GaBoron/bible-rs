@@ -31,6 +31,7 @@ mod ch27;
 mod ch28;
 mod ch29;
 mod ch30;
+mod ch31;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -243,5 +244,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The people of Ziklag return and shares are equal",
         verses: 31,
         run: ch30::run,
+    },
+    Chapter {
+        book: "1 Samuel",
+        number: 31,
+        title: "Saul and his sons die at Gilboa",
+        verses: 13,
+        run: ch31::run,
     },
 ];
