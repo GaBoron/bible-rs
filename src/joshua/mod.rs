@@ -22,6 +22,7 @@ mod ch18;
 mod ch19;
 mod ch20;
 mod ch21;
+mod ch22;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -171,5 +172,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The Levites receive their cities",
         verses: 45,
         run: ch21::run,
+    },
+    Chapter {
+        book: "Joshua",
+        number: 22,
+        title: "An altar bears witness rather than sacrifice",
+        verses: 34,
+        run: ch22::run,
     },
 ];
