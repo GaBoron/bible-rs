@@ -24,6 +24,7 @@ mod ch21;
 mod ch22;
 mod ch23;
 mod ch24;
+mod ch25;
 pub mod state;
 
 /// Preserve the speech of the lawgiver while running distinct state transitions.
@@ -204,5 +205,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Lamps, bread, and the case held for judgment",
         verses: 23,
         run: ch24::run,
+    },
+    Chapter {
+        book: "Leviticus",
+        number: 25,
+        title: "Land Sabbath, Jubilee, and redemption rules from Sinai",
+        verses: 55,
+        run: ch25::run,
     },
 ];
