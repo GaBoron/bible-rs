@@ -25,6 +25,7 @@ mod ch22;
 mod ch23;
 mod ch24;
 mod ch25;
+mod ch26;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -202,5 +203,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Paul appeals to Caesar",
         verses: 27,
         run: ch25::run,
+    },
+    Chapter {
+        book: "Acts",
+        number: 26,
+        title: "Paul before Agrippa",
+        verses: 32,
+        run: ch26::run,
     },
 ];
