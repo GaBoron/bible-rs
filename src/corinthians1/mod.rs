@@ -14,6 +14,7 @@ mod ch11;
 mod ch12;
 mod ch13;
 mod ch14;
+mod ch15;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -113,5 +114,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Follow after love and earnestly desire spiritual gifts, but especially that…",
         verses: 40,
         run: ch14::run,
+    },
+    Chapter {
+        book: "1 Corinthians",
+        number: 15,
+        title: "The resurrection",
+        verses: 58,
+        run: ch15::run,
     },
 ];
