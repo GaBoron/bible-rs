@@ -48,6 +48,7 @@ mod ch44;
 mod ch45;
 mod ch46;
 mod ch47;
+mod ch48;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -379,5 +380,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "“Come down and sit in the dust, virgin daughter of Babylon.…",
         verses: 15,
         run: ch47::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 48,
+        title: "“Hear this, house of Jacob, you who are called by the…",
+        verses: 22,
+        run: ch48::run,
     },
 ];
