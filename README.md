@@ -18,6 +18,7 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 - [Let There Be Cargo](#let-there-be-cargo)
 - [The World Shall Remember](#the-world-shall-remember)
 - [The Text Beneath the Code](#the-text-beneath-the-code)
+- [License](#license)
 
 ## The Census of the Canon
 
@@ -156,3 +157,7 @@ The source is the public-domain English [World English Bible (`engwebp`)](https:
 This is a software adaptation, not a new translation or a physical simulation. The trace preserves the verse numbers and leaves source footnotes out of the narrative. Leviticus and Numbers retain much of the original English wording of the laws and recast selected narrative verses. Every verse lives in Rust source, including the verses whose only duty is to be read. The compiler shall have the whole text. State transitions run independently of the wording.
 
 And there was evening, and there was morning. And then came the next commit.
+
+## License
+
+The original project code, commentary, and adaptation are available under the [MIT License](LICENSE). The underlying [World English Bible text](https://ebible.org/find/show.php?id=engwebp) remains in the public domain, even where it is embedded in a Rust source file.
