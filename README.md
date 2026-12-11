@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 920 | 77.38% |
-| Old Testament (39 books) | 929 | 920 | 99.03% |
+| **The entire Bible (66 books)** | 1,189 | 921 | 77.46% |
+| Old Testament (39 books) | 929 | 921 | 99.14% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Zechariah 9.
+The chronicle has reached Zechariah 10.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -75,7 +75,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Habakkuk](src/habakkuk/)** | 3 | 3 | 100.00% |
 | **[Zephaniah](src/zephaniah/)** | 3 | 3 | 100.00% |
 | **[Haggai](src/haggai/)** | 2 | 2 | 100.00% |
-| **[Zechariah](src/zechariah/)** | 14 | 9 | 64.29% |
+| **[Zechariah](src/zechariah/)** | 14 | 10 | 71.43% |
 
 <details>
 <summary>The remaining 1 books of the Old Testament</summary>
