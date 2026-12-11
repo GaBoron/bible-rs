@@ -9,6 +9,7 @@ mod ch05;
 mod ch06;
 mod ch07;
 mod ch08;
+mod ch09;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -67,5 +68,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The vision of Jerusalem's sanctuary",
         verses: 18,
         run: ch08::run,
+    },
+    Chapter {
+        book: "Ezekiel",
+        number: 9,
+        title: "Then he cried in my ears with a loud voice, saying…",
+        verses: 11,
+        run: ch09::run,
     },
 ];
