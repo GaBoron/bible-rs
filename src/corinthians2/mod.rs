@@ -7,6 +7,7 @@ mod ch04;
 mod ch05;
 mod ch06;
 mod ch07;
+mod ch08;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -57,5 +58,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Having therefore these promises, beloved, let’s cleanse ourselves from all defilement…",
         verses: 16,
         run: ch07::run,
+    },
+    Chapter {
+        book: "2 Corinthians",
+        number: 8,
+        title: "The collection for the saints",
+        verses: 24,
+        run: ch08::run,
     },
 ];
