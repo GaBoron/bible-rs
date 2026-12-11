@@ -2,6 +2,8 @@
 
 use std::fmt::{self, Write};
 
+mod deuteronomy;
+pub use deuteronomy::state as deuteronomic;
 mod exodus;
 mod genesis;
 mod leviticus;
@@ -55,7 +57,8 @@ pub struct Chapter {
 const CHAPTER_COUNT: usize = genesis::CHAPTERS.len()
     + exodus::CHAPTERS.len()
     + leviticus::CHAPTERS.len()
-    + numbers::CHAPTERS.len();
+    + numbers::CHAPTERS.len()
+    + deuteronomy::CHAPTERS.len();
 pub static CHAPTERS: &[Chapter] = &{
     let mut chapters = [genesis::CHAPTERS[0]; CHAPTER_COUNT];
     let mut i = 0;
@@ -77,6 +80,11 @@ pub static CHAPTERS: &[Chapter] = &{
     while l < numbers::CHAPTERS.len() {
         chapters[i + j + k + l] = numbers::CHAPTERS[l];
         l += 1;
+    }
+    let mut m = 0;
+    while m < deuteronomy::CHAPTERS.len() {
+        chapters[i + j + k + l + m] = deuteronomy::CHAPTERS[m];
+        m += 1;
     }
     chapters
 };

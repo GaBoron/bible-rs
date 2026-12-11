@@ -353,6 +353,7 @@ pub struct World {
     pub exodus: ExodusState,
     pub leviticus: crate::levitical::LeviticusState,
     pub numbers: crate::wilderness::NumbersState,
+    pub deuteronomy: crate::deuteronomic::DeuteronomyState,
     pub eden: Eden,
     pub ark: Ark,
     pub covenants: Covenants,
