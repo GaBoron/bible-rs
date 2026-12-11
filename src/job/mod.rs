@@ -8,6 +8,7 @@ mod ch04;
 mod ch05;
 mod ch06;
 mod ch07;
+mod ch08;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -59,5 +60,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Job speaks of frailty and sleeplessness",
         verses: 21,
         run: ch07::run,
+    },
+    Chapter {
+        book: "Job",
+        number: 8,
+        title: "Bildad appeals to former generations",
+        verses: 22,
+        run: ch08::run,
     },
 ];
