@@ -9,6 +9,7 @@ mod ch06;
 mod ch07;
 mod ch08;
 mod ch09;
+mod ch10;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -74,5 +75,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The transfiguration and the disciples' dispute",
         verses: 50,
         run: ch09::run,
+    },
+    Chapter {
+        book: "Mark",
+        number: 10,
+        title: "He arose from there and came into the borders of Judea…",
+        verses: 52,
+        run: ch10::run,
     },
 ];
