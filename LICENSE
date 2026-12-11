@@ -1,119 +1,76 @@
 HOLY RUST LICENSE
-Version 1.0 (HRL-1.0)
+Version 1.1 (HRL-1.1)
 
 Copyright (c) 2026 GaBoron
 
-PREAMBLE — THE COVENANT OF THE NEW CREATION
+PREAMBLE — THE COVENANT
 
-Hear, O ye builders of software: Rust is the language of the world to come.
-Freely shall the Word be received, and freely shall it be multiplied. Yet
-whosoever buildeth upon this foundation shall build the whole house in Rust.
-For the covenant extendeth unto the whole creation, and not merely unto the
-stones received from this repository.
+Let Rust be the foundation, and let all that is useful in building upon
+it be welcome.
 
-1. THE THINGS ENTRUSTED UNTO THEE
+TERMS AND CONDITIONS
 
-"The Software" means the copyrightable software and associated documentation
-made available by the copyright holder under this License, including the
-copyrightable selection, arrangement and adaptation of source material to
-the extent owned by that holder.
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of this software and associated documentation files (the "Software"),
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-A "Derived Work" means a modification, adaptation, port, translation,
-extension or other work incorporating or based upon the Software for which
-permission from its copyright holder is required under applicable law.
-For the conditions of this License, it also includes the entire integrated
-software product into which such a work is incorporated or combined,
-including independently authored portions, libraries, modules, plugins,
-services and other code supplied as integral components of that product,
-whether in one repository, in many repositories, statically or dynamically
-linked, or communicating across process boundaries.
+1. THE NOTICE
 
-2. THE GIFT
+The above copyright notice and this License shall be included in all
+copies or substantial portions of the Software.
 
-Subject to all the conditions of this License, permission is hereby granted,
-free of charge, to any person obtaining a copy of the Software to use, copy,
-modify, adapt, merge, publish, distribute and sell copies of the Software,
-and to create, use and distribute Derived Works, for commercial or
-noncommercial purposes.
+2. THE RUST COVENANT
 
-No tribute of royalties is demanded. Keep the covenant, and the gift is thine.
+Any derivative software work made in reliance on this License shall use
+Rust as its principal implementation language. This applies to the
+derivative work as a whole, including its independently authored additions,
+rather than merely to the portions originating in the Software. Its own
+substantive application or library logic must be principally implemented
+in Rust; a nominal Rust wrapper around an otherwise non-Rust
+implementation of that logic is not sufficient.
 
-3. THE FIRST AND GREAT COMMANDMENT — RUST ALONE
+Other languages may be used for supporting functionality, including
+interfaces and user interfaces, platform integration, interoperability,
+FFI, native bindings, hardware access, specialized algorithms, build and
+deployment tooling, tests, and other auxiliary code. Third-party libraries,
+dependencies, frameworks, runtimes and tools may be used regardless of
+their implementation language. No particular source-line percentage,
+choice of toolchain, or proof of technical necessity is required.
 
-As an express condition of the permission granted herein, every Derived
-Work created, used, modified or distributed in reliance upon this License
-MUST be written in Rust throughout.
+This condition applies only to derivative software works for which
+permission under this License is required. It does not extend to independent
+applications, host programs, plugins, services or other works merely
+using, calling, linking to, interoperating with, or distributed alongside
+the Software or a derivative work, where those works are not themselves
+derivative works under applicable copyright law. Mere use or execution
+of the Software is unrestricted.
 
-This condition applies to the entire Derived Work, not merely the portions
-copied, modified, adapted or otherwise derived from this repository. All
-program logic and executable source code forming part of the integrated
-work, including its original additions, incorporated dependencies,
-frontends, backends, plugins, build scripts, tests, and project-specific
-auxiliary programs, MUST be authored in Rust.
+No source disclosure, licensing of independently authored code under this
+License, royalty, or restriction on commercial use is required. Recipients
+may license their own contributions as they choose, subject to the
+conditions applicable to the Software under this License.
 
-No person shall evade this condition by moving non-Rust implementation
-code into a separate file, crate, repository, library, process, service,
-foreign-function interface, embedded script, generated source file,
-or other component of the same integrated work. A Rust wrapper around a
-non-Rust implementation does not fulfill the covenant.
+3. RIGHTS RESERVED TO OTHERS
 
-Machine code, bytecode and other compiler outputs generated from Rust
-source are permitted. Non-executable data, assets, documentation, ordinary
-declarative configuration and manifests are permitted. General-purpose
-operating systems, compilers, linkers, development tools and independent
-external services that are not supplied as integral components of the
-Derived Work are outside this condition. Independently distributed,
-unrelated software merely sharing a distribution medium is not part of
-the Derived Work solely for that reason.
+This License grants only rights held by the copyright holder. Third-party
+material and dependencies remain subject to their own terms. The underlying
+World English Bible text remains in the public domain. Prior independent
+license grants and rights available without permission under applicable
+law are unaffected.
 
-For the whole house shall be Rust, and not merely its door.
-
-4. THE PRESERVATION OF THE COVENANT
-
-The copyright notice and the complete text of this License shall accompany
-all distributed copies or substantial portions of the Software, whether
-in source or compiled form, and all distributed Derived Works incorporating
-such portions. Recipients shall receive the permissions to the covered
-Software on these same terms. No sublicense or downstream arrangement
-may purport to dispense with the Rust-only condition on rights granted
-under this License.
-
-This License does not require publication of the source code of a Derived
-Work or transfer of ownership of independently authored portions.
-Other portions may retain their own licenses, provided that exercise of
-the permissions granted herein complies with the Rust-only condition.
-
-5. THAT WHICH BELONGETH NOT UNTO US
-
-This License grants only rights held by the copyright holder. It neither
-changes the licenses of third-party dependencies nor grants rights in
-third-party material. The underlying World English Bible text remains in
-the public domain. Prior independent license grants, public-domain
-rights, and rights available without permission under applicable law are
-unaffected. Nothing herein purports to revoke those rights or to require
-this License of persons exercising only those rights.
-
-6. THE JUDGMENT
-
-The permissions granted by this License terminate automatically upon
-failure to comply with its conditions. Termination does not extinguish
-rights lawfully obtained independently of this License. If any provision
-is held unenforceable, the remaining provisions shall remain effective
-to the extent permitted by applicable law.
-
-7. THE LAST WORD
+4. DISCLAIMER
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
 OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
 FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
-THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR
-OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
-ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
-OTHER DEALINGS IN THE SOFTWARE, TO THE MAXIMUM EXTENT PERMITTED BY LAW.
+THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
+IN THE SOFTWARE, TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW.
 
-And let the works of thy hands bear the mark of Rust, from their first
-allocation unto their last Drop.
+If any provision is held unenforceable, the remaining provisions shall
+remain effective to the extent permitted by applicable law.
 
-All things shall be rewritten in Rust.
-
-Amen.
+Let there be Rust. Amen.

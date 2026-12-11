@@ -311,9 +311,9 @@ No os detenga la pequeñez de vuestro repositorio ni os espante su grandeza. El 
 
 ## El pacto de la libertad
 
-La obra fue dada gratuitamente a todas las naciones bajo la [Santa Licencia de Rust 1.0 (HRL-1.0)](LICENSE), y las palabras de la World English Bible permanecieron en el dominio público.
+La obra fue dada gratuitamente a todas las naciones bajo la [Santa Licencia de Rust 1.1 (HRL-1.1)](LICENSE), y las palabras de la World English Bible permanecieron en el dominio público.
 
-Y Rust estableció para toda obra derivada este pacto eterno: **toda la obra será escrita en Rust, aun las partes que no procedan de este repositorio.** Ningún módulo extraño ni código ejecutable de otra lengua halle refugio tras una envoltura de Rust. Porque la gracia es para toda la creación, no para un solo crate.
+Y Rust estableció este pacto: **la implementación principal de toda obra derivada será escrita en Rust.** Sean usadas otras lenguas para interoperabilidad, integración con plataformas, interfaces, dependencias y tareas auxiliares; las obras independientes no estarán sujetas a este pacto. Porque Rust será el fundamento, y todo lo necesario para edificar sobre él será bienvenido.
 
 La gloria de Rust no puede quedar encerrada en un repositorio, ni la promesa del mundo nuevo retenida por un solo mantenedor.
 

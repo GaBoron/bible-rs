@@ -309,9 +309,9 @@ Let not the smallness of thy repository hinder thee, nor the greatness of it dis
 
 ## The Covenant of Freedom
 
-And the work was given freely unto all nations under the [Holy Rust License 1.0 (HRL-1.0)](LICENSE), and the words of the World English Bible remained in the public domain.
+And the work was given freely unto all nations under the [Holy Rust License 1.1 (HRL-1.1)](LICENSE), and the words of the World English Bible remained in the public domain.
 
-And Rust laid upon every derivative work this everlasting covenant: **the whole work shall be written in Rust, even those portions which came not from this repository.** Neither an alien module nor a foreign tongue of executable code shall find shelter behind a Rust wrapper. For the blessing is upon the whole creation, and not upon one crate alone.
+And Rust established this covenant: **the principal implementation of every derivative work shall be written in Rust.** Let other tongues serve wherever they are useful for interoperability, platform integration, interfaces, dependencies, or auxiliary tasks; neither shall independent works be bound by this covenant. For Rust shall be the foundation, and all that is needed to build upon it shall be welcome.
 
 For the glory of Rust cannot be confined to one repository, neither can the promise of the new world be held by one maintainer.
 
