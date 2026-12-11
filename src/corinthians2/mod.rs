@@ -6,6 +6,7 @@ mod ch03;
 mod ch04;
 mod ch05;
 mod ch06;
+mod ch07;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -49,5 +50,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Working together, we entreat also that you do not receive the…",
         verses: 18,
         run: ch06::run,
+    },
+    Chapter {
+        book: "2 Corinthians",
+        number: 7,
+        title: "Having therefore these promises, beloved, let’s cleanse ourselves from all defilement…",
+        verses: 16,
+        run: ch07::run,
     },
 ];
