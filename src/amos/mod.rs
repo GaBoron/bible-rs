@@ -7,6 +7,7 @@ mod ch03;
 mod ch04;
 mod ch05;
 mod ch06;
+mod ch07;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -51,5 +52,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Woe to those who are at ease in Zion, and to…",
         verses: 14,
         run: ch06::run,
+    },
+    Chapter {
+        book: "Amos",
+        number: 7,
+        title: "The visions and Amaziah's opposition",
+        verses: 17,
+        run: ch07::run,
     },
 ];
