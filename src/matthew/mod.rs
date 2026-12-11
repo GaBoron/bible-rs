@@ -23,6 +23,7 @@ mod ch20;
 mod ch21;
 mod ch22;
 mod ch23;
+mod ch24;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -186,5 +187,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Then Jesus spoke to the multitudes and to his disciples",
         verses: 39,
         run: ch23::run,
+    },
+    Chapter {
+        book: "Matthew",
+        number: 24,
+        title: "Jesus went out from the temple, and was going on his…",
+        verses: 51,
+        run: ch24::run,
     },
 ];
