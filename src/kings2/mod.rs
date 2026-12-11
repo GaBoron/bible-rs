@@ -17,6 +17,7 @@ mod ch13;
 mod ch14;
 mod ch15;
 mod ch16;
+mod ch17;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -131,5 +132,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Ahaz changes the arrangement of the temple",
         verses: 20,
         run: ch16::run,
+    },
+    Chapter {
+        book: "2 Kings",
+        number: 17,
+        title: "Samaria falls and Israel goes into exile",
+        verses: 41,
+        run: ch17::run,
     },
 ];
