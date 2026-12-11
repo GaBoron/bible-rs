@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 1045 | 87.89% |
+| **The entire Bible (66 books)** | 1,189 | 1046 | 87.97% |
 | Old Testament (39 books) | 929 | 929 | 100.00% |
-| New Testament (27 books) | 260 | 116 | 44.62% |
+| New Testament (27 books) | 260 | 117 | 45.00% |
 
-The chronicle has reached Acts 27.
+The chronicle has reached Acts 28. Paul has reached Rome. The record does not infer a verdict or a death beyond Acts.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -81,7 +81,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Mark](src/mark/)** | 16 | 16 | 100.00% |
 | **[Luke](src/luke/)** | 24 | 24 | 100.00% |
 | **[John](src/john/)** | 21 | 21 | 100.00% |
-| **[Acts](src/acts/)** | 28 | 27 | 96.43% |
+| **[Acts](src/acts/)** | 28 | 28 | 100.00% |
 
 <details>
 <summary>The remaining 22 books of the New Testament</summary>
@@ -162,6 +162,7 @@ cargo run -- "Matthew" 28
 cargo run -- "Mark" 16
 cargo run -- "Luke" 24
 cargo run -- "John" 21
+cargo run -- "Acts" 28
 cargo test --locked
 ~~~
 
