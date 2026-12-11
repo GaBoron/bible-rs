@@ -15,6 +15,7 @@ mod ch12;
 mod ch13;
 mod ch14;
 mod ch15;
+mod ch16;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -122,5 +123,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "“I am the true vine, and my Father is the farmer.",
         verses: 27,
         run: ch15::run,
+    },
+    Chapter {
+        book: "John",
+        number: 16,
+        title: "“I have said these things to you so that you wouldn’t…",
+        verses: 33,
+        run: ch16::run,
     },
 ];
