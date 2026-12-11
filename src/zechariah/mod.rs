@@ -6,6 +6,7 @@ mod ch02;
 mod ch03;
 mod ch04;
 mod ch05;
+mod ch06;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -43,5 +44,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Then again I lifted up my eyes and saw, and behold…",
         verses: 11,
         run: ch05::run,
+    },
+    Chapter {
+        book: "Zechariah",
+        number: 6,
+        title: "The chariots and the crowning sign",
+        verses: 15,
+        run: ch06::run,
     },
 ];
