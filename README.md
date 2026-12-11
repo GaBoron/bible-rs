@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 849 | 71.40% |
-| Old Testament (39 books) | 929 | 849 | 91.39% |
+| **The entire Bible (66 books)** | 1,189 | 850 | 71.49% |
+| Old Testament (39 books) | 929 | 850 | 91.50% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Ezekiel 47.
+The chronicle has reached Ezekiel 48. The visionary city is measured in Rust; it has not been erected in the living world.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -63,7 +63,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Isaiah](src/isaiah/)** | 66 | 66 | 100.00% |
 | **[Jeremiah](src/jeremiah/)** | 52 | 52 | 100.00% |
 | **[Lamentations](src/lamentations/)** | 5 | 5 | 100.00% |
-| **[Ezekiel](src/ezekiel/)** | 48 | 47 | 97.92% |
+| **[Ezekiel](src/ezekiel/)** | 48 | 48 | 100.00% |
 
 <details>
 <summary>The remaining 13 books of the Old Testament</summary>
@@ -152,6 +152,7 @@ cargo run -- "Song of Solomon" 8
 cargo run -- "Isaiah" 66
 cargo run -- "Jeremiah" 52
 cargo run -- "Lamentations" 5
+cargo run -- "Ezekiel" 48
 cargo test --locked
 ~~~
 

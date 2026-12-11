@@ -48,6 +48,7 @@ mod ch44;
 mod ch45;
 mod ch46;
 mod ch47;
+mod ch48;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -379,5 +380,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The river and the boundaries of the vision",
         verses: 23,
         run: ch47::run,
+    },
+    Chapter {
+        book: "Ezekiel",
+        number: 48,
+        title: "The allotments and the gates of the visionary city",
+        verses: 35,
+        run: ch48::run,
     },
 ];
