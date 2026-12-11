@@ -1,6 +1,6 @@
 use crate::{Trace, World};
 
-use bible_core::passion::{Gospel::Mark, PassionEvent::*, Witness, WitnessKind::*};
+use bible_core::passion::{AscensionDetail, DetailEvidence, Gospel::Mark, PassionEvent::*, Witness, WitnessKind::*};
 
 pub fn run(w: &mut World, t: &mut Trace) {
     crate::literary::trace_passages(PASSAGES, t, |v| match v {
@@ -9,6 +9,10 @@ pub fn run(w: &mut World, t: &mut Trace) {
             w.mark.tomb_announcement = true;
         }
         19 => {
+            w.attest_ascension(
+                Witness::new(Mark, 16, v, Narrated),
+                &[DetailEvidence { verse: 19, detail: AscensionDetail::AtGodsRightHand }],
+            );
             w.mark.ascension_report = true;
         }
         _ => {}

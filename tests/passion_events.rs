@@ -1,6 +1,6 @@
 use bible_rs::{
     Life, World, chapter,
-    passion::{Gospel, PassionEvent, Witness, WitnessKind},
+    passion::{Gospel, PassionEvent, Witness, WitnessBook, WitnessKind},
 };
 
 #[test]
@@ -13,11 +13,14 @@ fn all_four_gospels_attest_one_death_burial_and_resurrection() {
         let report = events.event(event).unwrap();
         assert_eq!(report.witnesses.len(), count);
         let origin = report.applied_at.unwrap();
-        assert_eq!((origin.gospel, origin.verse), (Gospel::Matthew, verse));
+        assert_eq!(
+            (origin.book, origin.verse),
+            (WitnessBook::Gospel(Gospel::Matthew), verse)
+        );
         assert_ne!(origin.kind, WitnessKind::Announcement);
         for witness in &report.witnesses {
             assert!(
-                chapter(witness.gospel.book(), witness.chapter)
+                chapter(witness.book.name(), witness.chapter)
                     .is_some_and(|chapter| (1..=chapter.verses).contains(&witness.verse))
             );
         }
@@ -85,4 +88,52 @@ fn cli_reports_parallel_citations_and_fails_for_events_not_yet_attested() {
             .unwrap()
             .success()
     );
+}
+
+#[test]
+fn three_books_add_ascension_evidence_to_one_event_without_inventing_a_date() {
+    use bible_rs::passion::AscensionDetail;
+    let before = chapter("Mark", 15).unwrap().execute().world;
+    assert!(before.passion.event(PassionEvent::JesusAscended).is_none());
+    let mark = chapter("Mark", 16).unwrap().execute().world;
+    let applied_at = mark
+        .passion
+        .event(PassionEvent::JesusAscended)
+        .unwrap()
+        .applied_at
+        .unwrap();
+    assert_eq!(applied_at.book, WitnessBook::Gospel(Gospel::Mark));
+    assert_eq!(mark.person("Jesus").unwrap().life, Life::Alive);
+    assert_eq!(mark.person("Jesus").unwrap().place, None);
+    let acts = chapter("Acts", 1).unwrap().execute().world;
+    let event = acts.passion.event(PassionEvent::JesusAscended).unwrap();
+    assert_eq!(event.applied_at, Some(applied_at));
+    assert_eq!(event.witnesses.len(), 3);
+    let expected = [
+        (
+            WitnessBook::Gospel(Gospel::Mark),
+            19,
+            AscensionDetail::AtGodsRightHand,
+        ),
+        (
+            WitnessBook::Gospel(Gospel::Luke),
+            50,
+            AscensionDetail::NearBethany,
+        ),
+        (WitnessBook::Acts, 3, AscensionDetail::AppearedOverDays(40)),
+        (WitnessBook::Acts, 9, AscensionDetail::CloudObscuresSight),
+        (
+            WitnessBook::Acts,
+            12,
+            AscensionDetail::DisciplesReturnFromOlivet,
+        ),
+    ];
+    for (book, verse, detail) in expected {
+        assert!(event.ascension_details.iter().any(|(witness, details)| {
+            witness.book == book
+                && details
+                    .iter()
+                    .any(|item| item.verse == verse && item.detail == detail)
+        }));
+    }
 }

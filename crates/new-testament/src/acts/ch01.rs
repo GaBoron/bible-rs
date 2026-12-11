@@ -1,8 +1,19 @@
 use crate::{Trace, World};
+use bible_core::passion::{AscensionDetail, DetailEvidence, PassionEvent, Witness, WitnessKind};
 
 pub fn run(w: &mut World, t: &mut Trace) {
     crate::literary::trace_passages(PASSAGES, t, |v| match v {
-        9 => w.acts.ascension = w.matthew.risen,
+        9 => {
+            w.attest_ascension(Witness::acts(1, v, WitnessKind::Narrated), &[
+                DetailEvidence { verse: 3, detail: AscensionDetail::AppearedOverDays(40) },
+                DetailEvidence { verse: 9, detail: AscensionDetail::CloudObscuresSight },
+            ]);
+            w.acts.ascension = w.passion.event(PassionEvent::JesusAscended)
+                .is_some_and(|event| event.applied_at.is_some());
+        }
+        12 => w.attest_ascension(Witness::acts(1, 9, WitnessKind::Narrated), &[
+            DetailEvidence { verse: 12, detail: AscensionDetail::DisciplesReturnFromOlivet },
+        ]),
         26 => {
             w.acts.apostles_after_lot = w.matthew.twelve.clone();
             w.acts.apostles_after_lot.remove("Judas Iscariot");

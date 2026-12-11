@@ -37,8 +37,11 @@ fn event(world: &World, name: &str) -> ExitCode {
         "jesus-died" => PassionEvent::JesusDied,
         "jesus-buried" => PassionEvent::JesusBuried,
         "jesus-rose" => PassionEvent::JesusRose,
+        "jesus-ascended" => PassionEvent::JesusAscended,
         _ => {
-            eprintln!("Choose: barabbas-released, jesus-died, jesus-buried, jesus-rose.");
+            eprintln!(
+                "Choose: barabbas-released, jesus-died, jesus-buried, jesus-rose, jesus-ascended."
+            );
             return ExitCode::from(2);
         }
     };
@@ -47,18 +50,29 @@ fn event(world: &World, name: &str) -> ExitCode {
         return ExitCode::FAILURE;
     };
     if let Some(w) = record.applied_at {
-        println!("Applied in {} {}:{}", w.gospel.book(), w.chapter, w.verse);
+        println!("Applied in {} {}:{}", w.book.name(), w.chapter, w.verse);
     } else {
         println!("Not applied at this point in the canon.");
     }
     for witness in &record.witnesses {
         println!(
             "{} {}:{} {:?}",
-            witness.gospel.book(),
+            witness.book.name(),
             witness.chapter,
             witness.verse,
             witness.kind
         );
+        if let Some(details) = record.ascension_details.get(witness) {
+            for evidence in details {
+                println!(
+                    "  {} {}:{} {:?}",
+                    witness.book.name(),
+                    witness.chapter,
+                    evidence.verse,
+                    evidence.detail
+                );
+            }
+        }
     }
     ExitCode::SUCCESS
 }

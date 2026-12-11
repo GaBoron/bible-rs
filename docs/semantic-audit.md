@@ -13,6 +13,7 @@ review through Genesis 11.
 | Workspace migration | Original and migrated CLI bytes match for every chapter. Per-chapter World/Trace fingerprints match the initial revision before semantic changes. | This validates preservation, not the quality of inherited models. |
 | Canon replay | A borrowed forward cursor runs the same transitions as one-off access and retains no per-chapter world snapshots. Rewinding replays from an empty world; unrecognized references leave the cursor alone. | Benchmark cold builds and mixed random access separately. |
 | Passion (selected events) | Matthew 27:26,50,60 and 28:6,9; Mark 15:15,37,46 and 16:6; Luke 23:25,46,53 and 24:6,31; John 19:30,42 and 20:16. Death, burial, resurrection and release each have one canonical transition and preserved source citations. Announcements alone do not enact the events. | Remaining shared Gospel events, locally distinct details, dialogue and legal proceedings; do not force timings or witnesses into a single harmonization. |
+| Ascension | Mark 16:19 (as printed in the pinned WEB), Luke 24:50–51 and Acts 1:3,9,12 share one transition. The right-hand description, Bethany departure setting, forty-day appearance period, cloud, and return from Olivet retain separate verse citations. | Canonical playback point is not a historical date; no harmonized route, time, or judgment about textual variants is asserted. |
 | Harvest laws and Ruth | Leviticus 19:9–10,23–25 and Deuteronomy 24:19–21 expose distinct reserve and orchard rules; Ruth 2 records Boaz’s instructions and what Ruth actually gathers, without treating a statute as an executed harvest. | Other prescriptions and harvest references remain unaudited. |
 | Psalm 119 | All 22 WEB stanza headings with eight verses per stanza; exposes heading-to-verse boundaries without writing historical state, and preserves verse rendering. | Other acrostics and poetic structures not yet verified. |
 | Cross-testament citations | Matthew 2 preserves quoted recollection and lament as such, even when Matthew calls them fulfillment, and leaves the Nazareth source unresolved. Hebrews 8 links the tabernacle instructions and new-covenant promise without replaying history. | Remaining allusions and prophecy/fulfillment cases require individual evidence. |
@@ -27,6 +28,7 @@ also executes every chapter through the public CLI.
 
 ```sh
 cargo run --locked -- --event John 20 jesus-died
+cargo run --locked -- --event Acts 1 jesus-ascended
 cargo run --locked -- --person Genesis 50 Joseph
 cargo run --locked -- --passages John 20
 cargo run --locked -- --references Matthew 2

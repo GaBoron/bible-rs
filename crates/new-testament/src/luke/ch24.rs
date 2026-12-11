@@ -1,6 +1,6 @@
 use crate::{Trace, World};
 
-use bible_core::passion::{Gospel::Luke, PassionEvent::*, Witness, WitnessKind::*};
+use bible_core::passion::{AscensionDetail, DetailEvidence,Gospel::Luke, PassionEvent::*, Witness, WitnessKind::*};
 
 pub fn run(w: &mut World, t: &mut Trace) {
     crate::literary::trace_passages(PASSAGES, t, |v| match v {
@@ -12,6 +12,10 @@ pub fn run(w: &mut World, t: &mut Trace) {
             w.luke.emmaus_appearance_reported = true;
         }
         51 => {
+            w.attest_ascension(
+                Witness::new(Luke, 24, v, Narrated),
+                &[DetailEvidence { verse: 50, detail: AscensionDetail::NearBethany }],
+            );
             w.luke.ascension_reported = true;
         }
         _ => {}
