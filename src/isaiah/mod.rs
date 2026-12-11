@@ -66,6 +66,7 @@ mod ch62;
 mod ch63;
 mod ch64;
 mod ch65;
+mod ch66;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -523,5 +524,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "New heavens and a new earth promised",
         verses: 25,
         run: ch65::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 66,
+        title: "Worship and the closing vision",
+        verses: 24,
+        run: ch66::run,
     },
 ];
