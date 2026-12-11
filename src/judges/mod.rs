@@ -12,6 +12,7 @@ mod ch08;
 mod ch09;
 mod ch10;
 mod ch11;
+mod ch12;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -91,5 +92,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Jephthah's commission and vow",
         verses: 40,
         run: ch11::run,
+    },
+    Chapter {
+        book: "Judges",
+        number: 12,
+        title: "The crossings of the Jordan and four tenures",
+        verses: 15,
+        run: ch12::run,
     },
 ];
