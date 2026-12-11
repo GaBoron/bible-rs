@@ -5,6 +5,7 @@ mod ch01;
 mod ch02;
 mod ch03;
 mod ch04;
+mod ch05;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -35,5 +36,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Opposition and a halt to the work",
         verses: 24,
         run: ch04::run,
+    },
+    Chapter {
+        book: "Ezra",
+        number: 5,
+        title: "The prophets encourage work to resume",
+        verses: 17,
+        run: ch05::run,
     },
 ];
