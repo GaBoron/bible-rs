@@ -13,6 +13,7 @@ mod ch09;
 mod ch10;
 mod ch11;
 mod ch12;
+mod ch13;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -99,5 +100,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Ephraim feeds on wind, and chases the east wind. He continually…",
         verses: 14,
         run: ch12::run,
+    },
+    Chapter {
+        book: "Hosea",
+        number: 13,
+        title: "When Ephraim spoke, there was trembling. He exalted himself in Israel…",
+        verses: 16,
+        run: ch13::run,
     },
 ];
