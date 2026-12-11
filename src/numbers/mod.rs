@@ -16,6 +16,7 @@ mod ch12;
 mod ch13;
 mod ch14;
 mod ch15;
+mod ch16;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -123,5 +124,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Offering measures, the Sabbath case, and tassels",
         verses: 41,
         run: ch15::run,
+    },
+    Chapter {
+        book: "Numbers",
+        number: 16,
+        title: "The rebellion falls; the censers and the stopped plague remain",
+        verses: 50,
+        run: ch16::run,
     },
 ];
