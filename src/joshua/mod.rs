@@ -23,6 +23,7 @@ mod ch19;
 mod ch20;
 mod ch21;
 mod ch22;
+mod ch23;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -179,5 +180,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "An altar bears witness rather than sacrifice",
         verses: 34,
         run: ch22::run,
+    },
+    Chapter {
+        book: "Joshua",
+        number: 23,
+        title: "Joshua's farewell warns against forgetting",
+        verses: 16,
+        run: ch23::run,
     },
 ];
