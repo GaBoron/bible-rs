@@ -14,6 +14,7 @@ mod ch10;
 mod ch11;
 mod ch12;
 mod ch13;
+mod ch14;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -107,5 +108,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Kings of Israel and the death of Elisha",
         verses: 25,
         run: ch13::run,
+    },
+    Chapter {
+        book: "2 Kings",
+        number: 14,
+        title: "Amaziah and the second Jeroboam",
+        verses: 29,
+        run: ch14::run,
     },
 ];
