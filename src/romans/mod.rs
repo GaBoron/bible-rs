@@ -8,6 +8,7 @@ mod ch05;
 mod ch06;
 mod ch07;
 mod ch08;
+mod ch09;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -65,5 +66,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Life in the Spirit",
         verses: 39,
         run: ch08::run,
+    },
+    Chapter {
+        book: "Romans",
+        number: 9,
+        title: "I tell the truth in Christ. I am not lying, my…",
+        verses: 33,
+        run: ch09::run,
     },
 ];
