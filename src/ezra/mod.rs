@@ -6,6 +6,7 @@ mod ch02;
 mod ch03;
 mod ch04;
 mod ch05;
+mod ch06;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -43,5 +44,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The prophets encourage work to resume",
         verses: 17,
         run: ch05::run,
+    },
+    Chapter {
+        book: "Ezra",
+        number: 6,
+        title: "Darius confirms the decree and the house is dedicated",
+        verses: 22,
+        run: ch06::run,
     },
 ];
