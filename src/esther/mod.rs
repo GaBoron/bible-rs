@@ -3,6 +3,7 @@ use crate::leviticus::trace_verses;
 
 mod ch01;
 mod ch02;
+mod ch03;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -19,5 +20,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Esther becomes queen and Mordecai warns the king",
         verses: 23,
         run: ch02::run,
+    },
+    Chapter {
+        book: "Esther",
+        number: 3,
+        title: "Haman's decree is issued",
+        verses: 15,
+        run: ch03::run,
     },
 ];
