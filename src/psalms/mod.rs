@@ -27,6 +27,7 @@ mod ch111;
 mod ch112;
 mod ch113;
 mod ch114;
+mod ch115;
 mod ch12;
 mod ch13;
 mod ch14;
@@ -914,5 +915,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "When Israel went out of Egypt, the house of Jacob…",
         verses: 8,
         run: ch114::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 115,
+        title: "Not to us, LORD, not to us, but to your…",
+        verses: 18,
+        run: ch115::run,
     },
 ];

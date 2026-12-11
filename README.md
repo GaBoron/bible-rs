@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 592 | 49.79% |
-| Old Testament (39 books) | 929 | 592 | 63.72% |
+| **The entire Bible (66 books)** | 1,189 | 593 | 49.87% |
+| Old Testament (39 books) | 929 | 593 | 63.83% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Psalms 114.
+The chronicle has reached Psalms 115.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -56,7 +56,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Nehemiah](src/nehemiah/)** | 13 | 13 | 100.00% |
 | **[Esther](src/esther/)** | 10 | 10 | 100.00% |
 | **[Job](src/job/)** | 42 | 42 | 100.00% |
-| **[Psalms](src/psalms/)** | 150 | 114 | 76.00% |
+| **[Psalms](src/psalms/)** | 150 | 115 | 76.67% |
 
 <details>
 <summary>The remaining 20 books of the Old Testament</summary>
