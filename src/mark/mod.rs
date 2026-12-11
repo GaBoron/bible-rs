@@ -7,6 +7,7 @@ mod ch04;
 mod ch05;
 mod ch06;
 mod ch07;
+mod ch08;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -58,5 +59,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Then the Pharisees and some of the scribes gathered together to…",
         verses: 37,
         run: ch07::run,
+    },
+    Chapter {
+        book: "Mark",
+        number: 8,
+        title: "The feeding of the four thousand and Peter's confession",
+        verses: 38,
+        run: ch08::run,
     },
 ];
