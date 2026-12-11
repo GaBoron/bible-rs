@@ -22,6 +22,7 @@ mod ch19;
 mod ch20;
 mod ch21;
 mod ch22;
+mod ch23;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -178,5 +179,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Now the feast of unleavened bread, which is called the Passover…",
         verses: 71,
         run: ch22::run,
+    },
+    Chapter {
+        book: "Luke",
+        number: 23,
+        title: "The trial, death, and burial",
+        verses: 56,
+        run: ch23::run,
     },
 ];
