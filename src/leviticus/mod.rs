@@ -3,6 +3,7 @@ use crate::{Chapter, Trace};
 mod ch01;
 mod ch02;
 mod ch03;
+mod ch04;
 pub mod state;
 
 /// Preserve the speech of the lawgiver while running distinct state transitions.
@@ -36,5 +37,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Peace offerings distinguish the altar portion from food",
         verses: 17,
         run: ch03::run,
+    },
+    Chapter {
+        book: "Leviticus",
+        number: 4,
+        title: "Sin offerings vary by the responsible party",
+        verses: 35,
+        run: ch04::run,
     },
 ];
