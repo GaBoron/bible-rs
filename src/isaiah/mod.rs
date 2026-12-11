@@ -14,6 +14,7 @@ mod ch10;
 mod ch11;
 mod ch12;
 mod ch13;
+mod ch14;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -107,5 +108,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The burden of Babylon, which Isaiah the son of Amoz saw.",
         verses: 22,
         run: ch13::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 14,
+        title: "For the LORD will have compassion on Jacob, and will yet…",
+        verses: 32,
+        run: ch14::run,
     },
 ];
