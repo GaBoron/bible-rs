@@ -4,6 +4,7 @@ use crate::leviticus::trace_verses;
 mod ch01;
 mod ch02;
 mod ch03;
+mod ch04;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -27,5 +28,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Bashan and Gilead are remembered, not conquered again",
         verses: 29,
         run: ch03::run,
+    },
+    Chapter {
+        book: "Deuteronomy",
+        number: 4,
+        title: "Horeb remembered and three eastern cities set apart",
+        verses: 49,
+        run: ch04::run,
     },
 ];
