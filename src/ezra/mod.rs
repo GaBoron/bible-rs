@@ -8,6 +8,7 @@ mod ch04;
 mod ch05;
 mod ch06;
 mod ch07;
+mod ch08;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -59,5 +60,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Ezra comes to Jerusalem",
         verses: 28,
         run: ch07::run,
+    },
+    Chapter {
+        book: "Ezra",
+        number: 8,
+        title: "The goods entrusted at Ahava reach the temple",
+        verses: 36,
+        run: ch08::run,
     },
 ];
