@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 900 | 75.69% |
-| Old Testament (39 books) | 929 | 900 | 96.88% |
+| **The entire Bible (66 books)** | 1,189 | 901 | 75.78% |
+| Old Testament (39 books) | 929 | 901 | 96.99% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Micah 7. The oracle is preserved as speech, not a claim that its promised events have already happened.
+The chronicle has reached Nahum 1.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -71,13 +71,13 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Obadiah](src/obadiah/)** | 1 | 1 | 100.00% |
 | **[Jonah](src/jonah/)** | 4 | 4 | 100.00% |
 | **[Micah](src/micah/)** | 7 | 7 | 100.00% |
+| **[Nahum](src/nahum/)** | 3 | 1 | 33.33% |
 
 <details>
-<summary>The remaining 6 books of the Old Testament</summary>
+<summary>The remaining 5 books of the Old Testament</summary>
 
 | Book | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| Nahum | 3 | 0 | 0.00% |
 | Habakkuk | 3 | 0 | 0.00% |
 | Zephaniah | 3 | 0 | 0.00% |
 | Haggai | 2 | 0 | 0.00% |
