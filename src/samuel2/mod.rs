@@ -22,6 +22,7 @@ mod ch18;
 mod ch19;
 mod ch20;
 mod ch21;
+mod ch22;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -171,5 +172,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The Gibeonite oath and the burial of Saul's house",
         verses: 22,
         run: ch21::run,
+    },
+    Chapter {
+        book: "2 Samuel",
+        number: 22,
+        title: "A song of deliverance",
+        verses: 51,
+        run: ch22::run,
     },
 ];
