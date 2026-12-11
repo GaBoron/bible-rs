@@ -12,6 +12,7 @@ mod ch08;
 mod ch09;
 mod ch10;
 mod ch11;
+mod ch12;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -91,5 +92,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Joash survives Athaliah and is made king",
         verses: 21,
         run: ch11::run,
+    },
+    Chapter {
+        book: "2 Kings",
+        number: 12,
+        title: "The temple is repaired under Joash",
+        verses: 21,
+        run: ch12::run,
     },
 ];
