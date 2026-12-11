@@ -36,6 +36,7 @@ mod ch32;
 mod ch33;
 mod ch34;
 mod ch35;
+mod ch36;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -283,5 +284,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Josiah's Passover and death",
         verses: 27,
         run: ch35::run,
+    },
+    Chapter {
+        book: "2 Chronicles",
+        number: 36,
+        title: "Exile and the proclamation of Cyrus",
+        verses: 23,
+        run: ch36::run,
     },
 ];

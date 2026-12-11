@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 402 | 33.81% |
-| Old Testament (39 books) | 929 | 402 | 43.27% |
+| **The entire Bible (66 books)** | 1,189 | 403 | 33.89% |
+| Old Testament (39 books) | 929 | 403 | 43.38% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached 2 Chronicles 35.
+The chronicle has reached 2 Chronicles 36. Cyrus has issued the proclamation. Permission to rebuild is not a completed return or a second temple.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -51,7 +51,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[1 Kings](src/kings1/)** | 22 | 22 | 100.00% |
 | **[2 Kings](src/kings2/)** | 25 | 25 | 100.00% |
 | **[1 Chronicles](src/chronicles1/)** | 29 | 29 | 100.00% |
-| **[2 Chronicles](src/chronicles2/)** | 36 | 35 | 97.22% |
+| **[2 Chronicles](src/chronicles2/)** | 36 | 36 | 100.00% |
 
 <details>
 <summary>The remaining 25 books of the Old Testament</summary>
@@ -140,6 +140,7 @@ cargo run -- "2 Samuel" 24
 cargo run -- "1 Kings" 22
 cargo run -- "2 Kings" 25
 cargo run -- "1 Chronicles" 29
+cargo run -- "2 Chronicles" 36
 cargo test --locked
 ~~~
 
