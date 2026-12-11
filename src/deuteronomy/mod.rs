@@ -5,6 +5,7 @@ mod ch01;
 mod ch02;
 mod ch03;
 mod ch04;
+mod ch05;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -35,5 +36,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Horeb remembered and three eastern cities set apart",
         verses: 49,
         run: ch04::run,
+    },
+    Chapter {
+        book: "Deuteronomy",
+        number: 5,
+        title: "The ten commandments are heard again",
+        verses: 33,
+        run: ch05::run,
     },
 ];
