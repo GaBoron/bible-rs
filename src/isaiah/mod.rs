@@ -60,6 +60,7 @@ mod ch56;
 mod ch57;
 mod ch58;
 mod ch59;
+mod ch60;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -475,5 +476,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Behold, the LORD’s hand is not shortened, that it can’t save…",
         verses: 21,
         run: ch59::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 60,
+        title: "“Arise, shine; for your light has come, and the LORD’s glory…",
+        verses: 22,
+        run: ch60::run,
     },
 ];
