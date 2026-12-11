@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 1133 | 95.29% |
+| **The entire Bible (66 books)** | 1,189 | 1134 | 95.37% |
 | Old Testament (39 books) | 929 | 929 | 100.00% |
-| New Testament (27 books) | 260 | 204 | 78.46% |
+| New Testament (27 books) | 260 | 205 | 78.85% |
 
-The chronicle has reached Philemon 1. Paul offers to answer for a possible debt; the letter does not narrate an actual settlement.
+The chronicle has reached Hebrews 1.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -95,13 +95,13 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[2 Timothy](src/timothy2/)** | 4 | 4 | 100.00% |
 | **[Titus](src/titus/)** | 3 | 3 | 100.00% |
 | **[Philemon](src/philemon/)** | 1 | 1 | 100.00% |
+| **[Hebrews](src/hebrews/)** | 13 | 1 | 7.69% |
 
 <details>
-<summary>The remaining 9 books of the New Testament</summary>
+<summary>The remaining 8 books of the New Testament</summary>
 
 | Book | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| Hebrews | 13 | 0 | 0.00% |
 | James | 5 | 0 | 0.00% |
 | 1 Peter | 5 | 0 | 0.00% |
 | 2 Peter | 3 | 0 | 0.00% |
