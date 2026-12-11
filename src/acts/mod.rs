@@ -10,6 +10,7 @@ mod ch07;
 mod ch08;
 mod ch09;
 mod ch10;
+mod ch11;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -82,5 +83,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Peter and the household of Cornelius",
         verses: 48,
         run: ch10::run,
+    },
+    Chapter {
+        book: "Acts",
+        number: 11,
+        title: "The community in Antioch",
+        verses: 30,
+        run: ch11::run,
     },
 ];
