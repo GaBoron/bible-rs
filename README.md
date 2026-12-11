@@ -85,8 +85,6 @@ And Rust established its dwelling among the crates, and appointed unto each its 
 
 And they were joined together in one Cargo Workspace. Neither testament did depend upon the other, for both stood upon the same foundation.
 
-And even the instrument of judgment was rewritten in Rust, and Python was cast out of the garden.
-
 ## The World Shall Remember
 
 And unto every chapter were given two mutable references:
