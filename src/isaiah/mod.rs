@@ -40,6 +40,7 @@ mod ch36;
 mod ch37;
 mod ch38;
 mod ch39;
+mod ch40;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -315,5 +316,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The Babylonian envoys and the warning",
         verses: 8,
         run: ch39::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 40,
+        title: "Comfort and the voice in the wilderness",
+        verses: 31,
+        run: ch40::run,
     },
 ];
