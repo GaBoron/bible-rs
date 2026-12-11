@@ -7,6 +7,7 @@ mod ch03;
 mod ch04;
 mod ch05;
 mod ch06;
+mod ch07;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -51,5 +52,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Hear, Israel: teach these words to your children",
         verses: 25,
         run: ch06::run,
+    },
+    Chapter {
+        book: "Deuteronomy",
+        number: 7,
+        title: "The charge on entering the land",
+        verses: 26,
+        run: ch07::run,
     },
 ];
