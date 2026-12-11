@@ -6,6 +6,7 @@ mod ch02;
 mod ch03;
 mod ch04;
 mod ch05;
+mod ch06;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -43,5 +44,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Deborah and Barak sing",
         verses: 31,
         run: ch05::run,
+    },
+    Chapter {
+        book: "Judges",
+        number: 6,
+        title: "Gideon is called and named Jerubbaal",
+        verses: 40,
+        run: ch06::run,
     },
 ];
