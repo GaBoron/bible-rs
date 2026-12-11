@@ -4,6 +4,7 @@ mod ch01;
 mod ch02;
 mod ch03;
 mod ch04;
+mod ch05;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -34,5 +35,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Peter and John before the rulers",
         verses: 37,
         run: ch04::run,
+    },
+    Chapter {
+        book: "Acts",
+        number: 5,
+        title: "Ananias and Sapphira and the apostles' hearing",
+        verses: 42,
+        run: ch05::run,
     },
 ];
