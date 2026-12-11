@@ -8,6 +8,7 @@ mod ch05;
 mod ch06;
 mod ch07;
 mod ch08;
+mod ch09;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -66,5 +67,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Philip and the Ethiopian traveler",
         verses: 40,
         run: ch08::run,
+    },
+    Chapter {
+        book: "Acts",
+        number: 9,
+        title: "Saul on the way to Damascus",
+        verses: 43,
+        run: ch09::run,
     },
 ];
