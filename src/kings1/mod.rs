@@ -15,6 +15,7 @@ mod ch11;
 mod ch12;
 mod ch13;
 mod ch14;
+mod ch15;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -115,5 +116,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The houses of Jeroboam and Rehoboam pass to their sons",
         verses: 31,
         run: ch14::run,
+    },
+    Chapter {
+        book: "1 Kings",
+        number: 15,
+        title: "Judah and Israel follow separate successors",
+        verses: 34,
+        run: ch15::run,
     },
 ];
