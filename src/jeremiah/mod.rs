@@ -18,6 +18,7 @@ mod ch14;
 mod ch15;
 mod ch16;
 mod ch17;
+mod ch18;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -139,5 +140,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "“The sin of Judah is written with a pen of iron…",
         verses: 27,
         run: ch17::run,
+    },
+    Chapter {
+        book: "Jeremiah",
+        number: 18,
+        title: "The word which came to Jeremiah from the LORD, saying",
+        verses: 23,
+        run: ch18::run,
     },
 ];
