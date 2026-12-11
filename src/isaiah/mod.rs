@@ -24,6 +24,7 @@ mod ch20;
 mod ch21;
 mod ch22;
 mod ch23;
+mod ch24;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -187,5 +188,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The burden of Tyre. Howl, you ships of Tarshish! For it…",
         verses: 18,
         run: ch23::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 24,
+        title: "Behold, the LORD makes the earth empty, makes it waste, turns…",
+        verses: 23,
+        run: ch24::run,
     },
 ];
