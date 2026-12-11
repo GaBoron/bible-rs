@@ -23,6 +23,7 @@ mod ch19;
 mod ch20;
 mod ch21;
 mod ch22;
+mod ch23;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -179,5 +180,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Hilkiah finds the book of the law",
         verses: 20,
         run: ch22::run,
+    },
+    Chapter {
+        book: "2 Kings",
+        number: 23,
+        title: "Josiah renews the covenant and Judah passes to new kings",
+        verses: 37,
+        run: ch23::run,
     },
 ];
