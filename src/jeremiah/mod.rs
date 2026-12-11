@@ -3,6 +3,7 @@ use crate::leviticus::trace_verses;
 
 mod ch01;
 mod ch02;
+mod ch03;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -19,5 +20,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The LORD’s word came to me, saying",
         verses: 37,
         run: ch02::run,
+    },
+    Chapter {
+        book: "Jeremiah",
+        number: 3,
+        title: "“They say, ‘If a man puts away his wife, and she…",
+        verses: 25,
+        run: ch03::run,
     },
 ];
