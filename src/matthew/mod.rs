@@ -24,6 +24,7 @@ mod ch21;
 mod ch22;
 mod ch23;
 mod ch24;
+mod ch25;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -194,5 +195,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Jesus went out from the temple, and was going on his…",
         verses: 51,
         run: ch24::run,
+    },
+    Chapter {
+        book: "Matthew",
+        number: 25,
+        title: "“Then the Kingdom of Heaven will be like ten virgins who…",
+        verses: 46,
+        run: ch25::run,
     },
 ];
