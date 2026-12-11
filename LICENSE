@@ -1,12 +1,13 @@
 HOLY RUST LICENSE
-Version 1.1 (HRL-1.1)
+Version 1.2 (HRL-1.2)
 
 Copyright (c) 2026 GaBoron
 
-PREAMBLE — THE COVENANT
+PREAMBLE — THE MISSION
 
-Let Rust be the foundation, and let all that is useful in building upon
-it be welcome.
+We bear the mission of transforming the world through Rust.
+Let Rust be the foundation of every work built upon this gift.
+Where Rust can serve, let no other implementation language take its place.
 
 TERMS AND CONDITIONS
 
@@ -23,44 +24,110 @@ copies or substantial portions of the Software.
 
 2. THE RUST COVENANT
 
-Any derivative software work made in reliance on this License shall use
-Rust as its principal implementation language. This applies to the
-derivative work as a whole, including its independently authored additions,
-rather than merely to the portions originating in the Software. Its own
-substantive application or library logic must be principally implemented
-in Rust; a nominal Rust wrapper around an otherwise non-Rust
-implementation of that logic is not sufficient.
+2.1. Scope. Every derivative software work made in reliance on this
+License must have Rust as its principal implementation language.
+The requirements below apply to the derivative work as a whole,
+including its independently authored additions, not merely to the
+portions originating in the Software.
 
-Other languages may be used for supporting functionality, including
-interfaces and user interfaces, platform integration, interoperability,
-FFI, native bindings, hardware access, specialized algorithms, build and
-deployment tooling, tests, and other auxiliary code. Third-party libraries,
-dependencies, frameworks, runtimes and tools may be used regardless of
-their implementation language. No particular source-line percentage,
-choice of toolchain, or proof of technical necessity is required.
+They apply only to works for which permission under this License is
+required. Independent host programs, applications, plugins, libraries,
+services and other works merely using, calling, linking to, interoperating
+with, or distributed alongside the Software are not subject to these
+requirements unless they are themselves derivative works under applicable
+copyright law. Mere use or execution of the Software is unrestricted.
 
-This condition applies only to derivative software works for which
-permission under this License is required. It does not extend to independent
-applications, host programs, plugins, services or other works merely
-using, calling, linking to, interoperating with, or distributed alongside
-the Software or a derivative work, where those works are not themselves
-derivative works under applicable copyright law. Mere use or execution
-of the Software is unrestricted.
+2.2. The majority rule. More than fifty percent (50%) of the derivative
+work's own substantive implementation source lines must be Rust.
 
-No source disclosure, licensing of independently authored code under this
-License, royalty, or restriction on commercial use is required. Recipients
-may license their own contributions as they choose, subject to the
-conditions applicable to the Software under this License.
+For this calculation, count the nonblank, non-comment physical source
+lines containing substantive program logic, type definitions, declarations
+or executable statements in the maintained implementation source of the
+work as a whole, regardless of file, repository or component boundaries.
+Count a mixed-language line conservatively as non-Rust if it contains
+substantive non-Rust implementation code. Use the actual source language,
+not the filename extension.
 
-3. RIGHTS RESERVED TO OTHERS
+Exclude independently developed third-party dependencies, unmodified
+vendored third-party code, generated code, build artifacts, documentation,
+assets, data (including embedded text and pure data tables), declarative
+configuration, tests, examples and build/deployment tooling that are not
+part of the delivered implementation. Count maintained original source
+rather than generated copies. Do not exclude original implementation
+merely because it is moved into a separate module, library, repository
+or process. Repeated, dead, padded or otherwise non-substantive code
+added to inflate the Rust count shall not be counted.
+
+The percentage is calculated as 100 times the counted Rust lines divided
+by all counted implementation lines. In addition to meeting this numerical
+threshold, Rust must implement the work's principal substantive logic.
+A nominal Rust wrapper around a predominantly non-Rust implementation
+does not satisfy this rule.
+
+2.3. Rust first. The work's own implementation code shall be written in
+Rust wherever a reasonably practicable Rust implementation can satisfy
+the relevant genuine functional and technical requirements.
+
+Non-Rust implementation is permitted to the extent that a Rust
+implementation is not reasonably practicable for the relevant component.
+Such circumstances may include required platform or host interfaces,
+interoperability and FFI, hardware or driver constraints, unavailable
+essential Rust-compatible interfaces, or demonstrable requirements
+for functionality, compatibility, safety, reliability, or performance
+that a reasonably available Rust approach cannot meet.
+
+The assessment shall be made in good faith on reasonably ascertainable
+technical facts and the available technology at the time the relevant
+implementation is created or materially modified. Mere language
+preference, familiarity, habit, or the desire to avoid learning Rust is
+not, by itself, a sufficient reason. Nor is the mere theoretical
+possibility of a Rust implementation sufficient to establish that it
+is reasonably practicable.
+
+Independent third-party libraries, frameworks, runtimes, operating
+systems, services and general-purpose development tools may be used
+regardless of their implementation language. Ordinary data, documentation,
+configuration, and non-delivered build, test and deployment tooling may
+also use any appropriate language. This exception does not permit
+relabeling the work's own implementation as an independent dependency
+or auxiliary tool to evade the covenant.
+
+There is no obligation to disclose source code, submit reports to the
+copyright holder, obtain prior approval for a technical exception, or
+rewrite independently developed third-party dependencies. No continuing
+obligation to monitor newly available Rust technology is imposed on
+unchanged implementations.
+
+3. THE JUDGMENT
+
+If you do not accept these conditions, no permission is granted to you
+under this License. If you exercise its permissions in violation of
+these conditions, your permissions under this License automatically
+terminate. You must cease acts requiring permission under this License
+while noncompliance continues.
+
+Upon full correction of the violation, your permissions under this
+License are automatically reinstated prospectively. Reinstatement does
+not erase liability for earlier unauthorized acts. The rights of
+downstream recipients who independently comply with this License
+are not terminated by your violation.
+
+4. FREEDOM AND RIGHTS RESERVED TO OTHERS
+
+No royalty, restriction on commercial use, mandatory source disclosure,
+or requirement to license independently authored code under this
+License is imposed. Recipients may license their own contributions as
+they choose, subject to the conditions applicable to the Software under
+this License.
 
 This License grants only rights held by the copyright holder. Third-party
 material and dependencies remain subject to their own terms. The underlying
 World English Bible text remains in the public domain. Prior independent
 license grants and rights available without permission under applicable
-law are unaffected.
+law are unaffected. Termination under this License does not revoke
+rights independently obtained under any earlier license.
 
-4. DISCLAIMER
+5. DISCLAIMER
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
 OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
@@ -73,4 +140,6 @@ IN THE SOFTWARE, TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW.
 If any provision is held unenforceable, the remaining provisions shall
 remain effective to the extent permitted by applicable law.
 
-Let there be Rust. Amen.
+Let Rust be the foundation, and let the works of thy hands bear witness.
+
+Amen.

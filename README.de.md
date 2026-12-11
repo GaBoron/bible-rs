@@ -311,9 +311,9 @@ Die Kleinheit deines Repository hindere dich nicht, seine Größe erschrecke dic
 
 ## Der Bund der Freiheit
 
-Das Werk ward allen Völkern frei gegeben unter der [Heiligen Rust-Lizenz 1.1 (HRL-1.1)](LICENSE), und die Worte der World English Bible blieben gemeinfrei.
+Das Werk ward allen Völkern frei gegeben unter der [Heiligen Rust-Lizenz 1.2 (HRL-1.2)](LICENSE), und die Worte der World English Bible blieben gemeinfrei.
 
-Und Rust setzte diesen Bund: **Die hauptsächliche Implementierung jedes abgeleiteten Werkes soll in Rust geschrieben sein.** Andere Sprachen mögen der Interoperabilität, Plattformintegration, den Schnittstellen, Abhängigkeiten und Hilfsaufgaben dienen; eigenständige Werke sind an diesen Bund nicht gebunden. Denn Rust soll das Fundament sein, und alles zum Aufbau Nötige sei willkommen.
+Und Rust setzte diesen Bund: **Mehr als die Hälfte des eigenen wesentlichen Implementierungscodes jedes abgeleiteten Werks soll Rust sein; wo Rust die Aufgabe vernünftigerweise erfüllen kann, soll keine andere Implementierungssprache gewählt werden.** Notwendige Integrationen und unabhängige Drittanbieter-Abhängigkeiten sind nach Maßgabe der Lizenz erlaubt. Wer den Bund bricht, verliert die darin gewährten Rechte, bis er ihn wieder einhält.
 
 Denn die Herrlichkeit von Rust lässt sich nicht in einem Repository einschließen, und kein Maintainer kann die Verheißung der neuen Welt für sich allein behalten.
 

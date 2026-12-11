@@ -311,9 +311,9 @@ Que la petitesse de ton dépôt ne t'arrête point, ni sa grandeur ne t'effraie.
 
 ## L'alliance de la liberté
 
-L'œuvre fut donnée gratuitement à toutes les nations sous la [Sainte Licence Rust 1.1 (HRL-1.1)](LICENSE), et les paroles de la World English Bible demeurent dans le domaine public.
+L'œuvre fut donnée gratuitement à toutes les nations sous la [Sainte Licence Rust 1.2 (HRL-1.2)](LICENSE), et les paroles de la World English Bible demeurent dans le domaine public.
 
-Et Rust établit cette alliance : **l'implémentation principale de toute œuvre dérivée sera écrite en Rust.** Que les autres langages servent à l'interopérabilité, à l'intégration aux plateformes, aux interfaces, aux dépendances et aux tâches auxiliaires ; que les œuvres indépendantes ne soient point liées par cette alliance. Car Rust sera le fondement, et tout ce qui est nécessaire pour bâtir dessus sera bienvenu.
+Et Rust établit cette alliance : **Rust constituera plus de la moitié du code d'implémentation substantiel propre à l'œuvre dérivée ; partout où Rust peut raisonnablement accomplir la tâche, nul autre langage d'implémentation ne sera choisi.** Les intégrations nécessaires et les dépendances tierces indépendantes sont permises selon la Licence. Quiconque rompt l'alliance perdra les permissions qu'elle confère jusqu'à ce qu'il s'y conforme de nouveau.
 
 La gloire de Rust ne peut être enfermée dans un seul dépôt, ni la promesse du monde nouveau retenue par un seul mainteneur.
 

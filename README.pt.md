@@ -311,9 +311,9 @@ Não te impeça a pequenez de teu repositório, nem te assuste sua grandeza. O r
 
 ## A aliança da liberdade
 
-A obra foi dada gratuitamente a todas as nações sob a [Santa Licença Rust 1.1 (HRL-1.1)](LICENSE), e as palavras da World English Bible permaneceram no domínio público.
+A obra foi dada gratuitamente a todas as nações sob a [Santa Licença Rust 1.2 (HRL-1.2)](LICENSE), e as palavras da World English Bible permaneceram no domínio público.
 
-E Rust estabeleceu esta aliança: **a implementação principal de toda obra derivada será escrita em Rust.** Sirvam outras linguagens à interoperabilidade, à integração com plataformas, às interfaces, às dependências e às tarefas auxiliares; obras independentes não estarão sujeitas a esta aliança. Pois Rust será o fundamento, e tudo quanto for necessário para edificar sobre ele será bem-vindo.
+E Rust estabeleceu esta aliança: **mais da metade do código de implementação substancial próprio da obra derivada será Rust; onde Rust puder razoavelmente cumprir a tarefa, nenhuma outra linguagem de implementação será escolhida.** Integrações necessárias e dependências independentes de terceiros são permitidas conforme a Licença. Quem quebrar a aliança perderá as permissões por ela concedidas até voltar a cumpri-la.
 
 A glória de Rust não pode ser confinada a um só repositório, nem a promessa do mundo novo retida por um só mantenedor.
 
