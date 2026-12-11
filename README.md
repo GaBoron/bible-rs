@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 862 | 72.50% |
-| Old Testament (39 books) | 929 | 862 | 92.79% |
+| **The entire Bible (66 books)** | 1,189 | 863 | 72.58% |
+| Old Testament (39 books) | 929 | 863 | 92.90% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Daniel 12. Daniel's dated visions stay in their own frame, not a change to the restored city.
+The chronicle has reached Hosea 1.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -65,13 +65,13 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Lamentations](src/lamentations/)** | 5 | 5 | 100.00% |
 | **[Ezekiel](src/ezekiel/)** | 48 | 48 | 100.00% |
 | **[Daniel](src/daniel/)** | 12 | 12 | 100.00% |
+| **[Hosea](src/hosea/)** | 14 | 1 | 7.14% |
 
 <details>
-<summary>The remaining 12 books of the Old Testament</summary>
+<summary>The remaining 11 books of the Old Testament</summary>
 
 | Book | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| Hosea | 14 | 0 | 0.00% |
 | Joel | 3 | 0 | 0.00% |
 | Amos | 9 | 0 | 0.00% |
 | Obadiah | 1 | 0 | 0.00% |
