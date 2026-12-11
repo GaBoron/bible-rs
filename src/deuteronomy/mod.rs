@@ -28,6 +28,7 @@ mod ch24;
 mod ch25;
 mod ch26;
 mod ch27;
+mod ch28;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -219,5 +220,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Gerizim and Ebal await the crossing",
         verses: 26,
         run: ch27::run,
+    },
+    Chapter {
+        book: "Deuteronomy",
+        number: 28,
+        title: "Blessings and curses are declared, not yet fulfilled",
+        verses: 68,
+        run: ch28::run,
     },
 ];
