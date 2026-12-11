@@ -29,6 +29,7 @@ mod ch25;
 mod ch26;
 mod ch27;
 mod ch28;
+mod ch29;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -227,5 +228,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Morning and evening offerings anchor the calendar",
         verses: 31,
         run: ch28::run,
+    },
+    Chapter {
+        book: "Numbers",
+        number: 29,
+        title: "The seventh month's additional offerings do not advance time",
+        verses: 40,
+        run: ch29::run,
     },
 ];
