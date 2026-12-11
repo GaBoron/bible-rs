@@ -12,6 +12,7 @@ mod ch08;
 mod ch09;
 mod ch10;
 mod ch11;
+mod ch12;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -91,5 +92,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Solomon turns away and hears of the coming division",
         verses: 43,
         run: ch11::run,
+    },
+    Chapter {
+        book: "1 Kings",
+        number: 12,
+        title: "Rehoboam refuses the elders and Israel divides",
+        verses: 33,
+        run: ch12::run,
     },
 ];
