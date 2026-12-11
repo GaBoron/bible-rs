@@ -22,6 +22,7 @@ mod ch107;
 mod ch108;
 mod ch109;
 mod ch11;
+mod ch110;
 mod ch12;
 mod ch13;
 mod ch14;
@@ -874,5 +875,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "For the Chief Musician. A Psalm by David.",
         verses: 31,
         run: ch109::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 110,
+        title: "A Psalm by David.",
+        verses: 7,
+        run: ch110::run,
     },
 ];
