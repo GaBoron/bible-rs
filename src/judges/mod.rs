@@ -3,6 +3,7 @@ use crate::leviticus::trace_verses;
 
 mod ch01;
 mod ch02;
+mod ch03;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -19,5 +20,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The generation after Joshua and the cycle of judges",
         verses: 23,
         run: ch02::run,
+    },
+    Chapter {
+        book: "Judges",
+        number: 3,
+        title: "Othniel, Ehud, and Shamgar",
+        verses: 31,
+        run: ch03::run,
     },
 ];
