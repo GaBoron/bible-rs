@@ -53,6 +53,7 @@ mod ch49;
 mod ch50;
 mod ch51;
 mod ch52;
+mod ch53;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -418,5 +419,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "For the Chief Musician. A contemplation by David, when Doeg the Edomite came and told Saul, “David has come to Ahimelech’s house.”",
         verses: 9,
         run: ch52::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 53,
+        title: "For the Chief Musician. To the tune of “Mahalath.” A contemplation by David.",
+        verses: 6,
+        run: ch53::run,
     },
 ];
