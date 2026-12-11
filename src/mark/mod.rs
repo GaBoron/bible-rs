@@ -8,6 +8,7 @@ mod ch05;
 mod ch06;
 mod ch07;
 mod ch08;
+mod ch09;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -66,5 +67,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The feeding of the four thousand and Peter's confession",
         verses: 38,
         run: ch08::run,
+    },
+    Chapter {
+        book: "Mark",
+        number: 9,
+        title: "The transfiguration and the disciples' dispute",
+        verses: 50,
+        run: ch09::run,
     },
 ];
