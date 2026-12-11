@@ -1,0 +1,18 @@
+use crate::{Trace, World};
+
+pub fn run(_: &mut World, t: &mut Trace) {
+    // This passage describes or recounts events without modifying the current ledger.
+    super::trace_verses(VERSES, t, |_| {});
+}
+
+// World English Bible (engwebp), public domain.
+const VERSES: &[&str] = &[
+    "Out of the depths I have cried to you, LORD.",
+    "Lord, hear my voice. Let your ears be attentive to the voice of my petitions.",
+    "If you, LORD, kept a record of sins, Lord, who could stand?",
+    "But there is forgiveness with you, therefore you are feared.",
+    "I wait for the LORD. My soul waits. I hope in his word.",
+    "My soul longs for the Lord more than watchmen long for the morning, more than watchmen for the morning.",
+    "Israel, hope in the LORD, for there is loving kindness with the LORD. Abundant redemption is with him.",
+    "He will redeem Israel from all their sins.",
+];
