@@ -16,6 +16,7 @@ mod ch12;
 mod ch13;
 mod ch14;
 mod ch15;
+mod ch16;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -123,5 +124,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Judah and the springs of Achsah",
         verses: 63,
         run: ch15::run,
+    },
+    Chapter {
+        book: "Joshua",
+        number: 16,
+        title: "Ephraim receives its lot",
+        verses: 10,
+        run: ch16::run,
     },
 ];

@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 202 | 16.99% |
-| Old Testament (39 books) | 929 | 202 | 21.74% |
+| **The entire Bible (66 books)** | 1,189 | 203 | 17.07% |
+| Old Testament (39 books) | 929 | 203 | 21.85% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Joshua 15.
+The chronicle has reached Joshua 16.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -43,7 +43,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Leviticus](src/leviticus/)** | 27 | 27 | 100.00% |
 | **[Numbers](src/numbers/)** | 36 | 36 | 100.00% |
 | **[Deuteronomy](src/deuteronomy/)** | 34 | 34 | 100.00% |
-| **[Joshua](src/joshua/)** | 24 | 15 | 62.50% |
+| **[Joshua](src/joshua/)** | 24 | 16 | 66.67% |
 
 <details>
 <summary>The remaining 33 books of the Old Testament</summary>
