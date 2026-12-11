@@ -45,6 +45,7 @@ pub enum Clothing {
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct Person {
     pub name: &'static str,
+    pub aliases: BTreeSet<&'static str>,
     pub life: Life,
     pub place: Option<Place>,
     /// Explicit observations, not a synchronized calendar for the whole cast.
@@ -64,6 +65,7 @@ impl Person {
     fn new(name: &'static str) -> Self {
         Self {
             name,
+            aliases: BTreeSet::new(),
             life: Life::Unstated,
             place: None,
             ages: BTreeMap::new(),
@@ -438,6 +440,9 @@ pub struct World {
     pub sarah_in_gerar: Option<crate::abraham::GerarHandover>,
     pub hagar_wilderness_provision: Option<crate::abraham::WildernessProvision>,
     pub beersheba_well_witness: Option<crate::abraham::WellWitness>,
+    pub moriah_outcome: Option<crate::abraham::MoriahOutcome>,
+    pub marriage_embassy: Option<crate::abraham::MarriageEmbassy>,
+    pub isaac_birthright_transfer: Option<crate::abraham::BirthrightTransfer>,
     pub sarai_in_egypt: Option<crate::abraham::EgyptEpisode>,
     pub lot_residence: Option<crate::abraham::LotResidence>,
     pub lot_rescue: Option<crate::abraham::LotRescue>,
@@ -556,7 +561,12 @@ impl World {
     }
 
     pub fn rename(&mut self, id: Id, name: &'static str) {
-        self.person_mut(id).name = name;
+        let person = self.person_mut(id);
+        if person.name != name {
+            person.aliases.insert(person.name);
+            person.aliases.remove(name);
+            person.name = name;
+        }
     }
 
     pub fn possessions(&mut self, id: Id, assets: &[&'static str]) {

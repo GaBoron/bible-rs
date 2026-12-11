@@ -1,3 +1,4 @@
+use bible_core::abraham::BirthrightTransfer;
 use crate::world::{ABRAHAM, SARAH};
 use crate::{Trace, World};
 
@@ -152,6 +153,7 @@ pub fn run(w: &mut World, t: &mut Trace) {
         "Jacob cooks stew, and Esau returns from the field famished.",
     );
     // Edom is an additional name for the same person, not a new entry.
+    w.person_mut("Esau").aliases.insert("Edom");
     t.note(
         30,
         "Esau asks for the red stew, an episode that gives him the name Edom.",
@@ -163,6 +165,9 @@ pub fn run(w: &mut World, t: &mut Trace) {
     );
     if w.isaac_birthright_holder == Some("Esau") {
         w.isaac_birthright_holder = Some("Jacob");
+        w.isaac_birthright_transfer = Some(BirthrightTransfer {
+            from: "Esau", to: "Jacob", received_food: ["bread", "lentil stew"],
+        });
         t.note(
             33,
             "Esau swears the oath and sells his birthright to Jacob.",

@@ -54,6 +54,7 @@ pub enum ReferenceSource {
 pub enum ReferenceRelation {
     Quotation,
     ArgumentFromHistory,
+    RelatedAccountWithDifferentDetails,
     /// The receiving narrator says that the language is fulfilled here.
     /// This does not repurpose the earlier text into a historical state update.
     NarratorCallsFulfillment,

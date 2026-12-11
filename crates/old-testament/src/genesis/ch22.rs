@@ -1,3 +1,4 @@
+use bible_core::abraham::MoriahOutcome;
 use crate::world::ABRAHAM;
 use crate::{Structure, Trace, World};
 
@@ -56,6 +57,9 @@ pub fn run(world: &mut World, t: &mut Trace) {
     let spared = offering.spare();
     t.note(12,format!("The angel stops him: he must not harm {spared}. Now God knows Abraham fears him and has not withheld his son."));
     offering.substitute();
+    world.moriah_outcome = Some(MoriahOutcome {
+        person_spared: isaac, place: "Moriah", substitute: "ram",
+    });
     t.note(
         13,
         "Abraham finds a ram caught in a thicket and offers it in place of his son.",

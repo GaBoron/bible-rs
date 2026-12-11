@@ -149,3 +149,50 @@ fn gerar_is_not_egypt_and_the_well_lambs_are_testimony_not_a_price() {
         recovered.beersheba_well_witness
     );
 }
+
+#[test]
+fn altar_substitution_consent_and_birthright_are_distinct_completed_events() {
+    use bible_rs::Life;
+    assert!(at(21).moriah_outcome.is_none());
+    let spared = at(22);
+    assert_eq!(spared.moriah_outcome.unwrap().substitute, "ram");
+    assert_eq!(spared.person("Isaac").unwrap().life, Life::Alive);
+    let story = at(25);
+    let embassy = story.marriage_embassy.as_ref().unwrap();
+    assert_eq!((embassy.caravan_camels, embassy.watered_camels), (10, 10));
+    assert_eq!(embassy.selected, "Rebekah");
+    assert!(embassy.personally_consented);
+    assert_eq!(story.isaac_birthright_transfer.unwrap().from, "Esau");
+    assert_eq!(story.isaac_birthright_holder, Some("Jacob"));
+    assert_eq!(story.primary_blessing_recipient, None);
+    assert!(story.person("Esau").unwrap().aliases.contains("Edom"));
+    assert!(story.person("Sarai").unwrap().aliases.contains("Sarai"));
+    let bin = env!("CARGO_BIN_EXE_bible-rs");
+    let lookup = std::process::Command::new(bin)
+        .args(["--person", "Genesis", "25", "Edom"])
+        .output()
+        .unwrap();
+    assert!(lookup.status.success());
+    assert!(
+        String::from_utf8(lookup.stdout)
+            .unwrap()
+            .starts_with("Esau:")
+    );
+}
+
+#[test]
+fn stephens_burial_recollection_does_not_overwrite_the_existing_deed() {
+    let mut replay = Replay::default();
+    replay.seek("Acts", 6).unwrap();
+    let before = replay.world().burial_deeds.clone();
+    let trace = replay.seek("Acts", 7).unwrap();
+    assert_eq!(replay.world().burial_deeds, before);
+    assert_eq!(
+        trace
+            .references()
+            .iter()
+            .filter(|link| link.relation == ReferenceRelation::RelatedAccountWithDifferentDetails)
+            .count(),
+        2
+    );
+}

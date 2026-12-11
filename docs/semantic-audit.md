@@ -6,7 +6,7 @@ it does not by itself verify the event, rule, or literary structure it presents.
 
 ## Verified slices
 See the [Genesis chapter audit](audit/genesis.md) for the scope and limits of the
-review through Genesis 21.
+review through Genesis 25.
 
 | Slice | Evidence and behavior | Still open |
 | --- | --- | --- |
@@ -42,7 +42,7 @@ cargo run --locked -- --world Genesis 2
 
 The event query lists the first applied citation and all witnesses **through
 the requested chapter**. The person query returns all exact, case-insensitive
-matches by canonical ID or current display name and does not guess when two
+matches by canonical ID, alias or current display name and does not guess when two
 people share a name. Passage boundaries, when present, are presentation
 metadata; the domain models and event records carry executable semantics.
 

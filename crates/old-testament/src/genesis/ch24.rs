@@ -1,3 +1,4 @@
+use bible_core::abraham::MarriageEmbassy;
 use crate::world::SARAH;
 use crate::{Life, Trace, World};
 
@@ -211,6 +212,10 @@ pub fn run(w: &mut World, t: &mut Trace) {
         "The servant asks them not to delay a journey the LORD has prospered.",
     );
     t.note(57, "They decide to ask Rebekah herself.");
+    w.marriage_embassy = Some(MarriageEmbassy {
+        envoy: ENVOY, caravan_camels: embassy.camels, watered_camels: embassy.watered_camels,
+        selected, personally_consented: true,
+    });
     t.note(
         58,
         "Asked whether she will go with the servant, Rebekah says she will.",

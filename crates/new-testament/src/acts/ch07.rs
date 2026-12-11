@@ -1,4 +1,5 @@
 use crate::{Trace, World};
+use bible_core::references::{ReferenceRelation, ReferenceSource, ScriptureLink, ScriptureRange, SourceContext};
 
 pub fn run(w: &mut World, t: &mut Trace) {
     crate::literary::trace_passages(PASSAGES, t, |v| match v {
@@ -8,6 +9,25 @@ pub fn run(w: &mut World, t: &mut Trace) {
         }
         _ => {}
     });
+    // Stephen’s recollection gives Abraham and Shechem in the same sentence.
+    // Neither the deed at Machpelah nor Jacob’s purchase should be rewritten by it.
+    t.cite(&[
+        ScriptureLink {
+            receiver: ScriptureRange::new("Acts", 7, 6, 7),
+            source: ReferenceSource::Matched { passage: ScriptureRange::new("Genesis", 15, 13, 14), context: SourceContext::Promise },
+            relation: ReferenceRelation::Quotation,
+        },
+        ScriptureLink {
+            receiver: ScriptureRange::new("Acts", 7, 16, 16),
+            source: ReferenceSource::Matched { passage: ScriptureRange::new("Genesis", 23, 16, 20), context: SourceContext::NarratedEvent },
+            relation: ReferenceRelation::RelatedAccountWithDifferentDetails,
+        },
+        ScriptureLink {
+            receiver: ScriptureRange::new("Acts", 7, 16, 16),
+            source: ReferenceSource::Matched { passage: ScriptureRange::new("Joshua", 24, 32, 32), context: SourceContext::NarratedEvent },
+            relation: ReferenceRelation::RelatedAccountWithDifferentDetails,
+        },
+    ]);
 }
 
 use crate::literary::{Passage, PassageKind};

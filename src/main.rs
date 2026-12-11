@@ -18,7 +18,13 @@ fn at_chapter(book: &str, number: &str, query: impl FnOnce(Chapter) -> ExitCode)
 fn person(world: &World, name: &str) -> ExitCode {
     let mut found = false;
     for (id, person) in world.people() {
-        if id.eq_ignore_ascii_case(name) || person.name.eq_ignore_ascii_case(name) {
+        if id.eq_ignore_ascii_case(name)
+            || person.name.eq_ignore_ascii_case(name)
+            || person
+                .aliases
+                .iter()
+                .any(|alias| alias.eq_ignore_ascii_case(name))
+        {
             found = true;
             println!("{id}: {person:#?}");
         }

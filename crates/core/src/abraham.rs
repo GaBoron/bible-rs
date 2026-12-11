@@ -153,3 +153,26 @@ pub struct WellWitness {
     /// The lambs are evidence of the claimant digging the well, not a price.
     pub designated_as_testimony: bool,
 }
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub struct MoriahOutcome {
+    pub person_spared: Id,
+    pub place: Place,
+    pub substitute: &'static str,
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub struct MarriageEmbassy {
+    pub envoy: Id,
+    pub caravan_camels: u8,
+    pub watered_camels: u8,
+    pub selected: Id,
+    pub personally_consented: bool,
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub struct BirthrightTransfer {
+    pub from: Id,
+    pub to: Id,
+    pub received_food: [&'static str; 2],
+}
