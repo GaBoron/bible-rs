@@ -58,6 +58,7 @@ mod ch54;
 mod ch55;
 mod ch56;
 mod ch57;
+mod ch58;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -459,5 +460,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The righteous perish, and no one lays it to heart. Merciful…",
         verses: 21,
         run: ch57::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 58,
+        title: "“Cry aloud! Don’t spare! Lift up your voice like a trumpet!…",
+        verses: 14,
+        run: ch58::run,
     },
 ];
