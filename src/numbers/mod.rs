@@ -5,6 +5,7 @@ mod ch01;
 mod ch02;
 mod ch03;
 mod ch04;
+mod ch05;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -35,5 +36,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The clans divide the work of carrying the sanctuary",
         verses: 49,
         run: ch04::run,
+    },
+    Chapter {
+        book: "Numbers",
+        number: 5,
+        title: "Camp separation and restitution without a relative",
+        verses: 31,
+        run: ch05::run,
     },
 ];
