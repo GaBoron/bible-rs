@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 337 | 28.34% |
-| Old Testament (39 books) | 929 | 337 | 36.28% |
+| **The entire Bible (66 books)** | 1,189 | 338 | 28.43% |
+| Old Testament (39 books) | 929 | 338 | 36.38% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached 2 Kings 24.
+The chronicle has reached 2 Kings 25. Samaria has fallen, Jerusalem's temple has burned, and Jehoiachin has a seat at the Babylonian table, not the throne in Jerusalem.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -49,7 +49,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[1 Samuel](src/samuel1/)** | 31 | 31 | 100.00% |
 | **[2 Samuel](src/samuel2/)** | 24 | 24 | 100.00% |
 | **[1 Kings](src/kings1/)** | 22 | 22 | 100.00% |
-| **[2 Kings](src/kings2/)** | 25 | 24 | 96.00% |
+| **[2 Kings](src/kings2/)** | 25 | 25 | 100.00% |
 
 <details>
 <summary>The remaining 27 books of the Old Testament</summary>
@@ -138,6 +138,7 @@ cargo run -- "Ruth" 4
 cargo run -- "1 Samuel" 31
 cargo run -- "2 Samuel" 24
 cargo run -- "1 Kings" 22
+cargo run -- "2 Kings" 25
 cargo test --locked
 ~~~
 

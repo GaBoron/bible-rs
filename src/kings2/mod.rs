@@ -25,6 +25,7 @@ mod ch21;
 mod ch22;
 mod ch23;
 mod ch24;
+mod ch25;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -195,5 +196,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Babylon deports Jehoiachin and sets Zedekiah on the throne",
         verses: 20,
         run: ch24::run,
+    },
+    Chapter {
+        book: "2 Kings",
+        number: 25,
+        title: "Jerusalem burns and Jehoiachin is released in exile",
+        verses: 30,
+        run: ch25::run,
     },
 ];
