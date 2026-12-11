@@ -35,6 +35,7 @@ mod ch31;
 mod ch32;
 mod ch33;
 mod ch34;
+mod ch35;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -275,5 +276,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The borders and future allotment officers are named",
         verses: 29,
         run: ch34::run,
+    },
+    Chapter {
+        book: "Numbers",
+        number: 35,
+        title: "Refuge cities and a term governed by the high priest",
+        verses: 34,
+        run: ch35::run,
     },
 ];
