@@ -88,6 +88,7 @@ mod ch84;
 mod ch85;
 mod ch86;
 mod ch87;
+mod ch88;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -698,5 +699,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "A Psalm by the sons of Korah; a Song.",
         verses: 7,
         run: ch87::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 88,
+        title: "A Song. A Psalm by the sons of Korah. For the Chief Musician. To the tune of “The Suffering of Affliction.” A contemplation by Heman, the Ezrahite.",
+        verses: 18,
+        run: ch88::run,
     },
 ];
