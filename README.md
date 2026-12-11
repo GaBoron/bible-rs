@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 1132 | 95.21% |
+| **The entire Bible (66 books)** | 1,189 | 1133 | 95.29% |
 | Old Testament (39 books) | 929 | 929 | 100.00% |
-| New Testament (27 books) | 260 | 203 | 78.08% |
+| New Testament (27 books) | 260 | 204 | 78.46% |
 
-The chronicle has reached Titus 3. The letter preserves its claims, counsel, and greetings without executing them as later events.
+The chronicle has reached Philemon 1. Paul offers to answer for a possible debt; the letter does not narrate an actual settlement.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -94,13 +94,13 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[1 Timothy](src/timothy1/)** | 6 | 6 | 100.00% |
 | **[2 Timothy](src/timothy2/)** | 4 | 4 | 100.00% |
 | **[Titus](src/titus/)** | 3 | 3 | 100.00% |
+| **[Philemon](src/philemon/)** | 1 | 1 | 100.00% |
 
 <details>
-<summary>The remaining 10 books of the New Testament</summary>
+<summary>The remaining 9 books of the New Testament</summary>
 
 | Book | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| Philemon | 1 | 0 | 0.00% |
 | Hebrews | 13 | 0 | 0.00% |
 | James | 5 | 0 | 0.00% |
 | 1 Peter | 5 | 0 | 0.00% |
@@ -175,6 +175,7 @@ cargo run -- "2 Thessalonians" 3
 cargo run -- "1 Timothy" 6
 cargo run -- "2 Timothy" 4
 cargo run -- "Titus" 3
+cargo run -- "Philemon" 1
 cargo test --locked
 ~~~
 
