@@ -9,6 +9,7 @@ mod ch06;
 mod ch07;
 mod ch08;
 mod ch09;
+mod ch10;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -74,5 +75,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "He entered into a boat and crossed over, and came into…",
         verses: 38,
         run: ch09::run,
+    },
+    Chapter {
+        book: "Matthew",
+        number: 10,
+        title: "The twelve are named and sent",
+        verses: 42,
+        run: ch10::run,
     },
 ];
