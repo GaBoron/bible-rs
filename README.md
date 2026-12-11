@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 679 | 57.11% |
-| Old Testament (39 books) | 929 | 679 | 73.09% |
+| **The entire Bible (66 books)** | 1,189 | 680 | 57.19% |
+| Old Testament (39 books) | 929 | 680 | 73.20% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Song of Solomon 8. Beloved, Lover, and Friends retain their voices without inventing historical identities.
+The chronicle has reached Isaiah 1.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -60,13 +60,13 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Proverbs](src/proverbs/)** | 31 | 31 | 100.00% |
 | **[Ecclesiastes](src/ecclesiastes/)** | 12 | 12 | 100.00% |
 | **[Song of Solomon](src/song/)** | 8 | 8 | 100.00% |
+| **[Isaiah](src/isaiah/)** | 66 | 1 | 1.52% |
 
 <details>
-<summary>The remaining 17 books of the Old Testament</summary>
+<summary>The remaining 16 books of the Old Testament</summary>
 
 | Book | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| Isaiah | 66 | 0 | 0.00% |
 | Jeremiah | 52 | 0 | 0.00% |
 | Lamentations | 5 | 0 | 0.00% |
 | Ezekiel | 48 | 0 | 0.00% |

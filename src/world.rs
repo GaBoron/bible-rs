@@ -367,6 +367,7 @@ pub struct World {
     pub nehemiah: crate::nehemiah_state::NehemiahState,
     pub esther: crate::esther_state::EstherState,
     pub job: crate::job_state::JobState,
+    pub isaiah: crate::isaiah_state::IsaiahState,
     pub eden: Eden,
     pub ark: Ark,
     pub covenants: Covenants,
