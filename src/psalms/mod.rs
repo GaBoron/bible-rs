@@ -52,6 +52,7 @@ mod ch134;
 mod ch135;
 mod ch136;
 mod ch137;
+mod ch138;
 mod ch14;
 mod ch15;
 mod ch16;
@@ -1098,5 +1099,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "By the rivers of Babylon, there we sat down. Yes…",
         verses: 9,
         run: ch137::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 138,
+        title: "By David.",
+        verses: 8,
+        run: ch138::run,
     },
 ];
