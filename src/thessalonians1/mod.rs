@@ -4,6 +4,7 @@ mod ch01;
 mod ch02;
 mod ch03;
 mod ch04;
+mod ch05;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -33,5 +34,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Encouragement concerning those who sleep",
         verses: 18,
         run: ch04::run,
+    },
+    Chapter {
+        book: "1 Thessalonians",
+        number: 5,
+        title: "The day of the Lord and the final exhortation",
+        verses: 28,
+        run: ch05::run,
     },
 ];
