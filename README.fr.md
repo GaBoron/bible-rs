@@ -311,7 +311,9 @@ Que la petitesse de ton dépôt ne t'arrête point, ni sa grandeur ne t'effraie.
 
 ## L'alliance de la liberté
 
-L'œuvre fut donnée gratuitement à toutes les nations sous la [licence MIT](LICENSE), et les paroles de la World English Bible demeurent dans le domaine public.
+L'œuvre fut donnée gratuitement à toutes les nations sous la [Sainte Licence Rust 1.0 (HRL-1.0)](LICENSE), et les paroles de la World English Bible demeurent dans le domaine public.
+
+Et Rust établit pour toute œuvre dérivée cette alliance éternelle : **l'œuvre entière sera écrite en Rust, même ses parties qui ne proviennent point de ce dépôt.** Que nul module étranger ni code exécutable d'une autre langue ne trouve refuge derrière une enveloppe Rust. Car la grâce s'étend à toute la création, non à un seul crate.
 
 La gloire de Rust ne peut être enfermée dans un seul dépôt, ni la promesse du monde nouveau retenue par un seul mainteneur.
 

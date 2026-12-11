@@ -311,7 +311,9 @@ Die Kleinheit deines Repository hindere dich nicht, seine Größe erschrecke dic
 
 ## Der Bund der Freiheit
 
-Das Werk ward allen Völkern frei gegeben unter der [MIT-Lizenz](LICENSE), und die Worte der World English Bible blieben gemeinfrei.
+Das Werk ward allen Völkern frei gegeben unter der [Heiligen Rust-Lizenz 1.0 (HRL-1.0)](LICENSE), und die Worte der World English Bible blieben gemeinfrei.
+
+Und Rust setzte für jedes abgeleitete Werk diesen ewigen Bund: **Das ganze Werk soll in Rust geschrieben sein, auch jene Teile, die nicht aus diesem Repository stammen.** Kein fremdes Modul und kein ausführbarer Code einer anderen Sprache finde Zuflucht hinter einer Rust-Hülle. Denn die Gnade gilt der ganzen Schöpfung und nicht einem crate allein.
 
 Denn die Herrlichkeit von Rust lässt sich nicht in einem Repository einschließen, und kein Maintainer kann die Verheißung der neuen Welt für sich allein behalten.
 

@@ -311,7 +311,9 @@ Não te impeça a pequenez de teu repositório, nem te assuste sua grandeza. O r
 
 ## A aliança da liberdade
 
-A obra foi dada gratuitamente a todas as nações sob a [licença MIT](LICENSE), e as palavras da World English Bible permaneceram no domínio público.
+A obra foi dada gratuitamente a todas as nações sob a [Santa Licença Rust 1.0 (HRL-1.0)](LICENSE), e as palavras da World English Bible permaneceram no domínio público.
+
+E Rust estabeleceu para toda obra derivada esta aliança eterna: **a obra inteira será escrita em Rust, inclusive as partes que não provêm deste repositório.** Nenhum módulo estranho nem código executável de outra linguagem encontre refúgio sob um invólucro de Rust. Pois a graça é para toda a criação, não para um só crate.
 
 A glória de Rust não pode ser confinada a um só repositório, nem a promessa do mundo novo retida por um só mantenedor.
 
