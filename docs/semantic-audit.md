@@ -32,3 +32,18 @@ the requested chapter**. The person query returns all exact, case-insensitive
 matches by canonical ID or current display name and does not guess when two
 people share a name. Passage boundaries, when present, are presentation
 metadata; the domain models and event records carry executable semantics.
+
+### Full-edition source check
+
+With the pinned WEB USFM archive, run
+`python3 tools/audit_web.py /path/to/engwebp_usfm.zip --details`.
+The script checks the exact registry order and verse references, then reports
+which literals differ after removing markup and normalizing whitespace.
+Do not equate a difference with an error: Genesis and Exodus deliberately
+render an adaptation. Use `--strict-text` when validating an exact edition.
+
+The initial audit found all 66 books, 1,189 chapters and 31,103 verse positions.
+There were no numbering or ordering differences. The text comparison found
+2,825 differences: 2,746 in the Genesis/Exodus adaptation and 79 in
+Leviticus/Numbers that still need line-by-line review. This does not certify
+the historical model or the coverage of literary structure.
