@@ -18,6 +18,7 @@ mod ch14;
 mod ch15;
 mod ch16;
 mod ch17;
+mod ch18;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -139,5 +140,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The rival counsels and David's crossing",
         verses: 29,
         run: ch17::run,
+    },
+    Chapter {
+        book: "2 Samuel",
+        number: 18,
+        title: "Absalom dies and David mourns",
+        verses: 33,
+        run: ch18::run,
     },
 ];
