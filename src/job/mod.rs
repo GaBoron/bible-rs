@@ -18,6 +18,7 @@ mod ch14;
 mod ch15;
 mod ch16;
 mod ch17;
+mod ch18;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -139,5 +140,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Job looks for an advocate and for hope",
         verses: 16,
         run: ch17::run,
+    },
+    Chapter {
+        book: "Job",
+        number: 18,
+        title: "Bildad describes the end of the wicked",
+        verses: 21,
+        run: ch18::run,
     },
 ];
