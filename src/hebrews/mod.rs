@@ -10,6 +10,7 @@ mod ch07;
 mod ch08;
 mod ch09;
 mod ch10;
+mod ch11;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -81,5 +82,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "For the law, having a shadow of the good to come…",
         verses: 39,
         run: ch10::run,
+    },
+    Chapter {
+        book: "Hebrews",
+        number: 11,
+        title: "Witnesses of faith",
+        verses: 40,
+        run: ch11::run,
     },
 ];
