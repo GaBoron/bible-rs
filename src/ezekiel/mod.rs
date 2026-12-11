@@ -38,6 +38,7 @@ mod ch34;
 mod ch35;
 mod ch36;
 mod ch37;
+mod ch38;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -299,5 +300,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The dry bones and the sign of the two sticks",
         verses: 28,
         run: ch37::run,
+    },
+    Chapter {
+        book: "Ezekiel",
+        number: 38,
+        title: "The LORD’s word came to me, saying",
+        verses: 23,
+        run: ch38::run,
     },
 ];
