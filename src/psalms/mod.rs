@@ -61,6 +61,7 @@ mod ch57;
 mod ch58;
 mod ch59;
 mod ch60;
+mod ch61;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -482,5 +483,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "For the Chief Musician. To the tune of “The Lily of the Covenant.” A teaching poem by David, when he fought with Aram Naharaim and with Aram Zobah, and Joab returned, and killed twelve thousand of Edom in the Valley of Salt.",
         verses: 12,
         run: ch60::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 61,
+        title: "For the Chief Musician. For a stringed instrument. By David.",
+        verses: 8,
+        run: ch61::run,
     },
 ];
