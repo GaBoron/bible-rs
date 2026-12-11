@@ -14,6 +14,7 @@ mod ch10;
 mod ch11;
 mod ch12;
 mod ch13;
+mod ch14;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -107,5 +108,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Twelve scouts return from Canaan with a divided report",
         verses: 33,
         run: ch13::run,
+    },
+    Chapter {
+        book: "Numbers",
+        number: 14,
+        title: "Rebellion turns forty scouting days into forty years",
+        verses: 45,
+        run: ch14::run,
     },
 ];
