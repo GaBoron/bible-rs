@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 439 | 36.92% |
-| Old Testament (39 books) | 929 | 439 | 47.26% |
+| **The entire Bible (66 books)** | 1,189 | 440 | 37.01% |
+| Old Testament (39 books) | 929 | 440 | 47.36% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Job 3.
+The chronicle has reached Job 4.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -55,7 +55,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Ezra](src/ezra/)** | 10 | 10 | 100.00% |
 | **[Nehemiah](src/nehemiah/)** | 13 | 13 | 100.00% |
 | **[Esther](src/esther/)** | 10 | 10 | 100.00% |
-| **[Job](src/job/)** | 42 | 3 | 7.14% |
+| **[Job](src/job/)** | 42 | 4 | 9.52% |
 
 <details>
 <summary>The remaining 21 books of the Old Testament</summary>
