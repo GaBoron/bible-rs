@@ -55,6 +55,7 @@ mod ch51;
 mod ch52;
 mod ch53;
 mod ch54;
+mod ch55;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -434,5 +435,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "For the Chief Musician. On stringed instruments. A contemplation by David, when the Ziphites came and said to Saul, “Isn’t David hiding himself among us?”",
         verses: 7,
         run: ch54::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 55,
+        title: "For the Chief Musician. On stringed instruments. A contemplation by David.",
+        verses: 23,
+        run: ch55::run,
     },
 ];
