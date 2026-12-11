@@ -17,6 +17,7 @@ mod ch14;
 mod ch15;
 mod ch16;
 mod ch17;
+mod ch18;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -138,5 +139,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "He said to the disciples, “It is impossible that no occasions…",
         verses: 37,
         run: ch17::run,
+    },
+    Chapter {
+        book: "Luke",
+        number: 18,
+        title: "He also spoke a parable to them that they must always…",
+        verses: 43,
+        run: ch18::run,
     },
 ];
