@@ -4,6 +4,7 @@ use crate::leviticus::trace_verses;
 mod ch01;
 mod ch02;
 mod ch03;
+mod ch04;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -27,5 +28,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The silver and barley and the sign of waiting",
         verses: 5,
         run: ch03::run,
+    },
+    Chapter {
+        book: "Hosea",
+        number: 4,
+        title: "Hear the LORD’s word, you children of Israel, for the LORD…",
+        verses: 19,
+        run: ch04::run,
     },
 ];
