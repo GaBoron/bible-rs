@@ -2,12 +2,22 @@ use crate::Chapter;
 use crate::leviticus::trace_verses;
 
 mod ch01;
+mod ch02;
 pub mod state;
 
-pub const CHAPTERS: &[Chapter] = &[Chapter {
-    book: "Judges",
-    number: 1,
-    title: "Judah advances and old grants are remembered",
-    verses: 36,
-    run: ch01::run,
-}];
+pub const CHAPTERS: &[Chapter] = &[
+    Chapter {
+        book: "Judges",
+        number: 1,
+        title: "Judah advances and old grants are remembered",
+        verses: 36,
+        run: ch01::run,
+    },
+    Chapter {
+        book: "Judges",
+        number: 2,
+        title: "The generation after Joshua and the cycle of judges",
+        verses: 23,
+        run: ch02::run,
+    },
+];
