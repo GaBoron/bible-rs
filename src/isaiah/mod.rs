@@ -38,6 +38,7 @@ mod ch34;
 mod ch35;
 mod ch36;
 mod ch37;
+mod ch38;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -299,5 +300,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Hezekiah prays and Assyria departs",
         verses: 38,
         run: ch37::run,
+    },
+    Chapter {
+        book: "Isaiah",
+        number: 38,
+        title: "Hezekiah's sickness and renewed years",
+        verses: 22,
+        run: ch38::run,
     },
 ];
