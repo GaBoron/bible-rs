@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 906 | 76.20% |
-| Old Testament (39 books) | 929 | 906 | 97.52% |
+| **The entire Bible (66 books)** | 1,189 | 907 | 76.28% |
+| Old Testament (39 books) | 929 | 907 | 97.63% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Habakkuk 3. The oracle is preserved as speech, not a claim that its promised events have already happened.
+The chronicle has reached Zephaniah 1.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -73,13 +73,13 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Micah](src/micah/)** | 7 | 7 | 100.00% |
 | **[Nahum](src/nahum/)** | 3 | 3 | 100.00% |
 | **[Habakkuk](src/habakkuk/)** | 3 | 3 | 100.00% |
+| **[Zephaniah](src/zephaniah/)** | 3 | 1 | 33.33% |
 
 <details>
-<summary>The remaining 4 books of the Old Testament</summary>
+<summary>The remaining 3 books of the Old Testament</summary>
 
 | Book | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| Zephaniah | 3 | 0 | 0.00% |
 | Haggai | 2 | 0 | 0.00% |
 | Zechariah | 14 | 0 | 0.00% |
 | Malachi | 4 | 0 | 0.00% |
