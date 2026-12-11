@@ -19,6 +19,7 @@ mod ch16;
 mod ch17;
 mod ch18;
 mod ch19;
+mod ch20;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -154,5 +155,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The visit to Zacchaeus and the entry",
         verses: 48,
         run: ch19::run,
+    },
+    Chapter {
+        book: "Luke",
+        number: 20,
+        title: "On one of those days, as he was teaching the people…",
+        verses: 47,
+        run: ch20::run,
     },
 ];
