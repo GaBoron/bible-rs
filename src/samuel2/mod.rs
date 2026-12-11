@@ -17,6 +17,7 @@ mod ch13;
 mod ch14;
 mod ch15;
 mod ch16;
+mod ch17;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -131,5 +132,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Ziba receives David's first ruling",
         verses: 23,
         run: ch16::run,
+    },
+    Chapter {
+        book: "2 Samuel",
+        number: 17,
+        title: "The rival counsels and David's crossing",
+        verses: 29,
+        run: ch17::run,
     },
 ];
