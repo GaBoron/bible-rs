@@ -30,6 +30,7 @@ mod ch26;
 mod ch27;
 mod ch28;
 mod ch29;
+mod ch30;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -234,5 +235,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "He who is often rebuked and stiffens his neck…",
         verses: 27,
         run: ch29::run,
+    },
+    Chapter {
+        book: "Proverbs",
+        number: 30,
+        title: "The words of Agur",
+        verses: 33,
+        run: ch30::run,
     },
 ];
