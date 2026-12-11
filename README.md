@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 235 | 19.76% |
-| Old Testament (39 books) | 929 | 235 | 25.30% |
+| **The entire Bible (66 books)** | 1,189 | 236 | 19.85% |
+| Old Testament (39 books) | 929 | 236 | 25.40% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Ruth 3.
+The chronicle has reached Ruth 4. The line of Perez reaches David through Ruth's son.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -45,7 +45,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Deuteronomy](src/deuteronomy/)** | 34 | 34 | 100.00% |
 | **[Joshua](src/joshua/)** | 24 | 24 | 100.00% |
 | **[Judges](src/judges/)** | 21 | 21 | 100.00% |
-| **[Ruth](src/ruth/)** | 4 | 3 | 75.00% |
+| **[Ruth](src/ruth/)** | 4 | 4 | 100.00% |
 
 <details>
 <summary>The remaining 31 books of the Old Testament</summary>
@@ -134,6 +134,7 @@ cargo run -- Numbers 36
 cargo run -- Deuteronomy 34
 cargo run -- "Joshua" 24
 cargo run -- "Judges" 21
+cargo run -- "Ruth" 4
 cargo test --locked
 ~~~
 
