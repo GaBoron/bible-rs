@@ -36,6 +36,7 @@ mod ch32;
 mod ch33;
 mod ch34;
 mod ch35;
+mod ch36;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -282,5 +283,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "By David.",
         verses: 28,
         run: ch35::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 36,
+        title: "For the Chief Musician. By David, the servant of the LORD.",
+        verses: 12,
+        run: ch36::run,
     },
 ];
