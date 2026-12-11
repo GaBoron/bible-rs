@@ -73,6 +73,7 @@ mod hebrews;
 mod james;
 mod joel;
 mod john1;
+mod john2;
 mod lamentations;
 mod leviticus;
 mod malachi;
@@ -207,7 +208,8 @@ const CHAPTER_COUNT: usize = genesis::CHAPTERS.len()
     + james::CHAPTERS.len()
     + peter1::CHAPTERS.len()
     + peter2::CHAPTERS.len()
-    + john1::CHAPTERS.len();
+    + john1::CHAPTERS.len()
+    + john2::CHAPTERS.len();
 pub static CHAPTERS: &[Chapter] = &{
     let mut chapters = [genesis::CHAPTERS[0]; CHAPTER_COUNT];
     let mut i = 0;
@@ -2376,6 +2378,73 @@ pub static CHAPTERS: &[Chapter] = &{
             + count_peter2
             + count_john1] = john1::CHAPTERS[count_john1];
         count_john1 += 1;
+    }
+    let mut count_john2 = 0;
+    while count_john2 < john2::CHAPTERS.len() {
+        chapters[i
+            + j
+            + k
+            + l
+            + m
+            + count_joshua
+            + count_judges
+            + count_ruth
+            + count_samuel1
+            + count_samuel2
+            + count_kings1
+            + count_kings2
+            + count_chronicles1
+            + count_chronicles2
+            + count_ezra
+            + count_nehemiah
+            + count_esther
+            + count_job
+            + count_psalms
+            + count_proverbs
+            + count_ecclesiastes
+            + count_song
+            + count_isaiah
+            + count_jeremiah
+            + count_lamentations
+            + count_ezekiel
+            + count_daniel
+            + count_hosea
+            + count_joel
+            + count_amos
+            + count_obadiah
+            + count_jonah
+            + count_micah
+            + count_nahum
+            + count_habakkuk
+            + count_zephaniah
+            + count_haggai
+            + count_zechariah
+            + count_malachi
+            + count_matthew
+            + count_mark
+            + count_luke
+            + count_john
+            + count_acts
+            + count_romans
+            + count_corinthians1
+            + count_corinthians2
+            + count_galatians
+            + count_ephesians
+            + count_philippians
+            + count_colossians
+            + count_thessalonians1
+            + count_thessalonians2
+            + count_timothy1
+            + count_timothy2
+            + count_titus
+            + count_philemon
+            + count_hebrews
+            + count_james
+            + count_peter1
+            + count_peter2
+            + count_john1
+            + count_john2] = john2::CHAPTERS[count_john2];
+        count_john2 += 1;
     }
     chapters
 };
