@@ -41,6 +41,7 @@ mod ch37;
 mod ch38;
 mod ch39;
 mod ch40;
+mod ch41;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -323,5 +324,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Jeremiah stays with Gedaliah",
         verses: 16,
         run: ch40::run,
+    },
+    Chapter {
+        book: "Jeremiah",
+        number: 41,
+        title: "Now in the seventh month, Ishmael the son of Nethaniah, the…",
+        verses: 18,
+        run: ch41::run,
     },
 ];
