@@ -9,6 +9,7 @@ mod ch05;
 mod ch06;
 mod ch07;
 mod ch08;
+mod ch09;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -67,5 +68,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Remember the wilderness when the land is full",
         verses: 20,
         run: ch08::run,
+    },
+    Chapter {
+        book: "Deuteronomy",
+        number: 9,
+        title: "The broken tablets and the memory of intercession",
+        verses: 29,
+        run: ch09::run,
     },
 ];
