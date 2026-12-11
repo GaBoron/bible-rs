@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 796 | 66.95% |
-| Old Testament (39 books) | 929 | 796 | 85.68% |
+| **The entire Bible (66 books)** | 1,189 | 797 | 67.03% |
+| Old Testament (39 books) | 929 | 797 | 85.79% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Jeremiah 51.
+The chronicle has reached Jeremiah 52. The deeds and rewritten scroll endure as records; the earlier siege is not run again.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -61,7 +61,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Ecclesiastes](src/ecclesiastes/)** | 12 | 12 | 100.00% |
 | **[Song of Solomon](src/song/)** | 8 | 8 | 100.00% |
 | **[Isaiah](src/isaiah/)** | 66 | 66 | 100.00% |
-| **[Jeremiah](src/jeremiah/)** | 52 | 51 | 98.08% |
+| **[Jeremiah](src/jeremiah/)** | 52 | 52 | 100.00% |
 
 <details>
 <summary>The remaining 15 books of the Old Testament</summary>
@@ -150,6 +150,7 @@ cargo run -- "Proverbs" 31
 cargo run -- "Ecclesiastes" 12
 cargo run -- "Song of Solomon" 8
 cargo run -- "Isaiah" 66
+cargo run -- "Jeremiah" 52
 cargo test --locked
 ~~~
 

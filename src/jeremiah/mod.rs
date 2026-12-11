@@ -52,6 +52,7 @@ mod ch48;
 mod ch49;
 mod ch50;
 mod ch51;
+mod ch52;
 pub mod state;
 
 pub const CHAPTERS: &[Chapter] = &[
@@ -411,5 +412,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "The LORD says: “Behold, I will raise up against Babylon, and…",
         verses: 64,
         run: ch51::run,
+    },
+    Chapter {
+        book: "Jeremiah",
+        number: 52,
+        title: "The fall and the release of Jehoiachin are recounted",
+        verses: 34,
+        run: ch52::run,
     },
 ];
