@@ -36,6 +36,7 @@ mod ch12;
 mod ch120;
 mod ch121;
 mod ch122;
+mod ch123;
 mod ch13;
 mod ch14;
 mod ch15;
@@ -978,5 +979,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "A Song of Ascents. By David.",
         verses: 9,
         run: ch122::run,
+    },
+    Chapter {
+        book: "Psalms",
+        number: 123,
+        title: "A Song of Ascents.",
+        verses: 4,
+        run: ch123::run,
     },
 ];
