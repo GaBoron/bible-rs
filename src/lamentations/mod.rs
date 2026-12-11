@@ -4,6 +4,7 @@ use crate::leviticus::trace_verses;
 mod ch01;
 mod ch02;
 mod ch03;
+mod ch04;
 
 pub const CHAPTERS: &[Chapter] = &[
     Chapter {
@@ -26,5 +27,12 @@ pub const CHAPTERS: &[Chapter] = &[
         title: "Affliction, hope, and prayer",
         verses: 66,
         run: ch03::run,
+    },
+    Chapter {
+        book: "Lamentations",
+        number: 4,
+        title: "Zion's former splendor and present grief",
+        verses: 22,
+        run: ch04::run,
     },
 ];

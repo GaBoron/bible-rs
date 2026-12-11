@@ -26,11 +26,11 @@ We proceed as every enterprise of truly unreasonable ambition must proceed: **on
 
 | Scope | Chapters | Executable | Progress |
 | --- | ---: | ---: | ---: |
-| **The entire Bible (66 books)** | 1,189 | 800 | 67.28% |
-| Old Testament (39 books) | 929 | 800 | 86.11% |
+| **The entire Bible (66 books)** | 1,189 | 801 | 67.37% |
+| Old Testament (39 books) | 929 | 801 | 86.22% |
 | New Testament (27 books) | 260 | 0 | 0.00% |
 
-The chronicle has reached Lamentations 3.
+The chronicle has reached Lamentations 4.
 
 The totals follow the chapter markers in the [source edition](#the-text-beneath-the-code). Only implemented, runnable chapters count. A book named in the table has not thereby been called into existence.
 
@@ -62,7 +62,7 @@ The totals follow the chapter markers in the [source edition](#the-text-beneath-
 | **[Song of Solomon](src/song/)** | 8 | 8 | 100.00% |
 | **[Isaiah](src/isaiah/)** | 66 | 66 | 100.00% |
 | **[Jeremiah](src/jeremiah/)** | 52 | 52 | 100.00% |
-| **[Lamentations](src/lamentations/)** | 5 | 3 | 60.00% |
+| **[Lamentations](src/lamentations/)** | 5 | 4 | 80.00% |
 
 <details>
 <summary>The remaining 14 books of the Old Testament</summary>
