@@ -2,6 +2,7 @@ use crate::{Trace, World};
 
 pub fn run(w: &mut World, t: &mut Trace) {
     crate::literary::trace_passages(PASSAGES, t, |v| match v {
+        1 => bible_core::judges_state::alive(w, "Timothy"),
         14 => {
             w.record("Lydia", "Lydia");
             w.move_to("Lydia", "Philippi");

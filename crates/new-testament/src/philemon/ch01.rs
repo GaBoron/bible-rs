@@ -65,8 +65,18 @@ pub fn run(w: &mut World, t: &mut Trace) {
             }
         }
         22 => letter(w).guest_room_requested_for = Some("Saul of Tarsus"),
-        23 => letter(w).senders_of_greetings.push("Epaphras"),
-        24 => letter(w).senders_of_greetings.extend(["Mark", "Aristarchus", "Demas", "Luke"]),
+        23 | 24 => {
+            // The greeting names people, but does not locate them or identify gospel authors.
+            let senders: &[&str] = if v == 23 {
+                &["Epaphras"]
+            } else {
+                &["Mark", "Aristarchus", "Demas", "Luke"]
+            };
+            for &id in senders {
+                w.record(id, id);
+            }
+            letter(w).senders_of_greetings.extend_from_slice(senders);
+        }
         _ => {}
     });
 }

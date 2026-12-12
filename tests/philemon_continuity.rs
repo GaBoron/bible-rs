@@ -76,3 +76,25 @@ fn letter_preserves_sender_recipients_conditions_and_pending_hospitality() {
         world.person("Saul of Tarsus")
     );
 }
+
+#[test]
+fn the_letters_senders_resolve_to_people_without_inventing_a_journey() {
+    use bible_rs::{Life, chapter};
+
+    let acts = chapter("Acts", 16).unwrap().execute().world;
+    let world = chapter("Philemon", 1).unwrap().execute().world;
+    let letter = world.philemon.correspondence.as_ref().unwrap();
+    let timothy = acts.person(letter.associated_sender).unwrap();
+    assert_eq!(timothy.life, Life::Alive);
+    assert_eq!(world.person(letter.associated_sender), Some(timothy));
+
+    assert_eq!(
+        letter.senders_of_greetings,
+        ["Epaphras", "Mark", "Aristarchus", "Demas", "Luke"]
+    );
+    for &id in &letter.senders_of_greetings {
+        let person = world.person(id).unwrap();
+        assert_eq!(person.name, id);
+        assert_eq!(person.place, None);
+    }
+}
