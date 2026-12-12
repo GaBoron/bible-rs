@@ -117,7 +117,7 @@ fn chapter_index(book: &str, number: u16) -> Option<usize> {
 }
 
 /// A single canonical timeline. Forward access reuses the existing world;
-/// backward access starts from the same empty world as standalone execution.
+/// independent and backward access may reuse an immutable canonical prefix.
 /// Earlier chapters still apply their transitions, but do not render a trace.
 #[derive(Default)]
 pub struct Replay {
@@ -148,14 +148,30 @@ impl Replay {
         self.next += 1;
     }
 
-    fn seek_index(&mut self, index: usize) -> Trace {
-        if index < self.next {
-            *self = Self::default();
-        }
+    fn skip_to(&mut self, index: usize) {
         let mut sink = Trace::silent();
         while self.next < index {
             self.step(&mut sink);
         }
+    }
+
+    fn seek_index(&mut self, index: usize) -> Trace {
+        if index < self.next {
+            *self = Self::default();
+        }
+        // Genesis builds the family trees inherited by every later book.
+        // Keep one shared snapshot; no cache on advance or within Genesis.
+        const AFTER_GENESIS: usize = TESTAMENTS[0][0].len();
+        if self.next == 0 && index >= AFTER_GENESIS {
+            static GENESIS: std::sync::LazyLock<World> = std::sync::LazyLock::new(|| {
+                let mut prefix = Replay::default();
+                prefix.skip_to(AFTER_GENESIS);
+                prefix.world
+            });
+            self.world = GENESIS.clone();
+            self.next = AFTER_GENESIS;
+        }
+        self.skip_to(index);
         let mut trace = Trace::default();
         self.step(&mut trace);
         trace
@@ -267,4 +283,21 @@ fn rewinding_and_invalid_refs_keep_replay_deterministic() {
         assert_eq!(replay.seek("not a book", 1), None);
         assert_eq!(*replay.world(), once.world);
     }
+}
+
+#[test]
+fn standalone_worlds_do_not_share_mutations_at_the_genesis_boundary() {
+    let exodus = chapter("Exodus", 1).unwrap();
+    let mut first = exodus.execute();
+    first.world.person_mut("Joseph").assets.insert("test-only");
+    let second = exodus.execute();
+    assert!(
+        !second
+            .world
+            .person("Joseph")
+            .unwrap()
+            .assets
+            .contains("test-only")
+    );
+    assert_eq!(first.trace, second.trace);
 }
