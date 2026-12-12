@@ -1,8 +1,12 @@
 use crate::{Trace, World};
 
-pub fn run(_: &mut World, t: &mut Trace) {
-    // No described case is a present event; this chapter enacts no verdict.
-    super::trace_verses(VERSES, t, |_| {});
+pub fn run(w: &mut World, t: &mut Trace) {
+    // Proclaim the rule without dividing an actual estate.
+    super::trace_verses(VERSES, t, |verse| {
+        if verse == 17 {
+            w.deuteronomy.firstborn_portions = Some(2);
+        }
+    });
 }
 
 // Public-domain World English Bible (engwebp), in source verse order.

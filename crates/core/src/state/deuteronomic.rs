@@ -29,6 +29,8 @@ pub struct DeuteronomyState {
     pub annual_assemblies: Option<[&'static str; 3]>,
     pub capital_witness_minimum: Option<u8>,
     pub civil_witness_minimum: Option<u8>,
+    /// Deut 21:17, in units of one younger son's portion.
+    pub firstborn_portions: Option<u8>,
     pub poor_borrower_pledge_return_at_sunset: bool,
     pub first_fruits_presentation_required: bool,
     pub mountains_for_blessing_and_curse: Option<(Place, Place)>,
@@ -90,6 +92,18 @@ impl DeuteronomyState {
     /// Eligibility criterion from 4:42 and 19:4; not a ruling on any named death.
     pub fn eligible_for_refuge(&self, unintentional: bool, prior_hatred: bool) -> Option<bool> {
         (!self.eastern_refuge_cities.is_empty()).then_some(unintentional && !prior_hatred)
+    }
+
+    /// Deut 21:15–17: (portions, total portions) in the disputed birthright case.
+    /// Supply the inheriting sons' count and the son's one-based birth rank, not
+    /// a preferred heir. This neither selects heirs nor rounds indivisible assets.
+    pub fn inheritance_share(&self, sons: u32, birth_rank: u32) -> Option<(u64, u64)> {
+        let firstborn = u64::from(self.firstborn_portions?);
+        if firstborn < 2 || sons < 2 || !(1..=sons).contains(&birth_rank) {
+            return None;
+        }
+        let portions = if birth_rank == 1 { firstborn } else { 1 };
+        Some((portions, firstborn + u64::from(sons - 1)))
     }
 
     /// The year must be the year of release, and the assembly the Feast of Booths.
