@@ -4,6 +4,8 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Русский](README.ru.md) · [Português](README.pt.md)
 
+![Rust](docs/badges/rust.svg) [![HRL-1.0](docs/badges/hrl.svg)](LICENSE)
+
 > **No princípio era `World::default()`.**
 >
 > E o mundo era sem forma e vazio, e havia trevas sobre a face da memória.
