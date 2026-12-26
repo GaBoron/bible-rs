@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="52" height="20" viewBox="0 0 52 20" role="img" aria-label="Rust">
-  <title>Rust</title>
-  <rect width="52" height="20" rx="5" fill="#B45309"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="83" height="20" viewBox="0 0 83 20" role="img" aria-label="Rust 1.85+">
+  <title>Rust 1.85+</title>
+  <rect width="83" height="20" rx="5" fill="#A53A13"/>
   <path transform="translate(6 4) scale(0.75)" d="M5 4 1 8l4 4M11 4l4 4-4 4M9 2 7 14" fill="none" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="21" y="14" textLength="25" lengthAdjust="spacingAndGlyphs" fill="white" font-family="Arial, Liberation Sans, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600">Rust</text>
+  <text x="21" y="14" textLength="56" lengthAdjust="spacingAndGlyphs" fill="white" font-family="Arial, Liberation Sans, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600">Rust 1.85+</text>
 </svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="76" height="20" viewBox="0 0 76 20" role="img" aria-label="66 卷经书">
+  <title>66 卷经书</title>
+  <rect width="76" height="20" rx="5" fill="#365C86"/>
+  <path transform="translate(6 4) scale(0.75)" d="M8 3Q4 1 1 2v11q3-1 7 1 4-2 7-1V2q-3-1-7 1Zm0 0v11" fill="none" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="21" y="14" textLength="49" lengthAdjust="spacingAndGlyphs" fill="white" font-family="Arial, Liberation Sans, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600">66 卷经书</text>
+</svg>
